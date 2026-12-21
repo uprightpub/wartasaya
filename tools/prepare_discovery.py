@@ -38,6 +38,10 @@ def update_book(s,b,url):
     if b.get('editors'):
         data.pop('author',None)
         data['editor']=[{'@type':'Person','name':a} for a in b['editors']]
+    if b.get('chapters'):
+        data['hasPart']=[{'@type':'Chapter','@id':url+'#chapter-'+str(c['number']),'name':c['title'],
+                          'position':c['number'],'author':[{'@type':'Person','name':n} for n in c['authors']],
+                          'pageStart':c['pageStart'],'pageEnd':c['pageEnd']} for c in b['chapters']]
     if b.get('pages'): data['numberOfPages']=b['pages']
     if b.get('isbn'): data['isbn']=b['isbn']
     if b.get('language'): data['inLanguage']=b['language']

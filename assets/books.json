@@ -36,7 +36,109 @@
       "Mohit Kumar Sao",
       "Aaditya Jain"
     ],
-    "externalSearch": "https://www.amazon.in/s?k=The+Impact+of+AI+on+Human+Resource+Practice+and+Educational+Systems%3A+A+Cross+Disciplinary+Analysis"
+    "externalSearch": "https://www.amazon.in/s?k=The+Impact+of+AI+on+Human+Resource+Practice+and+Educational+Systems%3A+A+Cross+Disciplinary+Analysis",
+    "chapters": [
+      {
+        "number": 1,
+        "title": "Converging Pathways: AI Driven Transformation in Human Resource Management and Education",
+        "authors": [
+          "Putti Selvaraj",
+          "Vinesh"
+        ],
+        "pageStart": 1,
+        "pageEnd": 19
+      },
+      {
+        "number": 2,
+        "title": "A Comparative Study of AI Adoption in HR Practices and Educational Institutions",
+        "authors": [
+          "Senthilnathan S",
+          "Putti Selvaraj"
+        ],
+        "pageStart": 20,
+        "pageEnd": 36
+      },
+      {
+        "number": 3,
+        "title": "AI Enabled Talent Acquisition and Workforce Planning: Emerging HR Paradigms",
+        "authors": [
+          "Priyanka Sharma",
+          "Putti Selvaraj"
+        ],
+        "pageStart": 37,
+        "pageEnd": 53
+      },
+      {
+        "number": 4,
+        "title": "Ethical and Strategic Implications of AI in Human Resource Management",
+        "authors": [
+          "R. Selvaraju",
+          "Putti Selvaraj"
+        ],
+        "pageStart": 54,
+        "pageEnd": 72
+      },
+      {
+        "number": 5,
+        "title": "Artificial Intelligence in Education: Enhancing Teaching, Learning and Assessment",
+        "authors": [
+          "Maryam Hanzala Tariq",
+          "Chanchlani Shuveta C."
+        ],
+        "pageStart": 73,
+        "pageEnd": 91
+      },
+      {
+        "number": 6,
+        "title": "Smart Education System: The Role of AI in Academic Administration and Governance",
+        "authors": [
+          "Roopa Balavenu",
+          "Putti Selvaraj"
+        ],
+        "pageStart": 92,
+        "pageEnd": 110
+      },
+      {
+        "number": 7,
+        "title": "AI, Employability and Skill Transformation: Aligning Education with Industry Needs",
+        "authors": [
+          "Shilpi Singhal",
+          "Aditya Batra"
+        ],
+        "pageStart": 111,
+        "pageEnd": 130
+      },
+      {
+        "number": 8,
+        "title": "Workforce of The Future: AI Driven Skill Mapping Across Education and HR",
+        "authors": [
+          "Lalit Mohan Pant",
+          "Ashish Tamta"
+        ],
+        "pageStart": 131,
+        "pageEnd": 149
+      },
+      {
+        "number": 9,
+        "title": "Ethical Challenges of Artificial Intelligence in HR and Education System",
+        "authors": [
+          "Neerja Singh",
+          "Nakul Rana"
+        ],
+        "pageStart": 150,
+        "pageEnd": 170
+      },
+      {
+        "number": 10,
+        "title": "Human Values in the Age of AI: Implication for Learning and Work",
+        "authors": [
+          "Ravinder",
+          "Neelu Mourya"
+        ],
+        "pageStart": 171,
+        "pageEnd": 190
+      }
+    ]
   },
   {
     "id": "B0FV2ZJBCP",
