@@ -97,3 +97,17 @@ nav a{transition:color .2s}nav a:hover{color:#b37423;text-decoration:none}.publi
 .chapter-text p{font-size:.9rem;line-height:1.5;color:#5b6b63;margin:0}
 .chapter-pages{font-size:.84rem;line-height:1.8;color:#51635b;white-space:nowrap;font-variant-numeric:tabular-nums}
 @media(max-width:600px){.chapter-entry{grid-template-columns:28px minmax(0,1fr);gap:6px 10px;padding:13px 5px}.chapter-pages{grid-column:2}.chapter-text h3{font-size:.95rem}.chapter-text p{font-size:.83rem}}
+
+/* Chapter-level book contents, proportioned for desktop and mobile. */
+.contents-note{font-size:.82rem;color:#5c7066;margin:12px 0}
+.contents-table{border-collapse:collapse;width:100%;table-layout:auto;margin:10px 0 16px}
+.contents-table th,.contents-table td{padding:12px 14px;border-bottom:1px solid #e0e5df;text-align:left;vertical-align:top;line-height:1.5}
+.contents-table thead th{font-size:.8rem;font-weight:650;color:#54665e;background:#f2f5f1;text-transform:uppercase;letter-spacing:.025em}
+.contents-table tbody th{font-weight:500;color:#1c4846;font-size:.95rem;overflow-wrap:anywhere}
+.contents-table td,.contents-table thead th:last-child{text-align:right;white-space:nowrap;width:92px;font-variant-numeric:tabular-nums}
+.contents-table td{font-size:.85rem;color:#4b6258}
+.contents-table .contents-group th,.contents-table .contents-group td{background:#edf2eb;font-weight:700;color:#204844}
+.contents-table tbody tr:hover{background:#f6f8f4}
+.contents-expand{border:1px solid #d9e3d9;border-radius:7px;margin:14px 0;padding:0 12px}
+.contents-expand summary{cursor:pointer;color:#1d4a49;font-weight:650;padding:14px 2px}
+@media(max-width:600px){.contents-table th,.contents-table td{padding:10px 7px}.contents-table tbody th{font-size:.87rem}.contents-table td,.contents-table thead th:last-child{width:58px}.contents-table td{font-size:.8rem}}

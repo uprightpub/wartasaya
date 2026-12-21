@@ -168,7 +168,69 @@
     "license": "All rights reserved in supplied edition; earlier licences, where applicable, remain in force.",
     "priceSource": "Publisher-confirmed USD price",
     "priceDate": "2026-12-21",
-    "catalogNumber": "3"
+    "catalogNumber": "3",
+    "contents": [
+      {
+        "title": "Chapter 1: The New Era of Cancer Diagnosis and Therapy",
+        "page": "1",
+        "kind": "entry"
+      },
+      {
+        "title": "Chapter 2: Fundamentals of Tumor Biology and Genomics",
+        "page": "15",
+        "kind": "entry"
+      },
+      {
+        "title": "Chapter 3: The Evolution of Artificial Intelligence in Medicine",
+        "page": "30",
+        "kind": "entry"
+      },
+      {
+        "title": "Chapter 4: AI-Driven Tumor Genomics",
+        "page": "41",
+        "kind": "entry"
+      },
+      {
+        "title": "Chapter 5: Precision Diagnostics with Next-Generation AI",
+        "page": "51",
+        "kind": "entry"
+      },
+      {
+        "title": "Chapter 6: AI in Drug Discovery and Development",
+        "page": "61",
+        "kind": "entry"
+      },
+      {
+        "title": "Chapter 7: Personalized and Precision-Targeted Therapies",
+        "page": "72",
+        "kind": "entry"
+      },
+      {
+        "title": "Chapter 8: Clinical Integration of AI in Oncology",
+        "page": "82",
+        "kind": "entry"
+      },
+      {
+        "title": "Chapter 9: Challenges in AI-Driven Cancer Care",
+        "page": "92",
+        "kind": "entry"
+      },
+      {
+        "title": "Chapter 10: Real-World Case Studies and Success Stories",
+        "page": "105",
+        "kind": "entry"
+      },
+      {
+        "title": "Chapter 11: The Future of Cancer Diagnosis and Treatment",
+        "page": "118",
+        "kind": "entry"
+      },
+      {
+        "title": "Chapter 12: Global Impact and the Road Ahead",
+        "page": "131",
+        "kind": "entry"
+      }
+    ]
   },
   {
     "id": "B0FP358KG5",
@@ -199,7 +261,94 @@
     "authorAbstract": "Accounting 5.0: Artificial Intelligence for the Digital CFO explores how AI, automation, and predictive analytics are revolutionizing the finance profession. The book traces the evolution of accounting from manual systems to intelligent platforms, highlighting the CFO’s transition from compliance-focused steward to strategic digital leader. With real-world case studies, conceptual frameworks, and practical insights, it provides readers-students, professionals, and executives-with tools to navigate the opportunities and challenges of digital transformation. By blending theory and practice, it shows how Accounting 5.0 empowers organizations to enhance decision-making, strengthen governance, and create sustainable long-term value.",
     "priceSource": "Publisher-confirmed USD price",
     "priceDate": "2026-12-21",
-    "catalogNumber": "4"
+    "catalogNumber": "4",
+    "contents": [
+      {
+        "title": "PART I: FOUNDATIONS OF ACCOUNTING 5.0",
+        "page": "1",
+        "kind": "group"
+      },
+      {
+        "title": "Chapter 1: Introduction to Accounting 5.0",
+        "page": "2",
+        "kind": "entry"
+      },
+      {
+        "title": "Chapter 2: The Digital Transformation of Finance",
+        "page": "13",
+        "kind": "entry"
+      },
+      {
+        "title": "PART II: ARTIFICIAL INTELLIGENCE IN ACCOUNTING",
+        "page": "26",
+        "kind": "group"
+      },
+      {
+        "title": "Chapter 3: AI-Driven Financial Reporting",
+        "page": "27",
+        "kind": "entry"
+      },
+      {
+        "title": "Chapter 4: Predictive Analytics for Decision-Making",
+        "page": "42",
+        "kind": "entry"
+      },
+      {
+        "title": "Chapter 5: Fraud Detection and Risk Management",
+        "page": "57",
+        "kind": "entry"
+      },
+      {
+        "title": "PART III: THE DIGITAL CFO",
+        "page": "72",
+        "kind": "group"
+      },
+      {
+        "title": "Chapter 6: Redefining the Role of the CFO",
+        "page": "73",
+        "kind": "entry"
+      },
+      {
+        "title": "Chapter 7: AI Tools for the Digital CFO",
+        "page": "83",
+        "kind": "entry"
+      },
+      {
+        "title": "PART IV: INDUSTRY APPLICATIONS AND CASE STUDIES",
+        "page": "96",
+        "kind": "group"
+      },
+      {
+        "title": "Chapter 8: AI in Corporate Finance",
+        "page": "97",
+        "kind": "entry"
+      },
+      {
+        "title": "Chapter 9: Sector-Specific Applications",
+        "page": "110",
+        "kind": "entry"
+      },
+      {
+        "title": "PART V: CHALLENGES AND THE FUTURE",
+        "page": "121",
+        "kind": "group"
+      },
+      {
+        "title": "Chapter 10: Ethics, Transparency, and Regulation",
+        "page": "122",
+        "kind": "entry"
+      },
+      {
+        "title": "Chapter 11: The Future of Accounting 5.0",
+        "page": "134",
+        "kind": "entry"
+      },
+      {
+        "title": "Chapter 12: Conclusion",
+        "page": "144",
+        "kind": "entry"
+      }
+    ]
   },
   {
     "id": "B0FM46FPKY",
@@ -229,7 +378,49 @@
     "license": "All rights reserved in supplied edition; earlier licences, where applicable, remain in force.",
     "priceSource": "Publisher-confirmed USD price",
     "priceDate": "2026-12-21",
-    "catalogNumber": "5"
+    "catalogNumber": "5",
+    "contents": [
+      {
+        "title": "Chapter 1 - Introduction to Derivatives and Financial Reporting",
+        "page": "1",
+        "kind": "entry"
+      },
+      {
+        "title": "Chapter 2 - US GAAP Framework for Derivatives Accounting",
+        "page": "19",
+        "kind": "entry"
+      },
+      {
+        "title": "Chapter 3 - The Structure and Scope of ASC 815",
+        "page": "43",
+        "kind": "entry"
+      },
+      {
+        "title": "Chapter 4 - Measurement of Derivatives at Fair Value",
+        "page": "67",
+        "kind": "entry"
+      },
+      {
+        "title": "Chapter 5 - Hedge Accounting under ASC 815",
+        "page": "94",
+        "kind": "entry"
+      },
+      {
+        "title": "Chapter 6 - Disclosure Requirements for Derivatives",
+        "page": "117",
+        "kind": "entry"
+      },
+      {
+        "title": "Chapter 7 - Theoretical Perspectives on Derivatives Accounting",
+        "page": "142",
+        "kind": "entry"
+      },
+      {
+        "title": "Chapter 8 - Emerging Issues and Future Directions",
+        "page": "169",
+        "kind": "entry"
+      }
+    ]
   },
   {
     "id": "B0DTM648PJ",
@@ -261,7 +452,84 @@
     "editionNote": "The supplied cover identifies a second edition (March 2025); the copyright page identifies the first edition (January 2025). Edition details are pending reconciliation.",
     "priceSource": "Publisher-confirmed USD price",
     "priceDate": "2026-12-21",
-    "catalogNumber": "6"
+    "catalogNumber": "6",
+    "contents": [
+      {
+        "title": "INTRODUCTION TO ADVANCED ROBOTICS",
+        "page": "1",
+        "kind": "entry"
+      },
+      {
+        "title": "ROBOTIC SYSTEMS ARCHITECTURE",
+        "page": "19",
+        "kind": "entry"
+      },
+      {
+        "title": "KINEMATICS AND DYNAMICS",
+        "page": "36",
+        "kind": "entry"
+      },
+      {
+        "title": "SENSORS AND PERCEPTION",
+        "page": "52",
+        "kind": "entry"
+      },
+      {
+        "title": "ROBOT CONTROL SYSTEMS",
+        "page": "71",
+        "kind": "entry"
+      },
+      {
+        "title": "MOTION PLANNING",
+        "page": "87",
+        "kind": "entry"
+      },
+      {
+        "title": "AUTONOMY IN ROBOTICS",
+        "page": "107",
+        "kind": "entry"
+      },
+      {
+        "title": "Artificial Intelligence in Robotics",
+        "page": "129",
+        "kind": "entry"
+      },
+      {
+        "title": "HUMAN-ROBOT INTERACTION (HRI)",
+        "page": "146",
+        "kind": "entry"
+      },
+      {
+        "title": "ROBOT OPERATING SYSTEMS (ROS)",
+        "page": "164",
+        "kind": "entry"
+      },
+      {
+        "title": "MULTI-ROBOT SYSTEMS",
+        "page": "180",
+        "kind": "entry"
+      },
+      {
+        "title": "MOBILE ROBOTS",
+        "page": "198",
+        "kind": "entry"
+      },
+      {
+        "title": "ROBOTIC MANIPULATION",
+        "page": "213",
+        "kind": "entry"
+      },
+      {
+        "title": "EMERGING TECHNOLOGIES IN ROBOTICS",
+        "page": "230",
+        "kind": "entry"
+      },
+      {
+        "title": "FUTURE OF ROBOTICS",
+        "page": "245",
+        "kind": "entry"
+      }
+    ]
   },
   {
     "id": "B0DTNX3D7N",
@@ -293,7 +561,84 @@
     "license": "All rights reserved in supplied edition; earlier licences, where applicable, remain in force.",
     "priceSource": "Publisher-confirmed USD price",
     "priceDate": "2026-12-21",
-    "catalogNumber": "7"
+    "catalogNumber": "7",
+    "contents": [
+      {
+        "title": "Introduction to Software Architecture",
+        "page": "1",
+        "kind": "entry"
+      },
+      {
+        "title": "Architectural Styles and Patterns",
+        "page": "13",
+        "kind": "entry"
+      },
+      {
+        "title": "Design Principles in Software Architecture",
+        "page": "25",
+        "kind": "entry"
+      },
+      {
+        "title": "Architectural Decision-Making",
+        "page": "40",
+        "kind": "entry"
+      },
+      {
+        "title": "Software Architecture and Design Models",
+        "page": "59",
+        "kind": "entry"
+      },
+      {
+        "title": "Component-Based Architecture",
+        "page": "72",
+        "kind": "entry"
+      },
+      {
+        "title": "Service-Oriented Architecture (SOA)",
+        "page": "81",
+        "kind": "entry"
+      },
+      {
+        "title": "Architectural Documentation",
+        "page": "91",
+        "kind": "entry"
+      },
+      {
+        "title": "Architecture Evaluation and Validation",
+        "page": "101",
+        "kind": "entry"
+      },
+      {
+        "title": "Quality Attributes in Software Architecture",
+        "page": "111",
+        "kind": "entry"
+      },
+      {
+        "title": "Architectural Refactoring",
+        "page": "122",
+        "kind": "entry"
+      },
+      {
+        "title": "Agile Software Architecture",
+        "page": "135",
+        "kind": "entry"
+      },
+      {
+        "title": "Cloud-Native Architectures",
+        "page": "142",
+        "kind": "entry"
+      },
+      {
+        "title": "Security in Software Architecture",
+        "page": "149",
+        "kind": "entry"
+      },
+      {
+        "title": "Future Trends in Software Architecture",
+        "page": "158",
+        "kind": "entry"
+      }
+    ]
   },
   {
     "id": "B0FK6Z71V8",
@@ -325,7 +670,549 @@
     "license": "All rights reserved in supplied edition; earlier licences, where applicable, remain in force.",
     "editionNote": "Second edition (2025) as identified on the supplied cover; original publication credit: I-Proclaim Press, September 2011. The interior lists ISBN 984-32-2585-7 for the earlier publication; second-edition ISBN is not confirmed.",
     "edition": "2",
-    "catalogNumber": "8"
+    "catalogNumber": "8",
+    "contents": [
+      {
+        "title": "1 Accounting",
+        "page": "7",
+        "kind": "entry"
+      },
+      {
+        "title": "2 Accounting Changes",
+        "page": "38",
+        "kind": "entry"
+      },
+      {
+        "title": "3 Accounting Cushion",
+        "page": "44",
+        "kind": "entry"
+      },
+      {
+        "title": "4 Accounting Disclosure",
+        "page": "46",
+        "kind": "entry"
+      },
+      {
+        "title": "5 Accounting Ethics",
+        "page": "49",
+        "kind": "entry"
+      },
+      {
+        "title": "6 Accounting Hall of Fame",
+        "page": "52",
+        "kind": "entry"
+      },
+      {
+        "title": "7 Accounting Information Systems",
+        "page": "56",
+        "kind": "entry"
+      },
+      {
+        "title": "8 Accounting Research",
+        "page": "66",
+        "kind": "entry"
+      },
+      {
+        "title": "9 Accounting Scandals",
+        "page": "71",
+        "kind": "entry"
+      },
+      {
+        "title": "10 Accounting Software",
+        "page": "75",
+        "kind": "entry"
+      },
+      {
+        "title": "Accounting Terms",
+        "page": "78",
+        "kind": "group"
+      },
+      {
+        "title": "11 Accountancy vs. Accounting",
+        "page": "78",
+        "kind": "entry"
+      },
+      {
+        "title": "12 Accrual Accounting",
+        "page": "78",
+        "kind": "entry"
+      },
+      {
+        "title": "13 Acquisition Accounting",
+        "page": "80",
+        "kind": "entry"
+      },
+      {
+        "title": "14 Activity Accounting",
+        "page": "81",
+        "kind": "entry"
+      },
+      {
+        "title": "15 Activity-Based Cost Accounting",
+        "page": "83",
+        "kind": "entry"
+      },
+      {
+        "title": "16 Administrative Accounting",
+        "page": "84",
+        "kind": "entry"
+      },
+      {
+        "title": "17 Aggressive Accounting",
+        "page": "84",
+        "kind": "entry"
+      },
+      {
+        "title": "18 Asset Accounting",
+        "page": "87",
+        "kind": "entry"
+      },
+      {
+        "title": "19 Behavioral Accounting",
+        "page": "89",
+        "kind": "entry"
+      },
+      {
+        "title": "20 Branch Accounting",
+        "page": "90",
+        "kind": "entry"
+      },
+      {
+        "title": "21 Cash Accounting",
+        "page": "91",
+        "kind": "entry"
+      },
+      {
+        "title": "22 Conceptual Framework Accounting",
+        "page": "93",
+        "kind": "entry"
+      },
+      {
+        "title": "23 Constant Dollar Accounting",
+        "page": "95",
+        "kind": "entry"
+      },
+      {
+        "title": "24 Constant Item Purchasing Power Accounting",
+        "page": "95",
+        "kind": "entry"
+      },
+      {
+        "title": "25 Constant Purchasing Power Accounting",
+        "page": "97",
+        "kind": "entry"
+      },
+      {
+        "title": "26 Constraints Accounting",
+        "page": "98",
+        "kind": "entry"
+      },
+      {
+        "title": "27 Construction Accounting",
+        "page": "99",
+        "kind": "entry"
+      },
+      {
+        "title": "28 Cookie Jar Accounting",
+        "page": "101",
+        "kind": "entry"
+      },
+      {
+        "title": "29 Corporate Financial Accounting",
+        "page": "101",
+        "kind": "entry"
+      },
+      {
+        "title": "30 Cost Accounting",
+        "page": "102",
+        "kind": "entry"
+      },
+      {
+        "title": "31 Creative Accounting",
+        "page": "104",
+        "kind": "entry"
+      },
+      {
+        "title": "32 Current Cost Accounting",
+        "page": "106",
+        "kind": "entry"
+      },
+      {
+        "title": "33 Deferred Accounting",
+        "page": "107",
+        "kind": "entry"
+      },
+      {
+        "title": "34 Double Entry Accounting",
+        "page": "108",
+        "kind": "entry"
+      },
+      {
+        "title": "35 E- Accounting",
+        "page": "113",
+        "kind": "entry"
+      },
+      {
+        "title": "36 Environmental Accounting",
+        "page": "114",
+        "kind": "entry"
+      },
+      {
+        "title": "37 Estate Accounting",
+        "page": "114",
+        "kind": "entry"
+      },
+      {
+        "title": "38 Ethical Accounting",
+        "page": "116",
+        "kind": "entry"
+      },
+      {
+        "title": "39 Fair Value Accounting",
+        "page": "116",
+        "kind": "entry"
+      },
+      {
+        "title": "40 Fiduciary Accounting",
+        "page": "117",
+        "kind": "entry"
+      },
+      {
+        "title": "41 Financial Accounting",
+        "page": "118",
+        "kind": "entry"
+      },
+      {
+        "title": "42 Forensic Accounting",
+        "page": "121",
+        "kind": "entry"
+      },
+      {
+        "title": "43 Fresh Start Accounting",
+        "page": "123",
+        "kind": "entry"
+      },
+      {
+        "title": "44 Full Cost Accounting",
+        "page": "124",
+        "kind": "entry"
+      },
+      {
+        "title": "45 Fund Accounting",
+        "page": "126",
+        "kind": "entry"
+      },
+      {
+        "title": "46 General Accounting",
+        "page": "129",
+        "kind": "entry"
+      },
+      {
+        "title": "47 Generational Accounting",
+        "page": "130",
+        "kind": "entry"
+      },
+      {
+        "title": "48 Government Accounting",
+        "page": "130",
+        "kind": "entry"
+      },
+      {
+        "title": "49 Green Accounting",
+        "page": "132",
+        "kind": "entry"
+      },
+      {
+        "title": "50 Growth Accounting",
+        "page": "132",
+        "kind": "entry"
+      },
+      {
+        "title": "51 Guest Accounting",
+        "page": "133",
+        "kind": "entry"
+      },
+      {
+        "title": "52 Hedge Accounting",
+        "page": "134",
+        "kind": "entry"
+      },
+      {
+        "title": "53 Hollywood Accounting",
+        "page": "136",
+        "kind": "entry"
+      },
+      {
+        "title": "54 Hospital Accounting",
+        "page": "136",
+        "kind": "entry"
+      },
+      {
+        "title": "55 Human Resources Accounting",
+        "page": "137",
+        "kind": "entry"
+      },
+      {
+        "title": "56 Inflation Accounting",
+        "page": "139",
+        "kind": "entry"
+      },
+      {
+        "title": "57 Integrated Accounting",
+        "page": "140",
+        "kind": "entry"
+      },
+      {
+        "title": "58 Internal And External Accounting",
+        "page": "141",
+        "kind": "entry"
+      },
+      {
+        "title": "59 International Accounting",
+        "page": "142",
+        "kind": "entry"
+      },
+      {
+        "title": "60 International Financial Accounting",
+        "page": "142",
+        "kind": "entry"
+      },
+      {
+        "title": "61 Inventory Accounting",
+        "page": "143",
+        "kind": "entry"
+      },
+      {
+        "title": "62 Investment Accounting",
+        "page": "150",
+        "kind": "entry"
+      },
+      {
+        "title": "63 Islamic Accounting",
+        "page": "151",
+        "kind": "entry"
+      },
+      {
+        "title": "64 Lean Accounting",
+        "page": "154",
+        "kind": "entry"
+      },
+      {
+        "title": "65 Managerial Accounting",
+        "page": "156",
+        "kind": "entry"
+      },
+      {
+        "title": "66 Manual Accounting vs. Computerized Accounting",
+        "page": "158",
+        "kind": "entry"
+      },
+      {
+        "title": "67 Mark to Market Accounting",
+        "page": "160",
+        "kind": "entry"
+      },
+      {
+        "title": "68 Mark-to-Market or Fair Value Accounting",
+        "page": "161",
+        "kind": "entry"
+      },
+      {
+        "title": "69 Mental Accounting",
+        "page": "161",
+        "kind": "entry"
+      },
+      {
+        "title": "70 Momentum Accounting",
+        "page": "163",
+        "kind": "entry"
+      },
+      {
+        "title": "71 Municipal Accounting",
+        "page": "164",
+        "kind": "entry"
+      },
+      {
+        "title": "72 National Income Accounting",
+        "page": "165",
+        "kind": "entry"
+      },
+      {
+        "title": "73 Non-integrated Accounting",
+        "page": "166",
+        "kind": "entry"
+      },
+      {
+        "title": "74 Payroll Accounting",
+        "page": "167",
+        "kind": "entry"
+      },
+      {
+        "title": "75 Peachtree Accounting",
+        "page": "168",
+        "kind": "entry"
+      },
+      {
+        "title": "76 Philosophy of Accounting",
+        "page": "169",
+        "kind": "entry"
+      },
+      {
+        "title": "77 Probate Accounting",
+        "page": "169",
+        "kind": "entry"
+      },
+      {
+        "title": "78 Production Accounting",
+        "page": "170",
+        "kind": "entry"
+      },
+      {
+        "title": "79 Project Accounting",
+        "page": "171",
+        "kind": "entry"
+      },
+      {
+        "title": "80 Project Management Accounting",
+        "page": "173",
+        "kind": "entry"
+      },
+      {
+        "title": "81 Public vs. Private Accounting",
+        "page": "174",
+        "kind": "entry"
+      },
+      {
+        "title": "82 Purchase Accounting",
+        "page": "174",
+        "kind": "entry"
+      },
+      {
+        "title": "83 Push Down Accounting",
+        "page": "176",
+        "kind": "entry"
+      },
+      {
+        "title": "84 Replacement Cost Accounting",
+        "page": "179",
+        "kind": "entry"
+      },
+      {
+        "title": "85 Resource Consumption Accounting",
+        "page": "180",
+        "kind": "entry"
+      },
+      {
+        "title": "86 Responsibility Accounting",
+        "page": "182",
+        "kind": "entry"
+      },
+      {
+        "title": "87 Sell-In Accounting",
+        "page": "185",
+        "kind": "entry"
+      },
+      {
+        "title": "88 Sell-Through Accounting",
+        "page": "185",
+        "kind": "entry"
+      },
+      {
+        "title": "89 Silent Accounting",
+        "page": "185",
+        "kind": "entry"
+      },
+      {
+        "title": "90 Single Entry Accounting",
+        "page": "185",
+        "kind": "entry"
+      },
+      {
+        "title": "91 Social Accounting",
+        "page": "187",
+        "kind": "entry"
+      },
+      {
+        "title": "92 Split Accounting",
+        "page": "188",
+        "kind": "entry"
+      },
+      {
+        "title": "93 Strategic Management Accounting",
+        "page": "188",
+        "kind": "entry"
+      },
+      {
+        "title": "94 Sustainability Accounting",
+        "page": "191",
+        "kind": "entry"
+      },
+      {
+        "title": "95 Tax Accounting",
+        "page": "191",
+        "kind": "entry"
+      },
+      {
+        "title": "96 Throughput Accounting",
+        "page": "193",
+        "kind": "entry"
+      },
+      {
+        "title": "97 Triple-Entry Accounting",
+        "page": "195",
+        "kind": "entry"
+      },
+      {
+        "title": "98 Trust Accounting",
+        "page": "198",
+        "kind": "entry"
+      },
+      {
+        "title": "99 Waste Accounting",
+        "page": "198",
+        "kind": "entry"
+      },
+      {
+        "title": "100 Web Accounting",
+        "page": "200",
+        "kind": "entry"
+      },
+      {
+        "title": "101 Western Accounting",
+        "page": "201",
+        "kind": "entry"
+      },
+      {
+        "title": "Accounting Acronyms",
+        "page": "203",
+        "kind": "entry"
+      },
+      {
+        "title": "Compliance of Financial Disclosure in Corporate Annual Reports of Banking Sector in Bangladesh",
+        "page": "212",
+        "kind": "entry"
+      },
+      {
+        "title": "Disclosure of Financial Reporting: A Compilation of Selected Articles",
+        "page": "213",
+        "kind": "entry"
+      },
+      {
+        "title": "Accounting Terminology",
+        "page": "214",
+        "kind": "entry"
+      },
+      {
+        "title": "A Complete Dictionary of Accounting",
+        "page": "215",
+        "kind": "entry"
+      },
+      {
+        "title": "Asian Accounting and Auditing Advancement",
+        "page": "216",
+        "kind": "entry"
+      }
+    ]
   },
   {
     "id": "B0DFMRFMFP",
@@ -357,7 +1244,84 @@
     "license": "All rights reserved in supplied edition; earlier licences, where applicable, remain in force.",
     "priceSource": "Publisher-confirmed USD price",
     "priceDate": "2026-12-21",
-    "catalogNumber": "9"
+    "catalogNumber": "9",
+    "contents": [
+      {
+        "title": "Introduction to Cyber Security in Business",
+        "page": "3",
+        "kind": "entry"
+      },
+      {
+        "title": "Understanding Cyber Threats",
+        "page": "16",
+        "kind": "entry"
+      },
+      {
+        "title": "Risk Management in Cyber Security",
+        "page": "28",
+        "kind": "entry"
+      },
+      {
+        "title": "Cyber Security Policies and Compliance",
+        "page": "40",
+        "kind": "entry"
+      },
+      {
+        "title": "Building a Cyber-Resilient Organization",
+        "page": "53",
+        "kind": "entry"
+      },
+      {
+        "title": "Data Protection and Privacy",
+        "page": "68",
+        "kind": "entry"
+      },
+      {
+        "title": "Cyber Security in Supply Chain Management",
+        "page": "80",
+        "kind": "entry"
+      },
+      {
+        "title": "Network Security in Business",
+        "page": "93",
+        "kind": "entry"
+      },
+      {
+        "title": "Cyber Security in Cloud Computing",
+        "page": "106",
+        "kind": "entry"
+      },
+      {
+        "title": "Cyber Security in E-Commerce",
+        "page": "114",
+        "kind": "entry"
+      },
+      {
+        "title": "Cyber Security and Business Continuity",
+        "page": "124",
+        "kind": "entry"
+      },
+      {
+        "title": "Cyber Security Auditing and Monitoring",
+        "page": "135",
+        "kind": "entry"
+      },
+      {
+        "title": "Cyber Insurance and Financial Protection",
+        "page": "145",
+        "kind": "entry"
+      },
+      {
+        "title": "Future Trends in Cyber Security",
+        "page": "155",
+        "kind": "entry"
+      },
+      {
+        "title": "Case Studies in Business Cyber Security",
+        "page": "165",
+        "kind": "entry"
+      }
+    ]
   },
   {
     "id": "B0DFFS36DS",
@@ -389,7 +1353,84 @@
     "license": "All rights reserved in supplied edition; earlier licences, where applicable, remain in force.",
     "priceSource": "Publisher-confirmed USD price",
     "priceDate": "2026-12-21",
-    "catalogNumber": "10"
+    "catalogNumber": "10",
+    "contents": [
+      {
+        "title": "Introduction to DevOps",
+        "page": "8",
+        "kind": "entry"
+      },
+      {
+        "title": "DevOps Culture and Mindset",
+        "page": "21",
+        "kind": "entry"
+      },
+      {
+        "title": "Continuous Integration (CI)",
+        "page": "33",
+        "kind": "entry"
+      },
+      {
+        "title": "Continuous Delivery (CD)",
+        "page": "46",
+        "kind": "entry"
+      },
+      {
+        "title": "Infrastructure as Code (IaC)",
+        "page": "61",
+        "kind": "entry"
+      },
+      {
+        "title": "Configuration Management",
+        "page": "73",
+        "kind": "entry"
+      },
+      {
+        "title": "Containerization",
+        "page": "81",
+        "kind": "entry"
+      },
+      {
+        "title": "Monitoring and Logging",
+        "page": "90",
+        "kind": "entry"
+      },
+      {
+        "title": "Security in DevOps (DevSecOps)",
+        "page": "103",
+        "kind": "entry"
+      },
+      {
+        "title": "Cloud Computing in DevOps",
+        "page": "115",
+        "kind": "entry"
+      },
+      {
+        "title": "Continuous Testing",
+        "page": "129",
+        "kind": "entry"
+      },
+      {
+        "title": "Collaboration and Communication Tools",
+        "page": "144",
+        "kind": "entry"
+      },
+      {
+        "title": "Metrics and Feedback Loops",
+        "page": "156",
+        "kind": "entry"
+      },
+      {
+        "title": "Case Studies and Real-World Implementations",
+        "page": "170",
+        "kind": "entry"
+      },
+      {
+        "title": "Future Trends in DevOps",
+        "page": "184",
+        "kind": "entry"
+      }
+    ]
   },
   {
     "id": "B0DFFBMKC8",
@@ -421,7 +1462,94 @@
     "license": "All rights reserved in supplied edition; earlier licences, where applicable, remain in force.",
     "priceSource": "Publisher-confirmed USD price",
     "priceDate": "2026-12-21",
-    "catalogNumber": "11"
+    "catalogNumber": "11",
+    "contents": [
+      {
+        "title": "Chapter 1: Introduction to Brain-Computer Interfaces (BCIs)",
+        "page": "1",
+        "kind": "entry"
+      },
+      {
+        "title": "Chapter 2: Fundamentals of Neurophysiology",
+        "page": "6",
+        "kind": "entry"
+      },
+      {
+        "title": "Chapter 3: Types of Brain-Computer Interfaces",
+        "page": "13",
+        "kind": "entry"
+      },
+      {
+        "title": "Chapter 4: Signal Acquisition Techniques",
+        "page": "19",
+        "kind": "entry"
+      },
+      {
+        "title": "Chapter 5: Signal Processing for BCIs",
+        "page": "24",
+        "kind": "entry"
+      },
+      {
+        "title": "Chapter 6: Machine Learning in BCIs",
+        "page": "29",
+        "kind": "entry"
+      },
+      {
+        "title": "Chapter 7: Communication and Control Applications",
+        "page": "35",
+        "kind": "entry"
+      },
+      {
+        "title": "Chapter 8: Neurofeedback and Cognitive Enhancement",
+        "page": "40",
+        "kind": "entry"
+      },
+      {
+        "title": "Chapter 9: BCIs in Neurorehabilitation",
+        "page": "46",
+        "kind": "entry"
+      },
+      {
+        "title": "Chapter 10: Ethical and Legal Considerations",
+        "page": "51",
+        "kind": "entry"
+      },
+      {
+        "title": "Chapter 11: Clinical Applications and Trials",
+        "page": "57",
+        "kind": "entry"
+      },
+      {
+        "title": "Chapter 12: Design and Development of BCI Systems",
+        "page": "63",
+        "kind": "entry"
+      },
+      {
+        "title": "Chapter 13: Human-Computer Interaction in BCIs",
+        "page": "69",
+        "kind": "entry"
+      },
+      {
+        "title": "Chapter 14: Signal Transmission and Wireless BCIs",
+        "page": "74",
+        "kind": "entry"
+      },
+      {
+        "title": "Chapter 15: Brain-Computer Interface Performance Metrics",
+        "page": "78",
+        "kind": "entry"
+      },
+      {
+        "title": "Chapter 16: Advances in BCI Technologies",
+        "page": "83",
+        "kind": "entry"
+      },
+      {
+        "title": "Chapter 17: Cross-Disciplinary Perspectives",
+        "page": "88",
+        "kind": "entry"
+      }
+    ]
   },
   {
     "id": "B0D7MRJBC3",
@@ -453,7 +1581,79 @@
     "license": "All rights reserved in supplied edition; earlier licences, where applicable, remain in force.",
     "priceSource": "Publisher-confirmed USD price",
     "priceDate": "2026-12-21",
-    "catalogNumber": "2"
+    "catalogNumber": "2",
+    "contents": [
+      {
+        "title": "Chapter 1. Introduction to Advanced Kali Linux",
+        "page": "9",
+        "kind": "entry"
+      },
+      {
+        "title": "Chapter 2. Advanced Networking Techniques",
+        "page": "32",
+        "kind": "entry"
+      },
+      {
+        "title": "Chapter 3. Exploitation and Post-Exploitation",
+        "page": "64",
+        "kind": "entry"
+      },
+      {
+        "title": "Chapter 4. Wireless Security and Exploitation",
+        "page": "84",
+        "kind": "entry"
+      },
+      {
+        "title": "Chapter 5. Web Application Security",
+        "page": "101",
+        "kind": "entry"
+      },
+      {
+        "title": "Chapter 6. Bypassing Security Mechanisms",
+        "page": "117",
+        "kind": "entry"
+      },
+      {
+        "title": "Chapter 7. Reverse Engineering and Malware Analysis",
+        "page": "133",
+        "kind": "entry"
+      },
+      {
+        "title": "Chapter 8. Defensive Strategies and Countermeasures",
+        "page": "149",
+        "kind": "entry"
+      },
+      {
+        "title": "Exercise: Questions and Answers",
+        "page": "166",
+        "kind": "entry"
+      },
+      {
+        "title": "Glossary",
+        "page": "183",
+        "kind": "entry"
+      },
+      {
+        "title": "Appendices",
+        "page": "200",
+        "kind": "entry"
+      },
+      {
+        "title": "Appendix A: Essential Kali Linux Commands and Tools",
+        "page": "201",
+        "kind": "entry"
+      },
+      {
+        "title": "Appendix B: Advanced Customization of Kali Linux",
+        "page": "207",
+        "kind": "entry"
+      },
+      {
+        "title": "Appendix C: Legal and Ethical Considerations in Cybersecurity",
+        "page": "214",
+        "kind": "entry"
+      }
+    ]
   },
   {
     "id": "B0D8Z81LQ7",
@@ -485,7 +1685,60 @@
     "license": "All rights reserved in supplied edition; earlier licences, where applicable, remain in force.",
     "priceSource": "Publisher-confirmed USD price",
     "priceDate": "2026-12-21",
-    "catalogNumber": "12"
+    "catalogNumber": "12",
+    "contents": [
+      {
+        "title": "Chapter 1. Introduction to Nanotechnology",
+        "page": "9",
+        "kind": "entry"
+      },
+      {
+        "title": "Chapter 2. Fundamentals of Industrial Chemistry",
+        "page": "23",
+        "kind": "entry"
+      },
+      {
+        "title": "Chapter 3. Nanoparticles in Industrial Chemistry",
+        "page": "37",
+        "kind": "entry"
+      },
+      {
+        "title": "Chapter 4. Polymerization Techniques and Applications",
+        "page": "49",
+        "kind": "entry"
+      },
+      {
+        "title": "Chapter 5. Advancements in Polymer Compounding",
+        "page": "60",
+        "kind": "entry"
+      },
+      {
+        "title": "Chapter 6. Bioinformatics and Data Analysis",
+        "page": "75",
+        "kind": "entry"
+      },
+      {
+        "title": "Chapter 7. SAS Programming in Bioinformatics",
+        "page": "91",
+        "kind": "entry"
+      },
+      {
+        "title": "Chapter 8. Robotics and AI in Biotechnology",
+        "page": "110",
+        "kind": "entry"
+      },
+      {
+        "title": "Chapter 9. Industrial Engineering and ERP Systems",
+        "page": "127",
+        "kind": "entry"
+      },
+      {
+        "title": "Chapter 10. Future Trends in Nanotechnology and Industrial Systems",
+        "page": "142",
+        "kind": "entry"
+      }
+    ],
+    "contentsNote": "Chapter 1 title follows the actual chapter opening, correcting a mismatch in the printed contents."
   },
   {
     "id": "B0D8L3Q746",
@@ -517,7 +1770,174 @@
     "license": "All rights reserved in supplied edition; earlier licences, where applicable, remain in force.",
     "priceSource": "Publisher-confirmed USD price",
     "priceDate": "2026-12-21",
-    "catalogNumber": "1"
+    "catalogNumber": "1",
+    "contents": [
+      {
+        "title": "Unit 1. Introduction to Python",
+        "page": "8",
+        "kind": "group"
+      },
+      {
+        "title": "Chapter 1: Getting Started with Python",
+        "page": "9",
+        "kind": "entry"
+      },
+      {
+        "title": "Chapter 2: Basic Syntax and Operations",
+        "page": "12",
+        "kind": "entry"
+      },
+      {
+        "title": "Chapter 3: Control Structures",
+        "page": "18",
+        "kind": "entry"
+      },
+      {
+        "title": "Exercise (Question and Answer)",
+        "page": "21",
+        "kind": "entry"
+      },
+      {
+        "title": "Unit 2. Data Structures",
+        "page": "25",
+        "kind": "group"
+      },
+      {
+        "title": "Chapter 1: Lists and Tuples",
+        "page": "26",
+        "kind": "entry"
+      },
+      {
+        "title": "Chapter 2: Dictionaries and Sets",
+        "page": "30",
+        "kind": "entry"
+      },
+      {
+        "title": "Chapter 3: Advanced Data Structures",
+        "page": "35",
+        "kind": "entry"
+      },
+      {
+        "title": "Exercise (Question and Answer)",
+        "page": "39",
+        "kind": "entry"
+      },
+      {
+        "title": "Unit 3. Functions and Modules",
+        "page": "42",
+        "kind": "group"
+      },
+      {
+        "title": "Chapter 1: Defining Functions",
+        "page": "43",
+        "kind": "entry"
+      },
+      {
+        "title": "Chapter 2: Using Modules",
+        "page": "47",
+        "kind": "entry"
+      },
+      {
+        "title": "Chapter 3: Creating and Importing Modules",
+        "page": "50",
+        "kind": "entry"
+      },
+      {
+        "title": "Exercise (Question and Answer)",
+        "page": "54",
+        "kind": "entry"
+      },
+      {
+        "title": "Unit 4. File Handling",
+        "page": "57",
+        "kind": "group"
+      },
+      {
+        "title": "Chapter 1: Reading and Writing Files",
+        "page": "58",
+        "kind": "entry"
+      },
+      {
+        "title": "Chapter 2: Working with File Paths",
+        "page": "61",
+        "kind": "entry"
+      },
+      {
+        "title": "Chapter 3: Handling File Exceptions",
+        "page": "65",
+        "kind": "entry"
+      },
+      {
+        "title": "Exercise (Question and Answer)",
+        "page": "69",
+        "kind": "entry"
+      },
+      {
+        "title": "Unit 5. Object-Oriented Programming",
+        "page": "73",
+        "kind": "group"
+      },
+      {
+        "title": "Chapter 1: Classes and Objects",
+        "page": "74",
+        "kind": "entry"
+      },
+      {
+        "title": "Chapter 2: Inheritance and Polymorphism",
+        "page": "77",
+        "kind": "entry"
+      },
+      {
+        "title": "Chapter 3: Encapsulation and Abstraction",
+        "page": "79",
+        "kind": "entry"
+      },
+      {
+        "title": "Exercise (Question and Answer)",
+        "page": "83",
+        "kind": "entry"
+      },
+      {
+        "title": "Unit 6. Advanced Topics",
+        "page": "89",
+        "kind": "group"
+      },
+      {
+        "title": "Chapter 1: Exception Handling and Debugging",
+        "page": "90",
+        "kind": "entry"
+      },
+      {
+        "title": "Chapter 2: Working with Libraries and Packages",
+        "page": "94",
+        "kind": "entry"
+      },
+      {
+        "title": "Chapter 3: Working with APIs and Web Scraping",
+        "page": "98",
+        "kind": "entry"
+      },
+      {
+        "title": "Exercise (Question and Answer)",
+        "page": "102",
+        "kind": "entry"
+      },
+      {
+        "title": "Appendices",
+        "page": "107",
+        "kind": "entry"
+      },
+      {
+        "title": "Appendix A: Python Syntax Cheat Sheet",
+        "page": "108",
+        "kind": "entry"
+      },
+      {
+        "title": "Appendix B: Common Python Libraries",
+        "page": "114",
+        "kind": "entry"
+      }
+    ]
   },
   {
     "id": "B0D9HZPGC5",
@@ -554,7 +1974,84 @@
     "mrpInr": 449,
     "exchangeRateInrPerUsd": 92.393791,
     "priceDate": "2026-12-21",
-    "catalogNumber": "13"
+    "catalogNumber": "13",
+    "contents": [
+      {
+        "title": "Unit I: Introduction to Wireless Sensor Networks",
+        "page": "1",
+        "kind": "group"
+      },
+      {
+        "title": "Chapter 1: Network Applications and Technological Background",
+        "page": "1–22",
+        "kind": "entry"
+      },
+      {
+        "title": "Chapter 2: WSN Network Architecture and Protocol Stack",
+        "page": "23–38",
+        "kind": "entry"
+      },
+      {
+        "title": "Chapter 3: Medium Access Control",
+        "page": "39–50",
+        "kind": "entry"
+      },
+      {
+        "title": "Unit II: Routing and Data Dissemination",
+        "page": "51",
+        "kind": "group"
+      },
+      {
+        "title": "Chapter 1: Introduction and Taxonomy",
+        "page": "51–63",
+        "kind": "entry"
+      },
+      {
+        "title": "Chapter 2: Overview of Protocols of Routing and Data Dissemination",
+        "page": "64–104",
+        "kind": "entry"
+      },
+      {
+        "title": "Unit III: WSN Standards",
+        "page": "105",
+        "kind": "group"
+      },
+      {
+        "title": "Chapter 1: IEEE 802.15.4 Standard",
+        "page": "105–116",
+        "kind": "entry"
+      },
+      {
+        "title": "Chapter 2: Zigbee Standard",
+        "page": "117–129",
+        "kind": "entry"
+      },
+      {
+        "title": "Chapter 3: Application of WSN",
+        "page": "130–167",
+        "kind": "entry"
+      },
+      {
+        "title": "Unit IV: Performance and Future of WSN",
+        "page": "168",
+        "kind": "group"
+      },
+      {
+        "title": "Chapter 1: Operating System and Performance of WSN",
+        "page": "168–191",
+        "kind": "entry"
+      },
+      {
+        "title": "Chapter 2: Future Trends in WSN",
+        "page": "192–204",
+        "kind": "entry"
+      },
+      {
+        "title": "Bibliography",
+        "page": "205–216",
+        "kind": "entry"
+      }
+    ]
   },
   {
     "id": "9362947196",
@@ -590,7 +2087,115 @@
     "externalStatus": "Publisher-supplied Amazon link",
     "license": "All rights reserved in supplied edition; earlier licences, where applicable, remain in force.",
     "edition": "1",
-    "catalogNumber": "14"
+    "catalogNumber": "14",
+    "contents": [
+      {
+        "title": "Unit I: Introduction to Data Science and Analytics",
+        "page": "",
+        "kind": "group"
+      },
+      {
+        "title": "Chapter 1: About Data Science",
+        "page": "1–14",
+        "kind": "entry"
+      },
+      {
+        "title": "Chapter 2: Data’s Place in Decision Making",
+        "page": "15–29",
+        "kind": "entry"
+      },
+      {
+        "title": "Chapter 3: Importance of Analytics",
+        "page": "30–43",
+        "kind": "entry"
+      },
+      {
+        "title": "Unit II: Machine Learning Fundamentals",
+        "page": "",
+        "kind": "group"
+      },
+      {
+        "title": "Chapter 1: Machine Learning Categories",
+        "page": "44–54",
+        "kind": "entry"
+      },
+      {
+        "title": "Chapter 2: Machine Learning Algorithms",
+        "page": "55–64",
+        "kind": "entry"
+      },
+      {
+        "title": "Chapter 3: Feature Engineering",
+        "page": "65–70",
+        "kind": "entry"
+      },
+      {
+        "title": "Chapter 4: Model Optimization",
+        "page": "71–76",
+        "kind": "entry"
+      },
+      {
+        "title": "Unit III: Exploratory Data Analysis",
+        "page": "",
+        "kind": "group"
+      },
+      {
+        "title": "Chapter 1: Data Visualization Techniques",
+        "page": "77–87",
+        "kind": "entry"
+      },
+      {
+        "title": "Chapter 2: Descriptive Statistics",
+        "page": "88–111",
+        "kind": "entry"
+      },
+      {
+        "title": "Chapter 3: Examining Relationship in Data",
+        "page": "113–128",
+        "kind": "entry"
+      },
+      {
+        "title": "Unit IV: Big Data Analytics",
+        "page": "",
+        "kind": "group"
+      },
+      {
+        "title": "Chapter 1: Introduction to Big Data",
+        "page": "129–146",
+        "kind": "entry"
+      },
+      {
+        "title": "Chapter 2: Analytical Theory and Methods",
+        "page": "147–158",
+        "kind": "entry"
+      },
+      {
+        "title": "Chapter 3: Introduction to Technology Landscape",
+        "page": "159–173",
+        "kind": "entry"
+      },
+      {
+        "title": "Unit V: Future Trends in Data Science",
+        "page": "",
+        "kind": "group"
+      },
+      {
+        "title": "Chapter 1: AI and Automation",
+        "page": "174–184",
+        "kind": "entry"
+      },
+      {
+        "title": "Chapter 2: Edge Computing",
+        "page": "185–202",
+        "kind": "entry"
+      },
+      {
+        "title": "Chapter 3: Ethics and Responsible AI",
+        "page": "203–224",
+        "kind": "entry"
+      }
+    ],
+    "contentsNote": "The page range 44–54 is verified against the chapter pages; the printed index ends that chapter at 45."
   },
   {
     "id": "2",
@@ -627,7 +2232,85 @@
     "pages": 241,
     "language": "en",
     "externalSearch": "https://www.amazon.in/s?k=978-93-5823-251-6",
-    "catalogNumber": "15"
+    "catalogNumber": "15",
+    "contents": [
+      {
+        "title": "Chapter 1: An understanding of the Internet of Things in human resource management framework",
+        "page": "1",
+        "kind": "entry"
+      },
+      {
+        "title": "Chapter 2: Techniques for Resource Management in Cloud, Fog, and Edge Computing",
+        "page": "15",
+        "kind": "entry"
+      },
+      {
+        "title": "Chapter 3: Internet of Things-Based Business Human Resource Management Information System Optimization",
+        "page": "32",
+        "kind": "entry"
+      },
+      {
+        "title": "Chapter 4: Monitoring of human resource management based on 5G big data platform",
+        "page": "50",
+        "kind": "entry"
+      },
+      {
+        "title": "Chapter 5: Deep presentation in the cloud computing on the basis of Semi-supervised human resource management based",
+        "page": "68",
+        "kind": "entry"
+      },
+      {
+        "title": "Chapter 6: Influence of Industrial 4.0 on Human Resource Management",
+        "page": "84",
+        "kind": "entry"
+      },
+      {
+        "title": "Chapter 7: A system for Small and Medium enterprises based on Cloud Computing in Human resource management",
+        "page": "99",
+        "kind": "entry"
+      },
+      {
+        "title": "Chapter 8: Study and Difficulties of Resource Management in 5G Mobile Networks",
+        "page": "115",
+        "kind": "entry"
+      },
+      {
+        "title": "Chapter 9: An IoT-based tool for managing energy resource in commercial buildings",
+        "page": "132",
+        "kind": "entry"
+      },
+      {
+        "title": "Chapter 10: Uses of IoT in the Big Data-Integrated Innovation System of Enterprise Human Resource Performance Management",
+        "page": "146",
+        "kind": "entry"
+      },
+      {
+        "title": "Chapter 11: Resource Management in the ubiquitous Internet of Things",
+        "page": "158",
+        "kind": "entry"
+      },
+      {
+        "title": "Chapter 12: Methods for Resource Management in a Cloud-Based IoT Environment",
+        "page": "172",
+        "kind": "entry"
+      },
+      {
+        "title": "Chapter 13: IOT's contribution to an organization's overall recruitment and human resources management system",
+        "page": "186",
+        "kind": "entry"
+      },
+      {
+        "title": "Chapter 14: An improved human resource system model for cloud-edge computing in the IoT",
+        "page": "201",
+        "kind": "entry"
+      },
+      {
+        "title": "Chapter 15: Studying a Cultural Resource Management Plan for Martial Arts Based on the Edge Cloud Computing System",
+        "page": "217",
+        "kind": "entry"
+      }
+    ],
+    "contentsNote": "Chapter titles and start pages follow the actual chapter openings; the printed index contains a duplicate entry and omits Chapter 12."
   },
   {
     "id": "9788196544485",
@@ -663,7 +2346,119 @@
     "priceUsd": "5.00",
     "priceSource": "Publisher-confirmed USD price",
     "priceDate": "2026-12-21",
-    "license": "All rights reserved in supplied edition; earlier licences, where applicable, remain in force."
+    "license": "All rights reserved in supplied edition; earlier licences, where applicable, remain in force.",
+    "contents": [
+      {
+        "title": "Unit I: Artificial Intelligent (AI)",
+        "page": "1",
+        "kind": "group"
+      },
+      {
+        "title": "Chapter 1: Introduction",
+        "page": "2",
+        "kind": "entry"
+      },
+      {
+        "title": "Chapter 2: Intelligent Agent",
+        "page": "14",
+        "kind": "entry"
+      },
+      {
+        "title": "Unit II: Algorithms Used in AI",
+        "page": "26",
+        "kind": "group"
+      },
+      {
+        "title": "Chapter 3: Search Algorithms",
+        "page": "27",
+        "kind": "entry"
+      },
+      {
+        "title": "Chapter 4: Uninformed Search Algorithms",
+        "page": "29",
+        "kind": "entry"
+      },
+      {
+        "title": "Chapter 5: Informed Search Algorithms",
+        "page": "39",
+        "kind": "entry"
+      },
+      {
+        "title": "Chapter 6: Hill Climbing Algorithms",
+        "page": "47",
+        "kind": "entry"
+      },
+      {
+        "title": "Chapter 7: Satisfaction Problem",
+        "page": "57",
+        "kind": "entry"
+      },
+      {
+        "title": "Unit III: Planning, Knowledge and Reasoning",
+        "page": "69",
+        "kind": "group"
+      },
+      {
+        "title": "Chapter 8: Agents of Logic",
+        "page": "70",
+        "kind": "entry"
+      },
+      {
+        "title": "Chapter 9: First Order Logic",
+        "page": "82",
+        "kind": "entry"
+      },
+      {
+        "title": "Chapter 10: Classical Planning",
+        "page": "90",
+        "kind": "entry"
+      },
+      {
+        "title": "Chapter 11: Logic-Based Reasoning Process",
+        "page": "99",
+        "kind": "entry"
+      },
+      {
+        "title": "Unit IV: Learning",
+        "page": "104",
+        "kind": "group"
+      },
+      {
+        "title": "Chapter 12: Learning from Observation",
+        "page": "105",
+        "kind": "entry"
+      },
+      {
+        "title": "Chapter 13: Learning with Knowledge",
+        "page": "108",
+        "kind": "entry"
+      },
+      {
+        "title": "Chapter 14: Reinforcement Learning",
+        "page": "123",
+        "kind": "entry"
+      },
+      {
+        "title": "Unit V: Communicating, Perceiving and Acting",
+        "page": "137",
+        "kind": "group"
+      },
+      {
+        "title": "Chapter 15: Natural Language Processing",
+        "page": "138",
+        "kind": "entry"
+      },
+      {
+        "title": "Chapter 16: Perception",
+        "page": "151",
+        "kind": "entry"
+      },
+      {
+        "title": "Chapter 17: Robotics",
+        "page": "166",
+        "kind": "entry"
+      }
+    ]
   },
   {
     "id": "9788196544447",
@@ -699,7 +2494,75 @@
     "priceUsd": "5.00",
     "priceSource": "Publisher-confirmed USD price",
     "priceDate": "2026-12-21",
-    "license": "All rights reserved in supplied edition; earlier licences, where applicable, remain in force."
+    "license": "All rights reserved in supplied edition; earlier licences, where applicable, remain in force.",
+    "contents": [
+      {
+        "title": "Unit I: Boolean Algebra, Simplification and Arithmetic Circuits",
+        "page": "1",
+        "kind": "group"
+      },
+      {
+        "title": "Chapter 1: Boolean Algebra and Simplification",
+        "page": "2–8",
+        "kind": "entry"
+      },
+      {
+        "title": "Chapter 2: Arithmetic Circuits",
+        "page": "9–16",
+        "kind": "entry"
+      },
+      {
+        "title": "Unit II: Combinational circuits and Flip-flops",
+        "page": "17",
+        "kind": "group"
+      },
+      {
+        "title": "Chapter 1: Combinational Circuit",
+        "page": "18–33",
+        "kind": "entry"
+      },
+      {
+        "title": "Chapter 2: Flip flops",
+        "page": "34–44",
+        "kind": "entry"
+      },
+      {
+        "title": "Unit III: Data transfer operations and Basic computer organizations and design",
+        "page": "45",
+        "kind": "group"
+      },
+      {
+        "title": "Chapter 1: Data Transfer Operations",
+        "page": "46–68",
+        "kind": "entry"
+      },
+      {
+        "title": "Chapter 2: Basic Computer Organization and Design",
+        "page": "69–104",
+        "kind": "entry"
+      },
+      {
+        "title": "Unit IV: Input-Output and Memory Organization",
+        "page": "105",
+        "kind": "group"
+      },
+      {
+        "title": "Chapter 1: Input and output organization",
+        "page": "106–145",
+        "kind": "entry"
+      },
+      {
+        "title": "Chapter 2: Memory organization",
+        "page": "146–178",
+        "kind": "entry"
+      },
+      {
+        "title": "Bibliography",
+        "page": "179–190",
+        "kind": "entry"
+      }
+    ],
+    "contentsNote": "Two truncated chapter titles in the printed index are completed from the actual chapter headings."
   },
   {
     "id": "9789395439329",
@@ -734,6 +2597,83 @@
     "priceUsd": "7.50",
     "priceSource": "Publisher-confirmed USD price",
     "priceDate": "2026-12-21",
-    "license": "All rights reserved in supplied edition; earlier licences, where applicable, remain in force."
+    "license": "All rights reserved in supplied edition; earlier licences, where applicable, remain in force.",
+    "contents": [
+      {
+        "title": "INTRODUCTION",
+        "page": "1",
+        "kind": "entry"
+      },
+      {
+        "title": "Chapter 1: Introduction to Supply Chain Management",
+        "page": "3",
+        "kind": "entry"
+      },
+      {
+        "title": "Chapter 2: Strategic Framework",
+        "page": "14",
+        "kind": "entry"
+      },
+      {
+        "title": "Chapter 3: Supply Chain Planning",
+        "page": "25",
+        "kind": "entry"
+      },
+      {
+        "title": "Chapter 4: Logistics Management",
+        "page": "36",
+        "kind": "entry"
+      },
+      {
+        "title": "Chapter 5: Procurement and Sourcing",
+        "page": "47",
+        "kind": "entry"
+      },
+      {
+        "title": "Chapter 6: Technology in Supply Chain",
+        "page": "58",
+        "kind": "entry"
+      },
+      {
+        "title": "Chapter 7: Performance Measurement",
+        "page": "68",
+        "kind": "entry"
+      },
+      {
+        "title": "Chapter 8: Global Supply Chain Management",
+        "page": "79",
+        "kind": "entry"
+      },
+      {
+        "title": "Chapter 9: Sustainability in Supply Chains",
+        "page": "90",
+        "kind": "entry"
+      },
+      {
+        "title": "Chapter 10: Risk Management in Supply Chains",
+        "page": "102",
+        "kind": "entry"
+      },
+      {
+        "title": "Chapter 11: Ethics and Compliance",
+        "page": "113",
+        "kind": "entry"
+      },
+      {
+        "title": "Chapter 12: Collaboration and Partnerships",
+        "page": "124",
+        "kind": "entry"
+      },
+      {
+        "title": "Chapter 13: Future of Supply Chain Management",
+        "page": "135",
+        "kind": "entry"
+      },
+      {
+        "title": "Reference",
+        "page": "145",
+        "kind": "entry"
+      }
+    ]
   }
 ]
