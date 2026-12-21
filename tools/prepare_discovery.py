@@ -35,6 +35,10 @@ def update_book(s,b,url):
           'publisher':{'@type':'Organization','name':b['publisher']},
           'datePublished':b['date'],'description':abstract,'image':urljoin(BASE,b['cover']),
           'genre':b['category'],'keywords':b['keywords']}
+    if b.get('editors'):
+        data.pop('author',None)
+        data['editor']=[{'@type':'Person','name':a} for a in b['editors']]
+    if b.get('pages'): data['numberOfPages']=b['pages']
     if b.get('isbn'): data['isbn']=b['isbn']
     if b.get('language'): data['inLanguage']=b['language']
     if b.get('cataloguePublisher'): data['isPartOf']={'@type':'CollectionPage','@id':BASE+'catalog/','name':'Warta Saya book catalogue'}
@@ -43,6 +47,9 @@ def update_book(s,b,url):
           tag('citation_publication_date',b['date'].replace('-','/')),tag('citation_publisher',b['publisher']),
           tag('citation_abstract_html_url',url),tag('DC.type','Book'),tag('DC.title',b['title']),
           *[tag('DC.creator',a) for a in b['authors']],tag('DC.date',b['date']),tag('DC.publisher',b['publisher'])]
+    if b.get('editors'):
+        tags.extend(tag('citation_editor',a) for a in b['editors'])
+        tags.extend(tag('DC.contributor',a) for a in b['editors'])
     if b.get('isbn'): tags.append(tag('citation_isbn',b['isbn']))
     if b.get('doi'): tags.append(tag('citation_doi',b['doi']))
     if b.get('language'): tags.append(tag('citation_language',b['language']))
@@ -99,7 +106,7 @@ def main():
                 block+=ld({'@context':'https://schema.org','@type':'Periodical','name':'Malaysian Journal of Medical and Biological Research','alternateName':'MJMBR','url':'https://mjmbr.my/','issn':['2313-0008','2313-0016'],'publisher':ORG})
         p.write_text(replace_block(s,block))
     template=(ROOT/'assets/checkout-preview.template.js').read_text()
-    public_fields=('id','title','authors','cover','priceUsd')
+    public_fields=('id','title','authors','editors','cover','priceUsd')
     (ROOT/'assets/checkout-preview.js').write_text(template.replace('/*BOOKS*/[]',json.dumps([{k:b.get(k) for k in public_fields} for b in BOOKS],ensure_ascii=False)))
     ET.register_namespace('','http://www.sitemaps.org/schemas/sitemap/0.9')
     ns='{http://www.sitemaps.org/schemas/sitemap/0.9}'

@@ -1,192 +1,392 @@
 [
   {
+    "id": "B0FV2ZJBCP",
+    "title": "Transforming Cancer Diagnosis with Next-Generation AI: Tumor Genomics and Precision-Targeted Therapies",
+    "authors": [
+      "Kawsher Rahman"
+    ],
+    "date": "2025",
+    "category": "Medical science",
+    "synopsis": "Explores artificial intelligence in cancer diagnosis, tumor genomic analysis and precision-targeted treatment, with attention to emerging diagnostic approaches and clinical research.",
+    "keywords": [
+      "Cancer diagnosis",
+      "Artificial intelligence",
+      "Tumor genomics",
+      "Precision medicine"
+    ],
+    "cover": "assets/covers/B0FV2ZJBCP.webp",
+    "publisher": "Warta Saya",
+    "language": "en",
+    "isbn": null,
+    "pages": 156,
+    "plannedAccess": "paid",
+    "currency": "USD",
+    "priceUsd": null,
+    "external": "https://www.amazon.com/dp/B0FV2ZJBCP",
+    "externalStatus": "Existing catalogue or bibliographic reference; live price not verified",
+    "license": "All rights reserved in supplied edition; earlier licences, where applicable, remain in force."
+  },
+  {
+    "id": "B0FP358KG5",
+    "title": "Accounting 5.0: Artificial Intelligence for the Digital CFO",
+    "authors": [
+      "Alim Al Ayub Ahmed"
+    ],
+    "date": "2025",
+    "category": "Accounting & finance",
+    "synopsis": "Explores the evolution of accounting toward intelligent systems, focusing on automation, predictive analytics, digital governance and the changing strategic role of the CFO.",
+    "keywords": [
+      "Accounting 5.0",
+      "AI",
+      "Digital CFO",
+      "Financial governance"
+    ],
+    "cover": "assets/covers/B0FP358KG5.webp",
+    "publisher": "Warta Saya",
+    "language": "en",
+    "isbn": null,
+    "pages": 164,
+    "plannedAccess": "paid",
+    "currency": "USD",
+    "priceUsd": null,
+    "external": "https://www.amazon.com/dp/B0FP358KG5",
+    "externalStatus": "Existing catalogue or bibliographic reference; live price not verified",
+    "license": "All rights reserved in supplied edition; earlier licences, where applicable, remain in force.",
+    "authorAbstract": "Accounting 5.0: Artificial Intelligence for the Digital CFO explores how AI, automation, and predictive analytics are revolutionizing the finance profession. The book traces the evolution of accounting from manual systems to intelligent platforms, highlighting the CFO’s transition from compliance-focused steward to strategic digital leader. With real-world case studies, conceptual frameworks, and practical insights, it provides readers-students, professionals, and executives-with tools to navigate the opportunities and challenges of digital transformation. By blending theory and practice, it shows how Accounting 5.0 empowers organizations to enhance decision-making, strengthen governance, and create sustainable long-term value."
+  },
+  {
+    "id": "B0FM46FPKY",
+    "title": "Accounting for Derivatives under US GAAP and ASC 815: A Theoretical Approach to Financial Reporting",
+    "authors": [
+      "Alim Al Ayub Ahmed"
+    ],
+    "date": "2025",
+    "category": "Accounting & finance",
+    "synopsis": "A theoretical treatment of derivative instruments, hedge accounting and financial reporting under US GAAP and ASC 815.",
+    "keywords": [
+      "Derivatives",
+      "US GAAP",
+      "ASC 815",
+      "Financial reporting"
+    ],
+    "cover": "assets/covers/B0FM46FPKY.webp",
+    "publisher": "Warta Saya",
+    "language": "en",
+    "isbn": null,
+    "pages": 201,
+    "plannedAccess": "paid",
+    "currency": "USD",
+    "priceUsd": null,
+    "external": "https://www.amazon.com/dp/B0FM46FPKY",
+    "externalStatus": "Existing catalogue or bibliographic reference; live price not verified",
+    "license": "All rights reserved in supplied edition; earlier licences, where applicable, remain in force."
+  },
+  {
+    "id": "B0DTM648PJ",
+    "title": "Advanced Robotics: Autonomy, Control, and Intelligence",
+    "authors": [
+      "Rajasekhar Reddy Talla",
+      "Krishna Devarapu"
+    ],
+    "date": "2025",
+    "category": "Engineering",
+    "synopsis": "Connects robotic autonomy, control systems, intelligent decision-making and practical applications of robotics across industries.",
+    "keywords": [
+      "Robotics",
+      "Autonomy",
+      "Control systems",
+      "Artificial intelligence"
+    ],
+    "cover": "assets/covers/B0DTM648PJ.webp",
+    "publisher": "Warta Saya",
+    "language": "en",
+    "isbn": null,
+    "pages": 270,
+    "plannedAccess": "paid",
+    "currency": "USD",
+    "priceUsd": null,
+    "external": "https://www.amazon.com/dp/B0DTM648PJ",
+    "externalStatus": "Existing catalogue or bibliographic reference; live price not verified",
+    "license": "All rights reserved in supplied edition; earlier licences, where applicable, remain in force.",
+    "editionNote": "The supplied cover identifies a second edition (March 2025); the copyright page identifies the first edition (January 2025). Edition details are pending reconciliation."
+  },
+  {
+    "id": "B0DTNX3D7N",
+    "title": "Foundations of Software Architecture",
+    "authors": [
+      "Jaya Chandra Srikanth Gummadi",
+      "Arjun Kamisetty",
+      "Deekshith Narsina",
+      "Sai Sirisha Maddula"
+    ],
+    "date": "2025",
+    "category": "Software engineering",
+    "synopsis": "Introduces fundamental principles of software architecture, design, scalable system organization and engineering practices.",
+    "keywords": [
+      "Software architecture",
+      "Design patterns",
+      "System design"
+    ],
+    "cover": "assets/covers/B0DTNX3D7N.webp",
+    "publisher": "Warta Saya",
+    "language": "en",
+    "isbn": null,
+    "pages": 178,
+    "plannedAccess": "paid",
+    "currency": "USD",
+    "priceUsd": null,
+    "external": "https://www.amazon.com/dp/B0DTNX3D7N",
+    "externalStatus": "Existing catalogue or bibliographic reference; live price not verified",
+    "license": "All rights reserved in supplied edition; earlier licences, where applicable, remain in force."
+  },
+  {
     "id": "B0DFMRFMFP",
     "title": "Cyber Security in Business Management",
-    "date": "2024-08-28",
-    "category": "Cybersecurity",
-    "cover": "https://wartasaya.com/public/presses/1/submission_9_9_coverImage_en_t.jpg",
     "authors": [
-      "SSMLG Gudimetla Naga Venkata",
+      "Satya Surya MKLG Gudimetla Naga Venkata",
       "Abhishake Reddy Onteddu",
       "RamMohan Reddy Kundavaram",
       "Arun Kumar Sandu"
     ],
-    "synopsis": "A guide to aligning cybersecurity with business objectives, assessing digital risks, protecting information assets and building resilient governance and compliance practices.",
+    "date": "2024",
+    "category": "Cybersecurity",
+    "synopsis": "Explores the relationship between cybersecurity and business strategy, emphasizing security management, risk mitigation and protecting business operations.",
     "keywords": [
-      "Business strategy",
-      "Risk management",
-      "Data protection",
-      "Regulatory compliance"
+      "Cybersecurity",
+      "Business management",
+      "Risk management"
     ],
-    "isbn": null,
+    "cover": "assets/covers/B0DFMRFMFP.webp",
     "publisher": "Warta Saya",
-    "external": "https://www.amazon.com/dp/B0DFMRFMFP",
-    "license": "Legacy catalog displayed CC BY 4.0; edition-specific copyright and distribution terms are being verified.",
+    "language": "en",
+    "isbn": null,
+    "pages": 181,
     "plannedAccess": "paid",
     "currency": "USD",
-    "priceUsd": null
+    "priceUsd": null,
+    "external": "https://www.amazon.com/dp/B0DFMRFMFP",
+    "externalStatus": "Existing catalogue or bibliographic reference; live price not verified",
+    "license": "All rights reserved in supplied edition; earlier licences, where applicable, remain in force."
   },
   {
     "id": "B0DFFS36DS",
     "title": "DevOps for Software Engineers",
-    "date": "2024-08-27",
-    "category": "Software engineering",
-    "cover": "https://wartasaya.com/public/presses/1/submission_6_6_coverImage_en_t.jpg",
     "authors": [
       "Srinikhita Kothapalli",
       "Pavan Kumar Gade",
       "Hari Priya Kommineni",
       "Aditya Manikyala"
     ],
-    "synopsis": "An introduction to the practices that connect software development and operations, including continuous integration and delivery, infrastructure as code, software testing, monitoring and security.",
+    "date": "2024",
+    "category": "Software engineering",
+    "synopsis": "Connects software development and operations through automation, collaboration, continuous delivery and engineering methodologies.",
     "keywords": [
-      "CI/CD",
+      "DevOps",
       "Automation",
-      "Infrastructure as code",
-      "Software development"
+      "Continuous delivery"
     ],
-    "isbn": null,
+    "cover": "assets/covers/B0DFFS36DS.webp",
     "publisher": "Warta Saya",
-    "external": "https://www.amazon.com/dp/B0DFFS36DS",
-    "license": "Legacy catalog displayed CC BY 4.0; edition-specific copyright and distribution terms are being verified.",
+    "language": "en",
+    "isbn": null,
+    "pages": 201,
     "plannedAccess": "paid",
     "currency": "USD",
-    "priceUsd": null
+    "priceUsd": null,
+    "external": "https://www.amazon.com/dp/B0DFFS36DS",
+    "externalStatus": "Existing catalogue or bibliographic reference; live price not verified",
+    "license": "All rights reserved in supplied edition; earlier licences, where applicable, remain in force."
   },
   {
     "id": "B0DFFBMKC8",
     "title": "Brain-Computer Interfaces",
-    "date": "2024-08-15",
-    "category": "Neurotechnology",
-    "cover": "https://wartasaya.com/public/presses/1/submission_5_5_coverImage_en_t.jpg",
     "authors": [
       "Abhishekar Reddy Allam",
       "Narasimha Rao Boinapalli",
       "Dipakkumar Kanubhai Sachani",
       "Narayana Reddy Bommu Sridharlakshmi"
     ],
-    "synopsis": "An interdisciplinary introduction to brain-computer interfaces, from neurophysiology and neural signals to signal processing, machine learning, assistive communication and the ethical questions raised by emerging neurotechnology.",
+    "date": "2024",
+    "category": "Neurotechnology",
+    "synopsis": "An interdisciplinary introduction to brain-computer interfaces, neural signals, machine learning and applications of assistive technologies.",
     "keywords": [
-      "Neurotechnology",
-      "Human-machine interaction",
-      "Neurofeedback",
-      "Neurorehabilitation"
+      "Brain-computer interfaces",
+      "Neuroscience",
+      "Neural engineering"
     ],
+    "cover": "assets/covers/B0DFFBMKC8.webp",
+    "publisher": "Warta Saya",
+    "language": "en",
     "isbn": null,
-    "publisher": "Warta Saya",
+    "pages": 102,
+    "plannedAccess": "paid",
+    "currency": "USD",
+    "priceUsd": null,
     "external": "https://www.amazon.com/dp/B0DFFBMKC8",
-    "license": "Legacy catalog displayed CC BY 4.0; edition-specific copyright and distribution terms are being verified.",
-    "plannedAccess": "paid",
-    "currency": "USD",
-    "priceUsd": null
-  },
-  {
-    "id": "B0D9HZPGC5",
-    "title": "Wireless Sensor Networks and Applications",
-    "date": "2024-07-18",
-    "category": "Engineering",
-    "cover": "https://wartasaya.com/public/presses/1/submission_10_10_coverImage_en_t.jpg",
-    "authors": [
-      "Dileep Reddy Goda",
-      "Suman Reddy Mallipeddi",
-      "Aleena Varghese",
-      "Sridhar Reddy Yerram"
-    ],
-    "synopsis": "A structured treatment of sensor networks, their architecture, routing, data dissemination, standards, network performance and future integration with the Internet of Things.",
-    "keywords": [
-      "Wireless sensor networks",
-      "Routing protocols",
-      "IoT",
-      "Energy efficiency"
-    ],
-    "isbn": "978-93-6294-201-2",
-    "publisher": "Warta Saya",
-    "external": "https://www.amazon.com/dp/B0D9HZPGC5",
-    "license": "Legacy catalog displayed CC BY 4.0; edition-specific copyright and distribution terms are being verified.",
-    "plannedAccess": "paid",
-    "currency": "USD",
-    "priceUsd": null
+    "externalStatus": "Existing catalogue or bibliographic reference; live price not verified",
+    "license": "All rights reserved in supplied edition; earlier licences, where applicable, remain in force."
   },
   {
     "id": "B0D7MRJBC3",
-    "title": "Advanced Kali Linux Strategies for Cybersecurity Experts",
-    "date": "2024-07-09",
-    "category": "Cybersecurity",
-    "cover": "https://wartasaya.com/public/presses/1/submission_7_7_coverImage_en_t.jpg",
+    "title": "Advanced Kali Linux: Strategies for Cybersecurity Experts",
     "authors": [
       "Sai Sirisha Maddula",
       "Kishore Mullangi",
       "Vamsi Krishna Yarlagadda",
       "Srinivas Addimulam"
     ],
-    "synopsis": "A professional resource on Kali Linux and cybersecurity, with emphasis on authorized security assessment, ethical practice, defensive hardening, incident response and digital forensics.",
+    "date": "2024",
+    "category": "Cybersecurity",
+    "synopsis": "Examines Kali Linux tools and strategies in authorized security assessment, digital forensics and defensive cybersecurity practice.",
     "keywords": [
       "Kali Linux",
       "Cybersecurity",
-      "Network security",
-      "Digital forensics"
+      "Ethical security testing"
     ],
-    "isbn": null,
+    "cover": "assets/covers/B0D7MRJBC3.webp",
     "publisher": "Warta Saya",
+    "language": "en",
+    "isbn": null,
+    "pages": 218,
+    "plannedAccess": "paid",
+    "currency": "USD",
+    "priceUsd": null,
     "external": "https://www.amazon.com/dp/B0D7MRJBC3",
-    "license": "Legacy catalog displayed CC BY 4.0; edition-specific copyright and distribution terms are being verified.",
-    "plannedAccess": "paid",
-    "currency": "USD",
-    "priceUsd": null
-  },
-  {
-    "id": "B0D8L3Q746",
-    "title": "Python for Beginners: A Comprehensive Guide to Learning Python Programming",
-    "date": "2024-07-01",
-    "category": "Programming",
-    "cover": "https://wartasaya.com/public/presses/1/submission_8_8_coverImage_en_t.jpg",
-    "authors": [
-      "Kanaka Rakesh Varma Kothapalli",
-      "Manzoor Anwar Mohammed",
-      "Rahimoddin Mohammed",
-      "Prasanna Pasam"
-    ],
-    "synopsis": "Designed for students and independent learners, this book introduces Python through syntax, data structures, functions, file handling, object-oriented programming and advanced application topics.",
-    "keywords": [
-      "Python",
-      "Programming fundamentals",
-      "Data structures",
-      "Object-oriented programming"
-    ],
-    "isbn": null,
-    "publisher": "Warta Saya",
-    "external": "https://www.amazon.com/dp/B0D8L3Q746",
-    "license": "Legacy catalog displayed CC BY 4.0; edition-specific copyright and distribution terms are being verified.",
-    "plannedAccess": "paid",
-    "currency": "USD",
-    "priceUsd": null
+    "externalStatus": "Existing catalogue or bibliographic reference; live price not verified",
+    "license": "All rights reserved in supplied edition; earlier licences, where applicable, remain in force."
   },
   {
     "id": "B0D8Z81LQ7",
     "title": "Nanotech and Industrial Systems: Innovations and Applications",
-    "date": "2024-06-06",
-    "category": "Engineering",
-    "cover": "https://wartasaya.com/public/presses/1/submission_4_4_coverImage_en_t.jpg",
     "authors": [
       "Jayadip GhanshyamBhai Tejani",
       "Rajani Pydipalli",
       "Bhavik Patel",
       "Deng Ying"
     ],
-    "synopsis": "Explores nanoparticles, polymerization, industrial engineering and the intersection of nanotechnology with artificial intelligence, robotics, biotechnology and sustainable manufacturing.",
+    "date": "2024",
+    "category": "Engineering",
+    "synopsis": "Examines nanotechnology and industrial systems, including interdisciplinary collaboration and emerging applications in manufacturing.",
     "keywords": [
       "Nanotechnology",
-      "Industrial chemistry",
-      "Polymerization",
-      "Biotechnology"
+      "Industrial systems",
+      "Innovation"
     ],
-    "isbn": null,
+    "cover": "assets/covers/B0D8Z81LQ7.webp",
     "publisher": "Warta Saya",
-    "external": "https://www.amazon.com/dp/B0D8Z81LQ7",
-    "license": "Legacy catalog displayed CC BY 4.0; edition-specific copyright and distribution terms are being verified.",
+    "language": "en",
+    "isbn": null,
+    "pages": 158,
     "plannedAccess": "paid",
     "currency": "USD",
-    "priceUsd": null
+    "priceUsd": null,
+    "external": "https://www.amazon.com/dp/B0D8Z81LQ7",
+    "externalStatus": "Existing catalogue or bibliographic reference; live price not verified",
+    "license": "All rights reserved in supplied edition; earlier licences, where applicable, remain in force."
+  },
+  {
+    "id": "B0D8L3Q746",
+    "title": "Python for Beginners: A Comprehensive Guide to Learning Python Programming",
+    "authors": [
+      "Kanaka Rakesh Varma Kothapalli",
+      "Manzoor Anwar Mohammed",
+      "Rahimoddin Mohammed",
+      "Prasanna Pasam"
+    ],
+    "date": "2024",
+    "category": "Programming",
+    "synopsis": "A structured introduction to Python, covering syntax, control flow, data structures, functions, file handling and object-oriented programming, with practical exercises.",
+    "keywords": [
+      "Python",
+      "Programming",
+      "Computer science"
+    ],
+    "cover": "assets/covers/B0D8L3Q746.webp",
+    "publisher": "Warta Saya",
+    "language": "en",
+    "isbn": null,
+    "pages": 124,
+    "plannedAccess": "paid",
+    "currency": "USD",
+    "priceUsd": null,
+    "external": "https://www.amazon.com/dp/B0D8L3Q746",
+    "externalStatus": "Existing catalogue or bibliographic reference; live price not verified",
+    "license": "All rights reserved in supplied edition; earlier licences, where applicable, remain in force."
+  },
+  {
+    "id": "ai-hr-education-2026",
+    "title": "The Impact of AI on Human Resource Practice and Educational Systems: A Cross Disciplinary Analysis",
+    "authors": [],
+    "date": "2026",
+    "category": "Management & education",
+    "synopsis": "This interdisciplinary edited volume examines AI-driven recruitment, workforce planning, education, assessment, skills development, ethics and the future of learning and work.",
+    "keywords": [
+      "Artificial intelligence",
+      "Human resources",
+      "Education",
+      "Ethics"
+    ],
+    "cover": "assets/covers/ai-hr-education-2026.webp",
+    "publisher": "BR International",
+    "language": "en",
+    "isbn": null,
+    "pages": 194,
+    "plannedAccess": "paid",
+    "currency": "USD",
+    "priceUsd": "3.78",
+    "external": null,
+    "externalStatus": null,
+    "license": "All rights reserved in supplied edition; earlier licences, where applicable, remain in force.",
+    "cataloguePublisher": "Warta Saya",
+    "imprint": "BR International",
+    "priceSource": "Printed Indian MRP (not Amazon offer)",
+    "mrpInr": 349,
+    "exchangeRateInrPerUsd": 92.393791,
+    "priceDate": "2026-12-21",
+    "type": "edited",
+    "editors": [
+      "Alim Al Ayub Ahmed",
+      "Alpana Sharma",
+      "Mohit Kumar Sao",
+      "Aaditya Jain"
+    ],
+    "externalSearch": "https://www.amazon.in/s?k=The+Impact+of+AI+on+Human+Resource+Practice+and+Educational+Systems%3A+A+Cross+Disciplinary+Analysis"
+  },
+  {
+    "id": "B0D9HZPGC5",
+    "title": "Wireless Sensor Networks and Applications",
+    "authors": [
+      "Dileep Reddy Goda",
+      "Suman Reddy Mallipeddi",
+      "Aleena Varghese",
+      "Sridhar Reddy Yerram"
+    ],
+    "date": "2024",
+    "category": "Engineering",
+    "synopsis": "A structured treatment of wireless sensor networks, architecture, routing, standards, applications, performance and future trends.",
+    "keywords": [
+      "Wireless sensor networks",
+      "Routing",
+      "Network standards",
+      "Internet of Things"
+    ],
+    "cover": "assets/covers/B0D9HZPGC5.webp",
+    "publisher": "BR International",
+    "language": "en",
+    "isbn": "978-93-6294-201-2",
+    "pages": 221,
+    "plannedAccess": "paid",
+    "currency": "USD",
+    "priceUsd": "4.86",
+    "external": "https://www.amazon.com/dp/B0D9HZPGC5",
+    "externalStatus": "Existing catalogue or bibliographic reference; live price not verified",
+    "license": "All rights reserved in supplied edition; earlier licences, where applicable, remain in force.",
+    "cataloguePublisher": "Warta Saya",
+    "imprint": "BR International",
+    "priceSource": "Printed Indian MRP (not Amazon offer)",
+    "mrpInr": 449,
+    "exchangeRateInrPerUsd": 92.393791,
+    "priceDate": "2026-12-21"
   },
   {
     "id": "2",
@@ -215,6 +415,11 @@
     "imprint": "Booksclinic Publishing",
     "plannedAccess": "paid",
     "currency": "USD",
-    "priceUsd": null
+    "priceUsd": "4.33",
+    "legacyRecord": true,
+    "priceSource": "Legacy catalogue listed INR 400 (not Amazon offer)",
+    "mrpInr": 400,
+    "exchangeRateInrPerUsd": 92.393791,
+    "priceDate": "2026-12-21"
   }
 ]
