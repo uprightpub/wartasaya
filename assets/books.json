@@ -1,5 +1,44 @@
 [
   {
+    "id": "ai-hr-education-2026",
+    "title": "The Impact of AI on Human Resource Practice and Educational Systems: A Cross Disciplinary Analysis",
+    "authors": [],
+    "date": "2026",
+    "category": "Management & education",
+    "synopsis": "This interdisciplinary edited volume examines AI-driven recruitment, workforce planning, education, assessment, skills development, ethics and the future of learning and work.",
+    "keywords": [
+      "Artificial intelligence",
+      "Human resources",
+      "Education",
+      "Ethics"
+    ],
+    "cover": "assets/covers/ai-hr-education-2026.webp",
+    "publisher": "BR International",
+    "language": "en",
+    "isbn": null,
+    "pages": 194,
+    "plannedAccess": "paid",
+    "currency": "USD",
+    "priceUsd": "3.78",
+    "external": null,
+    "externalStatus": null,
+    "license": "All rights reserved in supplied edition; earlier licences, where applicable, remain in force.",
+    "cataloguePublisher": "Warta Saya",
+    "imprint": "BR International",
+    "priceSource": "Printed Indian MRP (not Amazon offer)",
+    "mrpInr": 349,
+    "exchangeRateInrPerUsd": 92.393791,
+    "priceDate": "2026-12-21",
+    "type": "edited",
+    "editors": [
+      "Alim Al Ayub Ahmed",
+      "Alpana Sharma",
+      "Mohit Kumar Sao",
+      "Aaditya Jain"
+    ],
+    "externalSearch": "https://www.amazon.in/s?k=The+Impact+of+AI+on+Human+Resource+Practice+and+Educational+Systems%3A+A+Cross+Disciplinary+Analysis"
+  },
+  {
     "id": "B0FV2ZJBCP",
     "title": "Transforming Cancer Diagnosis with Next-Generation AI: Tumor Genomics and Precision-Targeted Therapies",
     "authors": [
@@ -21,10 +60,12 @@
     "pages": 156,
     "plannedAccess": "paid",
     "currency": "USD",
-    "priceUsd": null,
+    "priceUsd": "9.99",
     "external": "https://www.amazon.com/dp/B0FV2ZJBCP",
     "externalStatus": "Existing catalogue or bibliographic reference; live price not verified",
-    "license": "All rights reserved in supplied edition; earlier licences, where applicable, remain in force."
+    "license": "All rights reserved in supplied edition; earlier licences, where applicable, remain in force.",
+    "priceSource": "Publisher-confirmed USD price",
+    "priceDate": "2026-12-21"
   },
   {
     "id": "B0FP358KG5",
@@ -48,11 +89,13 @@
     "pages": 164,
     "plannedAccess": "paid",
     "currency": "USD",
-    "priceUsd": null,
+    "priceUsd": "20.00",
     "external": "https://www.amazon.com/dp/B0FP358KG5",
     "externalStatus": "Existing catalogue or bibliographic reference; live price not verified",
     "license": "All rights reserved in supplied edition; earlier licences, where applicable, remain in force.",
-    "authorAbstract": "Accounting 5.0: Artificial Intelligence for the Digital CFO explores how AI, automation, and predictive analytics are revolutionizing the finance profession. The book traces the evolution of accounting from manual systems to intelligent platforms, highlighting the CFO’s transition from compliance-focused steward to strategic digital leader. With real-world case studies, conceptual frameworks, and practical insights, it provides readers-students, professionals, and executives-with tools to navigate the opportunities and challenges of digital transformation. By blending theory and practice, it shows how Accounting 5.0 empowers organizations to enhance decision-making, strengthen governance, and create sustainable long-term value."
+    "authorAbstract": "Accounting 5.0: Artificial Intelligence for the Digital CFO explores how AI, automation, and predictive analytics are revolutionizing the finance profession. The book traces the evolution of accounting from manual systems to intelligent platforms, highlighting the CFO’s transition from compliance-focused steward to strategic digital leader. With real-world case studies, conceptual frameworks, and practical insights, it provides readers-students, professionals, and executives-with tools to navigate the opportunities and challenges of digital transformation. By blending theory and practice, it shows how Accounting 5.0 empowers organizations to enhance decision-making, strengthen governance, and create sustainable long-term value.",
+    "priceSource": "Publisher-confirmed USD price",
+    "priceDate": "2026-12-21"
   },
   {
     "id": "B0FM46FPKY",
@@ -76,10 +119,12 @@
     "pages": 201,
     "plannedAccess": "paid",
     "currency": "USD",
-    "priceUsd": null,
+    "priceUsd": "28.58",
     "external": "https://www.amazon.com/dp/B0FM46FPKY",
     "externalStatus": "Existing catalogue or bibliographic reference; live price not verified",
-    "license": "All rights reserved in supplied edition; earlier licences, where applicable, remain in force."
+    "license": "All rights reserved in supplied edition; earlier licences, where applicable, remain in force.",
+    "priceSource": "Publisher-confirmed USD price",
+    "priceDate": "2026-12-21"
   },
   {
     "id": "B0DTM648PJ",
@@ -138,6 +183,37 @@
     "external": "https://www.amazon.com/dp/B0DTNX3D7N",
     "externalStatus": "Existing catalogue or bibliographic reference; live price not verified",
     "license": "All rights reserved in supplied edition; earlier licences, where applicable, remain in force."
+  },
+  {
+    "id": "B0FK6Z71V8",
+    "title": "Accounting Terminology",
+    "authors": [
+      "Alim Al Ayub Ahmed"
+    ],
+    "date": "2025",
+    "category": "Accounting & finance",
+    "synopsis": "A reference work on accounting concepts and terminology, covering financial, managerial, cost, international, public-sector and specialized accounting practices.",
+    "keywords": [
+      "Accounting terminology",
+      "Financial accounting",
+      "Management accounting",
+      "Accounting reference"
+    ],
+    "cover": "assets/covers/B0FK6Z71V8.webp",
+    "publisher": "Warta Saya",
+    "imprint": "I-Proclaim Press",
+    "language": "en",
+    "pages": 219,
+    "plannedAccess": "paid",
+    "currency": "USD",
+    "priceUsd": "8.58",
+    "priceSource": "Publisher-confirmed USD price",
+    "priceDate": "2026-12-21",
+    "external": "https://www.amazon.com/dp/B0FK6Z71V8",
+    "externalStatus": "Publisher-supplied Amazon link",
+    "license": "All rights reserved in supplied edition; earlier licences, where applicable, remain in force.",
+    "editionNote": "Second edition (2025) as identified on the supplied cover; original publication credit: I-Proclaim Press, September 2011. The interior lists ISBN 984-32-2585-7 for the earlier publication; second-edition ISBN is not confirmed.",
+    "edition": "2"
   },
   {
     "id": "B0DFMRFMFP",
@@ -314,45 +390,6 @@
     "license": "All rights reserved in supplied edition; earlier licences, where applicable, remain in force."
   },
   {
-    "id": "ai-hr-education-2026",
-    "title": "The Impact of AI on Human Resource Practice and Educational Systems: A Cross Disciplinary Analysis",
-    "authors": [],
-    "date": "2026",
-    "category": "Management & education",
-    "synopsis": "This interdisciplinary edited volume examines AI-driven recruitment, workforce planning, education, assessment, skills development, ethics and the future of learning and work.",
-    "keywords": [
-      "Artificial intelligence",
-      "Human resources",
-      "Education",
-      "Ethics"
-    ],
-    "cover": "assets/covers/ai-hr-education-2026.webp",
-    "publisher": "BR International",
-    "language": "en",
-    "isbn": null,
-    "pages": 194,
-    "plannedAccess": "paid",
-    "currency": "USD",
-    "priceUsd": "3.78",
-    "external": null,
-    "externalStatus": null,
-    "license": "All rights reserved in supplied edition; earlier licences, where applicable, remain in force.",
-    "cataloguePublisher": "Warta Saya",
-    "imprint": "BR International",
-    "priceSource": "Printed Indian MRP (not Amazon offer)",
-    "mrpInr": 349,
-    "exchangeRateInrPerUsd": 92.393791,
-    "priceDate": "2026-12-21",
-    "type": "edited",
-    "editors": [
-      "Alim Al Ayub Ahmed",
-      "Alpana Sharma",
-      "Mohit Kumar Sao",
-      "Aaditya Jain"
-    ],
-    "externalSearch": "https://www.amazon.in/s?k=The+Impact+of+AI+on+Human+Resource+Practice+and+Educational+Systems%3A+A+Cross+Disciplinary+Analysis"
-  },
-  {
     "id": "B0D9HZPGC5",
     "title": "Wireless Sensor Networks and Applications",
     "authors": [
@@ -387,6 +424,41 @@
     "mrpInr": 449,
     "exchangeRateInrPerUsd": 92.393791,
     "priceDate": "2026-12-21"
+  },
+  {
+    "id": "9362947196",
+    "title": "Data Science and Analytics",
+    "authors": [
+      "Md Abul Khair",
+      "Alim Al Ayub Ahmed",
+      "Janaki Rama Phanendra Kumar Ande"
+    ],
+    "date": "2024",
+    "category": "Data science",
+    "synopsis": "An introduction to data science and analytics, covering machine learning fundamentals, exploratory data analysis, big data, data visualization, AI, automation and responsible AI.",
+    "keywords": [
+      "Data science",
+      "Analytics",
+      "Machine learning",
+      "Big data",
+      "Responsible AI"
+    ],
+    "cover": "assets/covers/9362947196.webp",
+    "publisher": "BR International",
+    "cataloguePublisher": "Warta Saya",
+    "imprint": "BR International",
+    "language": "en",
+    "isbn": "978-93-6294-719-2",
+    "pages": 229,
+    "plannedAccess": "paid",
+    "currency": "USD",
+    "priceUsd": "4.50",
+    "priceSource": "Publisher-confirmed USD price",
+    "priceDate": "2026-12-21",
+    "external": "https://www.amazon.in/dp/9362947196/?th=1",
+    "externalStatus": "Publisher-supplied Amazon link",
+    "license": "All rights reserved in supplied edition; earlier licences, where applicable, remain in force.",
+    "edition": "1"
   },
   {
     "id": "2",
