@@ -1,0 +1,220 @@
+[
+  {
+    "id": "B0DFMRFMFP",
+    "title": "Cyber Security in Business Management",
+    "date": "2024-08-28",
+    "category": "Cybersecurity",
+    "cover": "https://wartasaya.com/public/presses/1/submission_9_9_coverImage_en_t.jpg",
+    "authors": [
+      "SSMLG Gudimetla Naga Venkata",
+      "Abhishake Reddy Onteddu",
+      "RamMohan Reddy Kundavaram",
+      "Arun Kumar Sandu"
+    ],
+    "synopsis": "A guide to aligning cybersecurity with business objectives, assessing digital risks, protecting information assets and building resilient governance and compliance practices.",
+    "keywords": [
+      "Business strategy",
+      "Risk management",
+      "Data protection",
+      "Regulatory compliance"
+    ],
+    "isbn": null,
+    "publisher": "Warta Saya",
+    "external": "https://www.amazon.com/dp/B0DFMRFMFP",
+    "license": "Legacy catalog displayed CC BY 4.0; edition-specific copyright and distribution terms are being verified.",
+    "plannedAccess": "paid",
+    "currency": "USD",
+    "priceUsd": null
+  },
+  {
+    "id": "B0DFFS36DS",
+    "title": "DevOps for Software Engineers",
+    "date": "2024-08-27",
+    "category": "Software engineering",
+    "cover": "https://wartasaya.com/public/presses/1/submission_6_6_coverImage_en_t.jpg",
+    "authors": [
+      "Srinikhita Kothapalli",
+      "Pavan Kumar Gade",
+      "Hari Priya Kommineni",
+      "Aditya Manikyala"
+    ],
+    "synopsis": "An introduction to the practices that connect software development and operations, including continuous integration and delivery, infrastructure as code, software testing, monitoring and security.",
+    "keywords": [
+      "CI/CD",
+      "Automation",
+      "Infrastructure as code",
+      "Software development"
+    ],
+    "isbn": null,
+    "publisher": "Warta Saya",
+    "external": "https://www.amazon.com/dp/B0DFFS36DS",
+    "license": "Legacy catalog displayed CC BY 4.0; edition-specific copyright and distribution terms are being verified.",
+    "plannedAccess": "paid",
+    "currency": "USD",
+    "priceUsd": null
+  },
+  {
+    "id": "B0DFFBMKC8",
+    "title": "Brain-Computer Interfaces",
+    "date": "2024-08-15",
+    "category": "Neurotechnology",
+    "cover": "https://wartasaya.com/public/presses/1/submission_5_5_coverImage_en_t.jpg",
+    "authors": [
+      "Abhishekar Reddy Allam",
+      "Narasimha Rao Boinapalli",
+      "Dipakkumar Kanubhai Sachani",
+      "Narayana Reddy Bommu Sridharlakshmi"
+    ],
+    "synopsis": "An interdisciplinary introduction to brain-computer interfaces, from neurophysiology and neural signals to signal processing, machine learning, assistive communication and the ethical questions raised by emerging neurotechnology.",
+    "keywords": [
+      "Neurotechnology",
+      "Human-machine interaction",
+      "Neurofeedback",
+      "Neurorehabilitation"
+    ],
+    "isbn": null,
+    "publisher": "Warta Saya",
+    "external": "https://www.amazon.com/dp/B0DFFBMKC8",
+    "license": "Legacy catalog displayed CC BY 4.0; edition-specific copyright and distribution terms are being verified.",
+    "plannedAccess": "paid",
+    "currency": "USD",
+    "priceUsd": null
+  },
+  {
+    "id": "B0D9HZPGC5",
+    "title": "Wireless Sensor Networks and Applications",
+    "date": "2024-07-18",
+    "category": "Engineering",
+    "cover": "https://wartasaya.com/public/presses/1/submission_10_10_coverImage_en_t.jpg",
+    "authors": [
+      "Dileep Reddy Goda",
+      "Suman Reddy Mallipeddi",
+      "Aleena Varghese",
+      "Sridhar Reddy Yerram"
+    ],
+    "synopsis": "A structured treatment of sensor networks, their architecture, routing, data dissemination, standards, network performance and future integration with the Internet of Things.",
+    "keywords": [
+      "Wireless sensor networks",
+      "Routing protocols",
+      "IoT",
+      "Energy efficiency"
+    ],
+    "isbn": "978-93-6294-201-2",
+    "publisher": "Warta Saya",
+    "external": "https://www.amazon.com/dp/B0D9HZPGC5",
+    "license": "Legacy catalog displayed CC BY 4.0; edition-specific copyright and distribution terms are being verified.",
+    "plannedAccess": "paid",
+    "currency": "USD",
+    "priceUsd": null
+  },
+  {
+    "id": "B0D7MRJBC3",
+    "title": "Advanced Kali Linux Strategies for Cybersecurity Experts",
+    "date": "2024-07-09",
+    "category": "Cybersecurity",
+    "cover": "https://wartasaya.com/public/presses/1/submission_7_7_coverImage_en_t.jpg",
+    "authors": [
+      "Sai Sirisha Maddula",
+      "Kishore Mullangi",
+      "Vamsi Krishna Yarlagadda",
+      "Srinivas Addimulam"
+    ],
+    "synopsis": "A professional resource on Kali Linux and cybersecurity, with emphasis on authorized security assessment, ethical practice, defensive hardening, incident response and digital forensics.",
+    "keywords": [
+      "Kali Linux",
+      "Cybersecurity",
+      "Network security",
+      "Digital forensics"
+    ],
+    "isbn": null,
+    "publisher": "Warta Saya",
+    "external": "https://www.amazon.com/dp/B0D7MRJBC3",
+    "license": "Legacy catalog displayed CC BY 4.0; edition-specific copyright and distribution terms are being verified.",
+    "plannedAccess": "paid",
+    "currency": "USD",
+    "priceUsd": null
+  },
+  {
+    "id": "B0D8L3Q746",
+    "title": "Python for Beginners: A Comprehensive Guide to Learning Python Programming",
+    "date": "2024-07-01",
+    "category": "Programming",
+    "cover": "https://wartasaya.com/public/presses/1/submission_8_8_coverImage_en_t.jpg",
+    "authors": [
+      "Kanaka Rakesh Varma Kothapalli",
+      "Manzoor Anwar Mohammed",
+      "Rahimoddin Mohammed",
+      "Prasanna Pasam"
+    ],
+    "synopsis": "Designed for students and independent learners, this book introduces Python through syntax, data structures, functions, file handling, object-oriented programming and advanced application topics.",
+    "keywords": [
+      "Python",
+      "Programming fundamentals",
+      "Data structures",
+      "Object-oriented programming"
+    ],
+    "isbn": null,
+    "publisher": "Warta Saya",
+    "external": "https://www.amazon.com/dp/B0D8L3Q746",
+    "license": "Legacy catalog displayed CC BY 4.0; edition-specific copyright and distribution terms are being verified.",
+    "plannedAccess": "paid",
+    "currency": "USD",
+    "priceUsd": null
+  },
+  {
+    "id": "B0D8Z81LQ7",
+    "title": "Nanotech and Industrial Systems: Innovations and Applications",
+    "date": "2024-06-06",
+    "category": "Engineering",
+    "cover": "https://wartasaya.com/public/presses/1/submission_4_4_coverImage_en_t.jpg",
+    "authors": [
+      "Jayadip GhanshyamBhai Tejani",
+      "Rajani Pydipalli",
+      "Bhavik Patel",
+      "Deng Ying"
+    ],
+    "synopsis": "Explores nanoparticles, polymerization, industrial engineering and the intersection of nanotechnology with artificial intelligence, robotics, biotechnology and sustainable manufacturing.",
+    "keywords": [
+      "Nanotechnology",
+      "Industrial chemistry",
+      "Polymerization",
+      "Biotechnology"
+    ],
+    "isbn": null,
+    "publisher": "Warta Saya",
+    "external": "https://www.amazon.com/dp/B0D8Z81LQ7",
+    "license": "Legacy catalog displayed CC BY 4.0; edition-specific copyright and distribution terms are being verified.",
+    "plannedAccess": "paid",
+    "currency": "USD",
+    "priceUsd": null
+  },
+  {
+    "id": "2",
+    "title": "Information System of Human Resource Management based on Cloud Computing, IOT and 5g Networks",
+    "date": "2023-11-20",
+    "category": "Management",
+    "cover": "https://wartasaya.com/public/presses/1/submission_2_2_coverImage_en_t.jpg",
+    "authors": [
+      "Katyayani Jasti",
+      "Harshith Desamsetti",
+      "Sheeba T",
+      "G. Abirami"
+    ],
+    "synopsis": "An academic book on human resource management information systems and their relationship to cloud computing, IoT and 5G networks.",
+    "keywords": [
+      "Human resource management",
+      "Cloud computing",
+      "IoT",
+      "5G networks"
+    ],
+    "isbn": "978-93-5823-251-6",
+    "publisher": "Booksclinic Publishing",
+    "external": null,
+    "license": "Legacy catalog displayed CC BY 4.0; edition-specific copyright and distribution terms are being verified.",
+    "cataloguePublisher": "Warta Saya",
+    "imprint": "Booksclinic Publishing",
+    "plannedAccess": "paid",
+    "currency": "USD",
+    "priceUsd": null
+  }
+]

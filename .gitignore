@@ -1,0 +1,8 @@
+# Do not commit paid PDFs or merchant credentials
+*.pdf
+*.zip
+.env
+.env.*
+.dev.vars
+.dev.vars.*
+__pycache__/
