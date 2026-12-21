@@ -700,5 +700,40 @@
     "priceSource": "Publisher-confirmed USD price",
     "priceDate": "2026-12-21",
     "license": "All rights reserved in supplied edition; earlier licences, where applicable, remain in force."
+  },
+  {
+    "id": "9789395439329",
+    "catalogNumber": "19",
+    "title": "Supply Chain Management: Strategy, Planning and Operation",
+    "authors": [
+      "Vineel Mouli Natakam",
+      "Raghunath Kashyap Karanam",
+      "Niravkumar Dhameliya",
+      "Sai Charan Reddy Vennapusa"
+    ],
+    "date": "2024",
+    "category": "Supply chain management",
+    "synopsis": "A textbook connecting supply chain strategy with practical planning and operations, covering network design, demand forecasting, inventory management, logistics, risk management and coordination.",
+    "keywords": [
+      "Supply chain management",
+      "Strategy",
+      "Planning",
+      "Operations",
+      "Inventory management",
+      "Logistics"
+    ],
+    "cover": "assets/covers/9789395439329.webp",
+    "publisher": "IGI Global",
+    "cataloguePublisher": "Warta Saya",
+    "language": "en",
+    "isbn": "978-93-95439-32-9",
+    "pages": 152,
+    "edition": "1",
+    "plannedAccess": "paid",
+    "currency": "USD",
+    "priceUsd": "7.50",
+    "priceSource": "Publisher-confirmed USD price",
+    "priceDate": "2026-12-21",
+    "license": "All rights reserved in supplied edition; earlier licences, where applicable, remain in force."
   }
 ]
