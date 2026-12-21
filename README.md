@@ -39,3 +39,5 @@ Official references:
 - Publisher-confirmed USD catalogue prices (21 December 2026): Transforming Cancer Diagnosis $9.99, Accounting 5.0 $20.00, Accounting for Derivatives $28.58, Accounting Terminology $8.58, Data Science and Analytics $4.50. These are not independently verified Amazon prices. The second-edition ISBN of Accounting Terminology is not confirmed.
 
 - All 16 titles have USD catalogue prices. Eight further Amazon reference links and their USD prices were provided by the publisher; edited volume price updated to USD 5.00. Its printed MRP remains a historical reference only. The two remaining converted MRP prices are unchanged.
+
+- Public book URLs use permanent catalogue numbers /catalog/1/ through /catalog/16/. Internal IDs (ASIN or stable record key) remain unchanged for price and checkout. The old /catalog/book/{id}/ routes are retained as client-side redirect pages, not HTTP 301 redirects; they are excluded from the sitemap. Directory links omit index.html. Do not renumber existing books. For future books assign the next unused catalogue number.

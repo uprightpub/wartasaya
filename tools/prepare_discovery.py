@@ -77,11 +77,11 @@ def main():
     ap=argparse.ArgumentParser()
     ap.add_argument('--launch',action='store_true',help='Enable crawling only when the final custom domain is ready.')
     args=ap.parse_args()
-    books={b['id']:b for b in BOOKS}
-    pages=sorted(ROOT.rglob('index.html'))
+    books={str(b['catalogNumber']):b for b in BOOKS}
+    pages=sorted(p for p in ROOT.rglob('index.html') if not p.relative_to(ROOT).as_posix().startswith('catalog/book/'))
     if not pages: raise SystemExit('No pages found')
     for b in BOOKS:
-        if not (ROOT/'catalog/book'/b['id']/'index.html').exists():
+        if not (ROOT/'catalog'/str(b['catalogNumber'])/'index.html').exists():
             raise SystemExit('Create the book detail page first: '+b['id'])
     urls=[]
     for p in pages:
@@ -96,7 +96,7 @@ def main():
         desc=unescape(re.search(r'<meta name="description" content="([^"]*)">',s).group(1))
         block=f'<link rel="canonical" href="{url}">'+tag('robots','noindex,nofollow' if checkout else ('index,follow,max-image-preview:large' if args.launch else 'noindex,follow'))
         block+=tag('og:title',title,'property')+tag('og:description',desc,'property')+tag('og:url',url,'property')+tag('og:site_name','Warta Saya','property')+tag('twitter:card','summary')
-        b=books.get(p.parent.name) if p.parent.parent.name=='book' else None
+        b=books.get(p.parent.name) if p.parent.parent==ROOT/'catalog' else None
         if b:
             s,metadata,data=update_book(s,b,url)
             block+=tag('og:type','book','property')+tag('og:image',data['image'],'property')+metadata
@@ -105,12 +105,12 @@ def main():
             if p==ROOT/'index.html':
                 block+=ld({'@context':'https://schema.org','@graph':[ORG,{'@type':'WebSite','@id':BASE+'#website','url':BASE,'name':'Warta Saya','publisher':{'@id':BASE+'#publisher'}}]})
             elif p==ROOT/'catalog/index.html':
-                block+=ld({'@context':'https://schema.org','@type':'CollectionPage','name':'Warta Saya book catalogue','url':url,'mainEntity':{'@type':'ItemList','itemListElement':[{'@type':'ListItem','position':i,'url':BASE+'catalog/book/'+b['id']+'/','name':b['title']} for i,b in enumerate(BOOKS,1)]}})
+                block+=ld({'@context':'https://schema.org','@type':'CollectionPage','name':'Warta Saya book catalogue','url':url,'mainEntity':{'@type':'ItemList','itemListElement':[{'@type':'ListItem','position':i,'url':BASE+'catalog/'+str(b['catalogNumber'])+'/','name':b['title']} for i,b in enumerate(BOOKS,1)]}})
             elif p==ROOT/'journals/index.html':
                 block+=ld({'@context':'https://schema.org','@type':'Periodical','name':'Malaysian Journal of Medical and Biological Research','alternateName':'MJMBR','url':'https://mjmbr.my/','issn':['2313-0008','2313-0016'],'publisher':ORG})
         p.write_text(replace_block(s,block))
     template=(ROOT/'assets/checkout-preview.template.js').read_text()
-    public_fields=('id','title','authors','editors','cover','priceUsd')
+    public_fields=('id','catalogNumber','title','authors','editors','cover','priceUsd')
     (ROOT/'assets/checkout-preview.js').write_text(template.replace('/*BOOKS*/[]',json.dumps([{k:b.get(k) for k in public_fields} for b in BOOKS],ensure_ascii=False)))
     ET.register_namespace('','http://www.sitemaps.org/schemas/sitemap/0.9')
     ns='{http://www.sitemaps.org/schemas/sitemap/0.9}'

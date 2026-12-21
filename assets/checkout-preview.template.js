@@ -7,7 +7,7 @@ document.addEventListener('DOMContentLoaded',()=>{
   $('checkout-title').textContent=book.title;
   $('checkout-authors').textContent=(book.editors?.length ? book.editors : book.authors).join(' · ');
   const cover=$('checkout-cover');cover.src=new URL(book.cover,new URL('../',location.href)).href;cover.alt=book.title+' cover';cover.hidden=false;
-  $('checkout-back').href='../catalog/book/'+encodeURIComponent(book.id)+'/index.html';
+  $('checkout-back').href='../catalog/'+encodeURIComponent(book.catalogNumber)+'/';
   if(typeof book.priceUsd==='string' && /^\d+\.\d{2}$/.test(book.priceUsd)) $('checkout-price').textContent='USD '+book.priceUsd;
   // Deliberately no payment SDK, success simulation or download release in this preview.
 });
