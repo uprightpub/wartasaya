@@ -664,5 +664,41 @@
     "priceSource": "Publisher-confirmed USD price",
     "priceDate": "2026-12-21",
     "license": "All rights reserved in supplied edition; earlier licences, where applicable, remain in force."
+  },
+  {
+    "id": "9788196544447",
+    "catalogNumber": "18",
+    "title": "Digital Electronics and Logic Design",
+    "authors": [
+      "Priyanka R. Patil",
+      "Pavani Surarapu",
+      "Doddavarapu Sreenu Babu",
+      "Vishal Reddy Vadiyala"
+    ],
+    "date": "2024",
+    "category": "Electronics",
+    "synopsis": "A foundational textbook on digital electronics and logic design, covering Boolean algebra, arithmetic and combinational circuits, flip-flops, data transfer, computer organization, input-output systems and memory organization.",
+    "keywords": [
+      "Digital electronics",
+      "Logic design",
+      "Boolean algebra",
+      "Combinational circuits",
+      "Flip-flops",
+      "Computer organization"
+    ],
+    "cover": "assets/covers/9788196544447.webp",
+    "publisher": "BR International",
+    "cataloguePublisher": "Warta Saya",
+    "imprint": "BR International",
+    "language": "en",
+    "isbn": "978-81-965444-4-7",
+    "pages": 194,
+    "edition": "1",
+    "plannedAccess": "paid",
+    "currency": "USD",
+    "priceUsd": "5.00",
+    "priceSource": "Publisher-confirmed USD price",
+    "priceDate": "2026-12-21",
+    "license": "All rights reserved in supplied edition; earlier licences, where applicable, remain in force."
   }
 ]
