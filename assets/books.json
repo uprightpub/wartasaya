@@ -2632,5 +2632,194 @@
         "kind": "entry"
       }
     ]
+  },
+  {
+    "id": "machine-learning-2024",
+    "catalogNumber": "20",
+    "title": "Machine Learning",
+    "authors": [
+      "Milad Mohseni",
+      "Jagadish R M",
+      "Ravikiran Mahadasa",
+      "K Purushotam Naidu"
+    ],
+    "date": "2024",
+    "category": "Artificial intelligence",
+    "synopsis": "A textbook introducing machine learning fundamentals, data preparation, regression, classification, clustering, ensemble modelling, deep learning, statistical methods and practical applications in healthcare, retail, image recognition, traffic and stock market prediction.",
+    "keywords": [
+      "Machine learning",
+      "Data preparation",
+      "Regression",
+      "Classification",
+      "Clustering",
+      "Deep learning",
+      "Statistics"
+    ],
+    "cover": "assets/covers/machine-learning-2024.webp",
+    "publisher": "BR International",
+    "cataloguePublisher": "Warta Saya",
+    "imprint": "BR International",
+    "language": "en",
+    "pages": 319,
+    "edition": "1",
+    "plannedAccess": "paid",
+    "currency": "USD",
+    "priceUsd": "5.25",
+    "priceSource": "Publisher-confirmed USD price",
+    "priceDate": "2026-12-21",
+    "license": "All rights reserved in supplied edition; earlier licences, where applicable, remain in force.",
+    "contents": [
+      {
+        "title": "Unit I: Machine Learning Basics",
+        "page": "1",
+        "kind": "group"
+      },
+      {
+        "title": "Chapter 1: What is Machine Learning",
+        "page": "2–11",
+        "kind": "entry"
+      },
+      {
+        "title": "Chapter 2: Machine Learning Categories",
+        "page": "12–22",
+        "kind": "entry"
+      },
+      {
+        "title": "Chapter 3: Machine Learning Toolbox",
+        "page": "23–31",
+        "kind": "entry"
+      },
+      {
+        "title": "Chapter 4: Scrubbing the Data",
+        "page": "32–46",
+        "kind": "entry"
+      },
+      {
+        "title": "Chapter 5: Setting up the Data",
+        "page": "47–56",
+        "kind": "entry"
+      },
+      {
+        "title": "Unit II: Algorithms in Machine Learning",
+        "page": "57",
+        "kind": "group"
+      },
+      {
+        "title": "Chapter 1: Regression algorithm",
+        "page": "58–73",
+        "kind": "entry"
+      },
+      {
+        "title": "Chapter 2: Classification",
+        "page": "74–95",
+        "kind": "entry"
+      },
+      {
+        "title": "Chapter 3: Clustering",
+        "page": "96–111",
+        "kind": "entry"
+      },
+      {
+        "title": "Chapter 4: Ensemble Modelling",
+        "page": "112–117",
+        "kind": "entry"
+      },
+      {
+        "title": "Chapter 5: Model Optimization",
+        "page": "118–124",
+        "kind": "entry"
+      },
+      {
+        "title": "Unit III: Deep Learning",
+        "page": "125",
+        "kind": "group"
+      },
+      {
+        "title": "Chapter 1: Deep belief Networks",
+        "page": "126–136",
+        "kind": "entry"
+      },
+      {
+        "title": "Chapter 2: Stacked denoising Autoencoder",
+        "page": "137–141",
+        "kind": "entry"
+      },
+      {
+        "title": "Chapter 3: Convolutional Neural Networks",
+        "page": "142–152",
+        "kind": "entry"
+      },
+      {
+        "title": "Chapter 4: Feature Engineering",
+        "page": "153–168",
+        "kind": "entry"
+      },
+      {
+        "title": "Chapter 5: Model Building",
+        "page": "169–176",
+        "kind": "entry"
+      },
+      {
+        "title": "Unit IV: Statistics in Machine Learning",
+        "page": "177",
+        "kind": "group"
+      },
+      {
+        "title": "Chapter 1: Central Limit Theorem",
+        "page": "178–184",
+        "kind": "entry"
+      },
+      {
+        "title": "Chapter 2: Covariance and Correlation",
+        "page": "185–196",
+        "kind": "entry"
+      },
+      {
+        "title": "Chapter 3: Hypothesis testing",
+        "page": "197–205",
+        "kind": "entry"
+      },
+      {
+        "title": "Chapter 4: Confusion matrix",
+        "page": "206–210",
+        "kind": "entry"
+      },
+      {
+        "title": "Chapter 5: Gaussian Distribution",
+        "page": "211–215",
+        "kind": "entry"
+      },
+      {
+        "title": "Unit V: Applications of Advanced Machine Learning",
+        "page": "216",
+        "kind": "group"
+      },
+      {
+        "title": "Chapter 1: Healthcare",
+        "page": "217–236",
+        "kind": "entry"
+      },
+      {
+        "title": "Chapter 2: Retail",
+        "page": "237–248",
+        "kind": "entry"
+      },
+      {
+        "title": "Chapter 3: Image Recognition",
+        "page": "249–265",
+        "kind": "entry"
+      },
+      {
+        "title": "Chapter 4: Traffic Prediction",
+        "page": "266–276",
+        "kind": "entry"
+      },
+      {
+        "title": "Chapter 5: Stock market prediction",
+        "page": "277–314",
+        "kind": "entry"
+      }
+    ],
+    "contentsNote": "Chapter 2 of Unit III follows the chapter opening, correcting a typographical error in the printed contents."
   }
 ]
