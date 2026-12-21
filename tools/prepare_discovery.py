@@ -43,7 +43,6 @@ def update_book(s,b,url):
                           'position':c['number'],'author':[{'@type':'Person','name':n} for n in c['authors']],
                           'pageStart':c['pageStart'],'pageEnd':c['pageEnd']} for c in b['chapters']]
     if b.get('pages'): data['numberOfPages']=b['pages']
-    if b.get('isbn'): data['isbn']=b['isbn']
     if b.get('language'): data['inLanguage']=b['language']
     if b.get('cataloguePublisher'): data['isPartOf']={'@type':'CollectionPage','@id':BASE+'catalog/','name':'Warta Saya book catalogue'}
     if b.get('doi'): data['identifier']={'@type':'PropertyValue','propertyID':'DOI','value':b['doi']}
@@ -54,7 +53,6 @@ def update_book(s,b,url):
     if b.get('editors'):
         tags.extend(tag('citation_editor',a) for a in b['editors'])
         tags.extend(tag('DC.contributor',a) for a in b['editors'])
-    if b.get('isbn'): tags.append(tag('citation_isbn',b['isbn']))
     if b.get('doi'): tags.append(tag('citation_doi',b['doi']))
     if b.get('language'): tags.append(tag('citation_language',b['language']))
     # Public PDF only when owner has confirmed rights and local PDF exists.

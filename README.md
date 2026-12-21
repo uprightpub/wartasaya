@@ -4,7 +4,7 @@ This is a static website preview for wartasaya.com. No DNS changes, no live paym
 ## Search visibility and scholarly discovery
 The landing page remains book-first, with a compact MJMBR section linking to its separate journal site. The journal is not treated as a book, and journal articles are not duplicated here.
 
-For every existing and future book, keep one stable HTML detail URL and one entry in `assets/books.json`. Preserve the original edition publisher, author order, date and identifiers. Add verified ISBN, DOI, language and author-written abstract as available; never invent identifiers. The `authorAbstract` field replaces the editorial synopsis in the visible book description when supplied. The metadata preparer adds canonical URLs, Book JSON-LD, citation and Dublin Core metadata, social metadata and sitemap entries. No DOI or ISBN is inferred from an ASIN.
+For every existing and future book, keep one stable HTML detail URL and one entry in `assets/books.json`. Preserve the original edition publisher, author order, date and identifiers. Add verified DOI, language and author-written abstract as available; do not publish ISBNs in website pages or scholarly metadata. Never invent identifiers. The `authorAbstract` field replaces the editorial synopsis in the visible book description when supplied. The metadata preparer adds canonical URLs, Book JSON-LD, citation and Dublin Core metadata, social metadata and sitemap entries. No DOI or ISBN is inferred from an ASIN.
 
 ### Publishing workflow
 1. Create a new detail page using an existing book page as a template and update both the home and catalogue links. Add verified bibliographic data to books.json. Store original cover images locally before migrating the old site. Use a searchable PDF with correct publisher, title and authors on its title page.
@@ -36,14 +36,14 @@ Official references:
 - The 2026 edited volume and the supplied Wireless Sensor Networks edition originally identify BR International. This is recorded in structured bibliographic metadata and as a small original imprint credit on the Warta Saya catalogue detail pages. The original publisher is not misattributed in citation metadata. Confirm distribution rights for all editions.
 - Amazon links for the ASINs are preserved from the prior catalogue or located in matching bibliographic references. Direct Amazon product pages could not be accessed to confirm current offers. The edited volume has an Amazon India title-search link, not a verified specific listing. No unknown USD amounts are invented. Three supplied Indian MRPs (INR 349, INR 449, INR 400) are converted at 92.393791 INR per USD from https://upstox.com/currency-converter/usd-to-inr/ on 21 December 2026. These are catalogue reference prices, not verified Amazon offers. Checkout remains disabled pending merchant setup and final prices.
 
-- Publisher-confirmed USD catalogue prices (21 December 2026): Transforming Cancer Diagnosis $9.99, Accounting 5.0 $20.00, Accounting for Derivatives $28.58, Accounting Terminology $8.58, Data Science and Analytics $4.50. These are not independently verified Amazon prices. The second-edition ISBN of Accounting Terminology is not confirmed.
+- Publisher-confirmed USD catalogue prices (21 December 2026): Transforming Cancer Diagnosis $9.99, Accounting 5.0 $20.00, Accounting for Derivatives $28.58, Accounting Terminology $8.58, Data Science and Analytics $4.50. These are not independently verified Amazon prices.
 
 - All 19 titles have USD catalogue prices. Eight further Amazon reference links and their USD prices were provided by the publisher; edited volume price updated to USD 5.00. Its printed MRP remains a historical reference only. The two remaining converted MRP prices are unchanged.
 
 - Public book URLs use permanent catalogue numbers /catalog/1/ through /catalog/18/. Internal IDs (ASIN or stable record key) remain unchanged for price and checkout. The old /catalog/book/{id}/ routes are retained as client-side redirect pages, not HTTP 301 redirects; they are excluded from the sitemap. Directory links omit index.html. Do not renumber existing books. For future books assign the next unused catalogue number.
 
-- Catalogue 17: Fundamentals of Artificial Intelligence (2024), original BR International imprint, ISBN 978-81-965444-8-5; publisher-confirmed USD 5.00. No verified Amazon link was found.
+- Catalogue 17: Fundamentals of Artificial Intelligence (2024), original BR International imprint; publisher-confirmed USD 5.00. No verified Amazon link was found.
 
-- Catalogue 18: Digital Electronics and Logic Design (2024), original BR International imprint, ISBN 978-81-965444-4-7; publisher-confirmed USD 5.00. No verified Amazon link was found.
+- Catalogue 18: Digital Electronics and Logic Design (2024), original BR International imprint; publisher-confirmed USD 5.00. No verified Amazon link was found.
 
-- Catalogue 19: Supply Chain Management: Strategy, Planning and Operation (2024), source PDF states IGI Global as publisher, ISBN 978-93-95439-32-9; publisher-confirmed USD 7.50. No verified Amazon link was found.
+- Catalogue 19: Supply Chain Management: Strategy, Planning and Operation (2024), source PDF states IGI Global as publisher; publisher-confirmed USD 7.50. No verified Amazon link was found.
