@@ -2821,5 +2821,152 @@
       }
     ],
     "contentsNote": "Chapter 2 of Unit III follows the chapter opening, correcting a typographical error in the printed contents."
+  },
+  {
+    "id": "ai-for-everyone-2024",
+    "catalogNumber": "21",
+    "title": "AI for Everyone: Demystifying Artificial Intelligence for the Masses",
+    "authors": [
+      "Joshuva Arockia Dhanraj",
+      "Arun Kumar Sandu",
+      "Kunal D. Gaikwad"
+    ],
+    "date": "2024",
+    "category": "Artificial intelligence",
+    "synopsis": "An introductory book on artificial intelligence covering its foundations, ethical issues, machine learning, natural language processing, robotics, neural networks, AI algorithms and everyday applications such as automation, personalized shopping, AI assistants and fraud detection.",
+    "keywords": [
+      "Artificial intelligence",
+      "Machine learning",
+      "AI ethics",
+      "Natural language processing",
+      "Robotics",
+      "Deep learning",
+      "AI applications"
+    ],
+    "cover": "assets/covers/ai-for-everyone-2024.webp",
+    "publisher": "BR International",
+    "cataloguePublisher": "Warta Saya",
+    "imprint": "BR International",
+    "language": "en",
+    "pages": 244,
+    "edition": "1",
+    "plannedAccess": "paid",
+    "currency": "USD",
+    "priceUsd": "4.99",
+    "priceSource": "Publisher-confirmed USD price",
+    "priceDate": "2026-12-21",
+    "license": "All rights reserved in supplied edition; earlier licences, where applicable, remain in force.",
+    "contents": [
+      {
+        "title": "Unit I: Introduction to Artificial Intelligence",
+        "page": "",
+        "kind": "group"
+      },
+      {
+        "title": "Chapter 1: About Artificial Intelligence",
+        "page": "1",
+        "kind": "entry"
+      },
+      {
+        "title": "Chapter 2: Why do AI matters?",
+        "page": "15",
+        "kind": "entry"
+      },
+      {
+        "title": "Chapter 3: Ethical issues in AI",
+        "page": "33",
+        "kind": "entry"
+      },
+      {
+        "title": "Unit II: AI Foundation",
+        "page": "",
+        "kind": "group"
+      },
+      {
+        "title": "Chapter 1: Machine Learning Fundamentals",
+        "page": "45",
+        "kind": "entry"
+      },
+      {
+        "title": "Chapter 2: Natural Language Processing",
+        "page": "59",
+        "kind": "entry"
+      },
+      {
+        "title": "Chapter 3: Robotics",
+        "page": "92",
+        "kind": "entry"
+      },
+      {
+        "title": "Chapter 4: Neural Networks and Deep Learning",
+        "page": "101",
+        "kind": "entry"
+      },
+      {
+        "title": "Unit III: Understanding Machine Learning",
+        "page": "",
+        "kind": "group"
+      },
+      {
+        "title": "Chapter 1: Supervised and Unsupervised Learning",
+        "page": "113",
+        "kind": "entry"
+      },
+      {
+        "title": "Chapter 2: Reinforcement Learning",
+        "page": "144",
+        "kind": "entry"
+      },
+      {
+        "title": "Chapter 3: Feature Engineering",
+        "page": "151",
+        "kind": "entry"
+      },
+      {
+        "title": "Unit IV: Algorithms and Techniques of AI",
+        "page": "",
+        "kind": "group"
+      },
+      {
+        "title": "Chapter 1: Decision tree and Ensemble Learning",
+        "page": "157",
+        "kind": "entry"
+      },
+      {
+        "title": "Chapter 2: Support Vector Machine",
+        "page": "171",
+        "kind": "entry"
+      },
+      {
+        "title": "Chapter 3: Clustering Algorithm",
+        "page": "188",
+        "kind": "entry"
+      },
+      {
+        "title": "Unit V: Application of AI",
+        "page": "",
+        "kind": "group"
+      },
+      {
+        "title": "Chapter 1: AI and Automation",
+        "page": "204",
+        "kind": "entry"
+      },
+      {
+        "title": "Chapter 2: Personalized Shopping",
+        "page": "211",
+        "kind": "entry"
+      },
+      {
+        "title": "Chapter 3: AI powered Assistant",
+        "page": "217",
+        "kind": "entry"
+      },
+      {
+        "title": "Chapter 4: Fraud Detection",
+        "page": "224",
+        "kind": "entry"
+      }
+    ]
   }
 ]
