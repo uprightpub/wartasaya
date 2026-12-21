@@ -111,3 +111,20 @@ nav a{transition:color .2s}nav a:hover{color:#b37423;text-decoration:none}.publi
 .contents-expand{border:1px solid #d9e3d9;border-radius:7px;margin:14px 0;padding:0 12px}
 .contents-expand summary{cursor:pointer;color:#1d4a49;font-weight:650;padding:14px 2px}
 @media(max-width:600px){.contents-table th,.contents-table td{padding:10px 7px}.contents-table tbody th{font-size:.87rem}.contents-table td,.contents-table thead th:last-child{width:58px}.contents-table td{font-size:.8rem}}
+
+/* Authored book contents share the edited volume's chapter-list design. */
+.contents-authored .chapter-entry{padding-block:13px;align-items:baseline}
+.contents-authored .chapter-text h3{margin:0}
+.contents-authored .contents-group-row{background:#edf1e9;border-left:3px solid #b88f4c;border-bottom:1px solid #d8e0d5;margin-top:12px}
+.contents-authored .contents-group-row:first-child{margin-top:0}
+.contents-authored .contents-group-row .chapter-text{grid-column:1/3}
+.contents-authored .contents-group-row .chapter-number{display:none}
+.contents-authored .contents-group-row .chapter-text h3{font-size:.92rem;letter-spacing:.015em;font-weight:750}
+.contents-authored .contents-extra-row .chapter-text h3{font-weight:500;font-size:.91rem;color:#52675e}
+.contents-authored .chapter-text{min-width:0;overflow-wrap:anywhere}
+.contents-authored .chapter-pages{text-align:right}
+.contents-authored .contents-expand{margin-top:14px}
+.citation-format{font-family:inherit;font-size:.57em;font-weight:400;color:#5d6e65;white-space:nowrap}
+.apa-citation{padding:17px 19px 17px 2.8em;text-indent:-1.5em;background:#f2f4ed;border-left:3px solid #b88f4c;border-radius:0 5px 5px 0;line-height:1.85;overflow-wrap:anywhere}
+.apa-citation a{color:#194747}
+@media(max-width:600px){.contents-authored .chapter-entry{grid-template-columns:28px minmax(0,1fr) auto;gap:8px;padding:12px 5px}.contents-authored .chapter-pages{grid-column:3;font-size:.75rem}.contents-authored .contents-group-row .chapter-text{grid-column:1/3}.apa-citation{padding:12px 12px 12px 2em;text-indent:-1em}}
