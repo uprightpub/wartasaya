@@ -393,7 +393,7 @@
     "title": "Information System of Human Resource Management based on Cloud Computing, IOT and 5g Networks",
     "date": "2023-11-20",
     "category": "Management",
-    "cover": "https://wartasaya.com/public/presses/1/submission_2_2_coverImage_en_t.jpg",
+    "cover": "assets/covers/2.webp",
     "authors": [
       "Katyayani Jasti",
       "Harshith Desamsetti",
@@ -410,16 +410,18 @@
     "isbn": "978-93-5823-251-6",
     "publisher": "Booksclinic Publishing",
     "external": null,
-    "license": "Legacy catalog displayed CC BY 4.0; edition-specific copyright and distribution terms are being verified.",
+    "license": "All rights reserved in supplied edition; earlier licences, where applicable, remain in force.",
     "cataloguePublisher": "Warta Saya",
     "imprint": "Booksclinic Publishing",
     "plannedAccess": "paid",
     "currency": "USD",
     "priceUsd": "4.33",
-    "legacyRecord": true,
-    "priceSource": "Legacy catalogue listed INR 400 (not Amazon offer)",
+    "priceSource": "Printed Indian MRP (not Amazon offer)",
     "mrpInr": 400,
     "exchangeRateInrPerUsd": 92.393791,
-    "priceDate": "2026-12-21"
+    "priceDate": "2026-12-21",
+    "pages": 241,
+    "language": "en",
+    "externalSearch": "https://www.amazon.in/s?k=978-93-5823-251-6"
   }
 ]

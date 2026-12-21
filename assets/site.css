@@ -45,3 +45,8 @@ nav a{transition:color .2s}nav a:hover{color:#b37423;text-decoration:none}.publi
 @media(max-width:760px){.hero-layout{grid-template-columns:1fr;padding:32px 0 10px;gap:6px;min-height:0}.hero-text h1{font-size:clamp(3rem,10vw,4.65rem)}.hero-art{height:300px}.hero-cover{max-width:165px}.hero-topics{gap:12px;justify-content:flex-start}.modern-books{grid-template-columns:repeat(3,minmax(0,1fr));gap:10px}.edited-layout{grid-template-columns:125px 1fr;gap:22px}.card-body{padding:10px}}
 @media(max-width:480px){.hero-art{height:235px}.hero-cover{max-width:130px}.modern-books{grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}.hero-topics span{display:none}.edited-layout{grid-template-columns:1fr;gap:20px}.edited-cover{max-width:135px}.modern-books .cover-button{padding:9px}.new-catalogue{padding:32px 0}.hero-text>p:not(.hero-label){font-size:15px}}
 @media(prefers-reduced-motion:reduce){*,*:before,*:after{scroll-behavior:auto!important;transition:none!important}}
+
+/* Full-bleed catalogue covers: the image itself fills the entire cover area. */
+.modern-books .cover-button{display:block;padding:0;aspect-ratio:2/3;background:none}
+.modern-books .cover-button img{display:block;width:100%;height:100%;max-width:none;max-height:none;object-fit:cover;border-radius:0;box-shadow:none}
+.detail-cover img{display:block;width:100%;height:auto;max-height:none;object-fit:contain}
