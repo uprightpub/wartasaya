@@ -19,13 +19,13 @@
     "pages": 194,
     "plannedAccess": "paid",
     "currency": "USD",
-    "priceUsd": "3.78",
+    "priceUsd": "5.00",
     "external": null,
     "externalStatus": null,
     "license": "All rights reserved in supplied edition; earlier licences, where applicable, remain in force.",
     "cataloguePublisher": "Warta Saya",
     "imprint": "BR International",
-    "priceSource": "Printed Indian MRP (not Amazon offer)",
+    "priceSource": "Publisher-confirmed USD price",
     "mrpInr": 349,
     "exchangeRateInrPerUsd": 92.393791,
     "priceDate": "2026-12-21",
@@ -149,11 +149,13 @@
     "pages": 270,
     "plannedAccess": "paid",
     "currency": "USD",
-    "priceUsd": null,
-    "external": "https://www.amazon.com/dp/B0DTM648PJ",
-    "externalStatus": "Existing catalogue or bibliographic reference; live price not verified",
+    "priceUsd": "9.99",
+    "external": "https://www.amazon.com/dp/B0DTM648PJ/",
+    "externalStatus": "Publisher-supplied Amazon link",
     "license": "All rights reserved in supplied edition; earlier licences, where applicable, remain in force.",
-    "editionNote": "The supplied cover identifies a second edition (March 2025); the copyright page identifies the first edition (January 2025). Edition details are pending reconciliation."
+    "editionNote": "The supplied cover identifies a second edition (March 2025); the copyright page identifies the first edition (January 2025). Edition details are pending reconciliation.",
+    "priceSource": "Publisher-confirmed USD price",
+    "priceDate": "2026-12-21"
   },
   {
     "id": "B0DTNX3D7N",
@@ -179,10 +181,12 @@
     "pages": 178,
     "plannedAccess": "paid",
     "currency": "USD",
-    "priceUsd": null,
-    "external": "https://www.amazon.com/dp/B0DTNX3D7N",
-    "externalStatus": "Existing catalogue or bibliographic reference; live price not verified",
-    "license": "All rights reserved in supplied edition; earlier licences, where applicable, remain in force."
+    "priceUsd": "9.99",
+    "external": "https://www.amazon.com/dp/B0DTNX3D7N/",
+    "externalStatus": "Publisher-supplied Amazon link",
+    "license": "All rights reserved in supplied edition; earlier licences, where applicable, remain in force.",
+    "priceSource": "Publisher-confirmed USD price",
+    "priceDate": "2026-12-21"
   },
   {
     "id": "B0FK6Z71V8",
@@ -239,10 +243,12 @@
     "pages": 181,
     "plannedAccess": "paid",
     "currency": "USD",
-    "priceUsd": null,
-    "external": "https://www.amazon.com/dp/B0DFMRFMFP",
-    "externalStatus": "Existing catalogue or bibliographic reference; live price not verified",
-    "license": "All rights reserved in supplied edition; earlier licences, where applicable, remain in force."
+    "priceUsd": "19.00",
+    "external": "https://www.amazon.com/dp/B0DFMRFMFP/",
+    "externalStatus": "Publisher-supplied Amazon link",
+    "license": "All rights reserved in supplied edition; earlier licences, where applicable, remain in force.",
+    "priceSource": "Publisher-confirmed USD price",
+    "priceDate": "2026-12-21"
   },
   {
     "id": "B0DFFS36DS",
@@ -268,10 +274,12 @@
     "pages": 201,
     "plannedAccess": "paid",
     "currency": "USD",
-    "priceUsd": null,
-    "external": "https://www.amazon.com/dp/B0DFFS36DS",
-    "externalStatus": "Existing catalogue or bibliographic reference; live price not verified",
-    "license": "All rights reserved in supplied edition; earlier licences, where applicable, remain in force."
+    "priceUsd": "21.00",
+    "external": "https://www.amazon.com/dp/B0DFFS36DS/",
+    "externalStatus": "Publisher-supplied Amazon link",
+    "license": "All rights reserved in supplied edition; earlier licences, where applicable, remain in force.",
+    "priceSource": "Publisher-confirmed USD price",
+    "priceDate": "2026-12-21"
   },
   {
     "id": "B0DFFBMKC8",
@@ -297,10 +305,12 @@
     "pages": 102,
     "plannedAccess": "paid",
     "currency": "USD",
-    "priceUsd": null,
-    "external": "https://www.amazon.com/dp/B0DFFBMKC8",
-    "externalStatus": "Existing catalogue or bibliographic reference; live price not verified",
-    "license": "All rights reserved in supplied edition; earlier licences, where applicable, remain in force."
+    "priceUsd": "12.00",
+    "external": "https://www.amazon.com/dp/B0DFFBMKC8/",
+    "externalStatus": "Publisher-supplied Amazon link",
+    "license": "All rights reserved in supplied edition; earlier licences, where applicable, remain in force.",
+    "priceSource": "Publisher-confirmed USD price",
+    "priceDate": "2026-12-21"
   },
   {
     "id": "B0D7MRJBC3",
@@ -326,10 +336,12 @@
     "pages": 218,
     "plannedAccess": "paid",
     "currency": "USD",
-    "priceUsd": null,
-    "external": "https://www.amazon.com/dp/B0D7MRJBC3",
-    "externalStatus": "Existing catalogue or bibliographic reference; live price not verified",
-    "license": "All rights reserved in supplied edition; earlier licences, where applicable, remain in force."
+    "priceUsd": "19.00",
+    "external": "https://www.amazon.com/dp/B0D7MRJBC3/",
+    "externalStatus": "Publisher-supplied Amazon link",
+    "license": "All rights reserved in supplied edition; earlier licences, where applicable, remain in force.",
+    "priceSource": "Publisher-confirmed USD price",
+    "priceDate": "2026-12-21"
   },
   {
     "id": "B0D8Z81LQ7",
@@ -355,10 +367,12 @@
     "pages": 158,
     "plannedAccess": "paid",
     "currency": "USD",
-    "priceUsd": null,
-    "external": "https://www.amazon.com/dp/B0D8Z81LQ7",
-    "externalStatus": "Existing catalogue or bibliographic reference; live price not verified",
-    "license": "All rights reserved in supplied edition; earlier licences, where applicable, remain in force."
+    "priceUsd": "15.00",
+    "external": "https://www.amazon.com/dp/B0D8Z81LQ7/",
+    "externalStatus": "Publisher-supplied Amazon link",
+    "license": "All rights reserved in supplied edition; earlier licences, where applicable, remain in force.",
+    "priceSource": "Publisher-confirmed USD price",
+    "priceDate": "2026-12-21"
   },
   {
     "id": "B0D8L3Q746",
@@ -384,10 +398,12 @@
     "pages": 124,
     "plannedAccess": "paid",
     "currency": "USD",
-    "priceUsd": null,
-    "external": "https://www.amazon.com/dp/B0D8L3Q746",
-    "externalStatus": "Existing catalogue or bibliographic reference; live price not verified",
-    "license": "All rights reserved in supplied edition; earlier licences, where applicable, remain in force."
+    "priceUsd": "14.00",
+    "external": "https://www.amazon.com/dp/B0D8L3Q746/",
+    "externalStatus": "Publisher-supplied Amazon link",
+    "license": "All rights reserved in supplied edition; earlier licences, where applicable, remain in force.",
+    "priceSource": "Publisher-confirmed USD price",
+    "priceDate": "2026-12-21"
   },
   {
     "id": "B0D9HZPGC5",
