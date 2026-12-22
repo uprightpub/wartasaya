@@ -84,6 +84,9 @@ def main():
     urls=[]
     for p in pages:
         s=p.read_text()
+        # Legacy redirect stubs must not be indexed or included in sitemap.
+        if '<!-- legacy-redirect -->' in s:
+            continue
         # Remove old generated block before processing, for repeatable runs.
         s=re.sub(r'<!-- discovery:begin -->.*?<!-- discovery:end -->','',s,flags=re.S)
         url=canon(p); checkout=p==ROOT/'checkout/index.html'

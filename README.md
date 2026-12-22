@@ -47,3 +47,9 @@ Official references:
 - Catalogue 18: Digital Electronics and Logic Design (2024), original BR International imprint; publisher-confirmed USD 5.00. No verified Amazon link was found.
 
 - Catalogue 19: Supply Chain Management: Strategy, Planning and Operation (2024), source PDF states IGI Global as publisher; publisher-confirmed USD 7.50. No verified Amazon link was found.
+
+## Website refinement and OMP migration (22 December 2026)
+- Academic Advisory Board page remains under About and in the footer; role titles are Head of Publishing, Academic Editorial Advisors and Managing Editor. Confirm continuing appointments before presenting them as current. Publishing proposals and policies include the submission checklist and prospective commercial/open-access models.
+- Announcements are retired as a standalone section. Book proposal URLs lead to /publish/; the MJMBR call for papers leads to the journal submission page. Retired announcement routes are excluded from the sitemap. Footer labels have been updated across the site.
+- `_redirects` contains explicit HTTP 301 routes for Cloudflare Pages, including the nine identified old OMP book records and their new numbered destinations. Legacy HTML stubs are a client-side fallback on GitHub Pages, not an HTTP 301. Do not change the catalogue numbers. The discovery generator skips marked redirect stubs and legacy catalogue paths.
+- Before DNS cutover: back up OMP database and files privately, inspect old sitemap and logs for additional URLs, preserve email DNS records, verify distribution rights and old PDF links, test all redirects and HTTPS on final hostname, enable indexing with the documented --launch workflow, and submit the production sitemap. Do not decommission the previous hosting until these checks pass. No DNS or hosting settings have been changed by this commit.
