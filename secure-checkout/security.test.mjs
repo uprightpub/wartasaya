@@ -26,4 +26,4 @@ for(const p of [article,book]){
 }
 test('only sandbox checkout redirect',()=>{assert(approvalLink('https://www.sandbox.paypal.com/checkoutnow?token=123'));assert(!approvalLink('https://www.paypal.com/checkoutnow'));assert(!approvalLink('https://www.sandbox.paypal.com.evil.test/checkoutnow'));});
 test('global disabled gate',async()=>assert.equal((await worker.fetch(new Request('https://checkout.test/checkout?sku=book-1'),{})).status,503));
-test('download without browser cookie rejected',async()=>{const e={PAYMENTS_ENABLED:'sandbox',PAYPAL_CLIENT_ID:'fake',PAYPAL_CLIENT_SECRET:'fake',PAYPAL_MERCHANT_ID:merchant,DB:{},BOOKS:{},ARTICLES:{}};assert.equal((await worker.fetch(new Request('https://checkout.test/download?token=ORDER123456789012'),e)).status,403);});
+test('download without browser cookie rejected',async()=>{const e={PAYMENTS_ENABLED:'sandbox',PAYPAL_CLIENT_ID:'fake',PAYPAL_CLIENT_SECRET:'fake',PAYPAL_MERCHANT_ID:merchant,DB:{},SUPABASE_URL:'https://sandboxtest.supabase.co',SUPABASE_SECRET_KEY:'sb_secret_fake'};assert.equal((await worker.fetch(new Request('https://checkout.test/download?token=ORDER123456789012'),e)).status,403);});
