@@ -1,0 +1,16 @@
+name = "warta-checkout-sandbox"
+main = "worker.mjs"
+compatibility_date = "2025-12-01"
+workers_dev = true
+[vars]
+PAYMENTS_ENABLED = "off"
+[[d1_databases]]
+binding = "DB"
+database_name = "warta-checkout-sandbox"
+database_id = "REPLACE_WITH_SANDBOX_D1_ID"
+[[r2_buckets]]
+binding = "BOOKS"
+bucket_name = "warta-books-sandbox"
+[[r2_buckets]]
+binding = "ARTICLES"
+bucket_name = "mjmbr-articles-sandbox"
