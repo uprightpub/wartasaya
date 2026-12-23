@@ -1,0 +1,1330 @@
+[
+  {
+    "sku": "book-16",
+    "brand": "wartasaya",
+    "title": "The Impact of AI on Human Resource Practice and Educational Systems: A Cross Disciplinary Analysis",
+    "currency": "USD",
+    "amount": "5.00",
+    "url": "https://wartasaya.com/catalog/16/"
+  },
+  {
+    "sku": "book-3",
+    "brand": "wartasaya",
+    "title": "Transforming Cancer Diagnosis with Next-Generation AI: Tumor Genomics and Precision-Targeted Therapies",
+    "currency": "USD",
+    "amount": "9.99",
+    "url": "https://wartasaya.com/catalog/3/"
+  },
+  {
+    "sku": "book-4",
+    "brand": "wartasaya",
+    "title": "Accounting 5.0: Artificial Intelligence for the Digital CFO",
+    "currency": "USD",
+    "amount": "20.00",
+    "url": "https://wartasaya.com/catalog/4/"
+  },
+  {
+    "sku": "book-5",
+    "brand": "wartasaya",
+    "title": "Accounting for Derivatives under US GAAP and ASC 815: A Theoretical Approach to Financial Reporting",
+    "currency": "USD",
+    "amount": "28.58",
+    "url": "https://wartasaya.com/catalog/5/"
+  },
+  {
+    "sku": "book-6",
+    "brand": "wartasaya",
+    "title": "Advanced Robotics: Autonomy, Control, and Intelligence",
+    "currency": "USD",
+    "amount": "9.99",
+    "url": "https://wartasaya.com/catalog/6/"
+  },
+  {
+    "sku": "book-7",
+    "brand": "wartasaya",
+    "title": "Foundations of Software Architecture",
+    "currency": "USD",
+    "amount": "9.99",
+    "url": "https://wartasaya.com/catalog/7/"
+  },
+  {
+    "sku": "book-8",
+    "brand": "wartasaya",
+    "title": "Accounting Terminology",
+    "currency": "USD",
+    "amount": "8.58",
+    "url": "https://wartasaya.com/catalog/8/"
+  },
+  {
+    "sku": "book-9",
+    "brand": "wartasaya",
+    "title": "Cyber Security in Business Management",
+    "currency": "USD",
+    "amount": "19.00",
+    "url": "https://wartasaya.com/catalog/9/"
+  },
+  {
+    "sku": "book-10",
+    "brand": "wartasaya",
+    "title": "DevOps for Software Engineers",
+    "currency": "USD",
+    "amount": "21.00",
+    "url": "https://wartasaya.com/catalog/10/"
+  },
+  {
+    "sku": "book-11",
+    "brand": "wartasaya",
+    "title": "Brain-Computer Interfaces",
+    "currency": "USD",
+    "amount": "12.00",
+    "url": "https://wartasaya.com/catalog/11/"
+  },
+  {
+    "sku": "book-2",
+    "brand": "wartasaya",
+    "title": "Advanced Kali Linux: Strategies for Cybersecurity Experts",
+    "currency": "USD",
+    "amount": "19.00",
+    "url": "https://wartasaya.com/catalog/2/"
+  },
+  {
+    "sku": "book-12",
+    "brand": "wartasaya",
+    "title": "Nanotech and Industrial Systems: Innovations and Applications",
+    "currency": "USD",
+    "amount": "15.00",
+    "url": "https://wartasaya.com/catalog/12/"
+  },
+  {
+    "sku": "book-1",
+    "brand": "wartasaya",
+    "title": "Python for Beginners: A Comprehensive Guide to Learning Python Programming",
+    "currency": "USD",
+    "amount": "14.00",
+    "url": "https://wartasaya.com/catalog/1/"
+  },
+  {
+    "sku": "book-13",
+    "brand": "wartasaya",
+    "title": "Wireless Sensor Networks and Applications",
+    "currency": "USD",
+    "amount": "4.86",
+    "url": "https://wartasaya.com/catalog/13/"
+  },
+  {
+    "sku": "book-14",
+    "brand": "wartasaya",
+    "title": "Data Science and Analytics",
+    "currency": "USD",
+    "amount": "4.50",
+    "url": "https://wartasaya.com/catalog/14/"
+  },
+  {
+    "sku": "book-15",
+    "brand": "wartasaya",
+    "title": "Information System of Human Resource Management based on Cloud Computing, IOT and 5g Networks",
+    "currency": "USD",
+    "amount": "4.33",
+    "url": "https://wartasaya.com/catalog/15/"
+  },
+  {
+    "sku": "book-17",
+    "brand": "wartasaya",
+    "title": "Fundamentals of Artificial Intelligence",
+    "currency": "USD",
+    "amount": "5.00",
+    "url": "https://wartasaya.com/catalog/17/"
+  },
+  {
+    "sku": "book-18",
+    "brand": "wartasaya",
+    "title": "Digital Electronics and Logic Design",
+    "currency": "USD",
+    "amount": "5.00",
+    "url": "https://wartasaya.com/catalog/18/"
+  },
+  {
+    "sku": "book-19",
+    "brand": "wartasaya",
+    "title": "Supply Chain Management: Strategy, Planning and Operation",
+    "currency": "USD",
+    "amount": "7.50",
+    "url": "https://wartasaya.com/catalog/19/"
+  },
+  {
+    "sku": "book-20",
+    "brand": "wartasaya",
+    "title": "Machine Learning",
+    "currency": "USD",
+    "amount": "5.25",
+    "url": "https://wartasaya.com/catalog/20/"
+  },
+  {
+    "sku": "book-21",
+    "brand": "wartasaya",
+    "title": "AI for Everyone: Demystifying Artificial Intelligence for the Masses",
+    "currency": "USD",
+    "amount": "4.99",
+    "url": "https://wartasaya.com/catalog/21/"
+  },
+  {
+    "sku": "article-370",
+    "brand": "mjmbr",
+    "title": "Core Decompression by Laser Osteoperforation: A Preliminary Report of New and Minimally Invasive Modality for the Treatment of Avascular Necrosis of the Femoral Head",
+    "currency": "MYR",
+    "amount": "15.00",
+    "url": "https://mjmbr.my/2014/1/"
+  },
+  {
+    "sku": "article-371",
+    "brand": "mjmbr",
+    "title": "Ten years tuberculosis trend in Gambella Regional Hospital, South Western Ethiopia",
+    "currency": "MYR",
+    "amount": "15.00",
+    "url": "https://mjmbr.my/2014/2/"
+  },
+  {
+    "sku": "article-372",
+    "brand": "mjmbr",
+    "title": "Emperical Study about Fears and Misconceptions of Aids and Hepatitis among Medical Students",
+    "currency": "MYR",
+    "amount": "15.00",
+    "url": "https://mjmbr.my/2014/3/"
+  },
+  {
+    "sku": "article-373",
+    "brand": "mjmbr",
+    "title": "Antibacterial Effects of Ocimum Sanctum L Leaves, Flowers and Shoots against Bacillus spp from Soil",
+    "currency": "MYR",
+    "amount": "15.00",
+    "url": "https://mjmbr.my/2014/4/"
+  },
+  {
+    "sku": "article-374",
+    "brand": "mjmbr",
+    "title": "Fish Culture Practice and Socio Economic Status in Northern Middle Part of Bangladesh",
+    "currency": "MYR",
+    "amount": "15.00",
+    "url": "https://mjmbr.my/2014/5/"
+  },
+  {
+    "sku": "article-376",
+    "brand": "mjmbr",
+    "title": "Prevalence and Associated Factors of Khat Chewing among Atse Fasil Campus Student in University of Gondar, North West Ethiopia",
+    "currency": "MYR",
+    "amount": "15.00",
+    "url": "https://mjmbr.my/2014/6/"
+  },
+  {
+    "sku": "article-377",
+    "brand": "mjmbr",
+    "title": "CT scan Positive Finding Pattern of Head Injury at the University of Gondar Hospital; North West Ethiopia",
+    "currency": "MYR",
+    "amount": "15.00",
+    "url": "https://mjmbr.my/2014/7/"
+  },
+  {
+    "sku": "article-378",
+    "brand": "mjmbr",
+    "title": "Patterns of Chest Radiographic Findings in Neonates with Respiratory Distress Admitted to the Neonatal Intensive Care Unit in Tikur Anbesa Specialized Hospital",
+    "currency": "MYR",
+    "amount": "15.00",
+    "url": "https://mjmbr.my/2014/8/"
+  },
+  {
+    "sku": "article-379",
+    "brand": "mjmbr",
+    "title": "Vegetative Propagation of Peltophorum Petrocarpum (DC.) Backer ex K.Heyne a Multipurpose Tree",
+    "currency": "MYR",
+    "amount": "15.00",
+    "url": "https://mjmbr.my/2014/9/"
+  },
+  {
+    "sku": "article-380",
+    "brand": "mjmbr",
+    "title": "Investigation of Coffee Seed Physical Purity, Seed Health and Effect of Storage Time on Viability",
+    "currency": "MYR",
+    "amount": "15.00",
+    "url": "https://mjmbr.my/2014/10/"
+  },
+  {
+    "sku": "article-381",
+    "brand": "mjmbr",
+    "title": "Assessment of Multidrug Resistance Tuberclosis Treatment Outcome in St. Petre’s Tuberclosis Specialized Hospital, Addis Ababa, Ethiopia",
+    "currency": "MYR",
+    "amount": "15.00",
+    "url": "https://mjmbr.my/2015/1/"
+  },
+  {
+    "sku": "article-383",
+    "brand": "mjmbr",
+    "title": "Biliary Ascaris with Obstructive Joundice in Ethiopia : A Case Report",
+    "currency": "MYR",
+    "amount": "15.00",
+    "url": "https://mjmbr.my/2015/2/"
+  },
+  {
+    "sku": "article-384",
+    "brand": "mjmbr",
+    "title": "Health Hazards of Garments Sector in Bangladesh: The Case Studies of Rana Plaza",
+    "currency": "MYR",
+    "amount": "15.00",
+    "url": "https://mjmbr.my/2015/3/"
+  },
+  {
+    "sku": "article-385",
+    "brand": "mjmbr",
+    "title": "On-Farm Evaluation of Multipurpose Tree/Shrub Species for Sustaining Productivity in Alley Cropping",
+    "currency": "MYR",
+    "amount": "15.00",
+    "url": "https://mjmbr.my/2015/4/"
+  },
+  {
+    "sku": "article-386",
+    "brand": "mjmbr",
+    "title": "Comparative Efficiency Evaluation of Different Clay Pots Versus Bucket Irrigation System Under Swiss Chard (Beta vulgaris subsp. cicla) Growers Condition in Northern Ethiopia",
+    "currency": "MYR",
+    "amount": "15.00",
+    "url": "https://mjmbr.my/2015/5/"
+  },
+  {
+    "sku": "article-387",
+    "brand": "mjmbr",
+    "title": "Effect of In-situ Rainwater Conservations and Sowing Date on Barley Yield and Weed Infestation: A Case study at Maychew and Mekelle, Northern Ethiopia",
+    "currency": "MYR",
+    "amount": "15.00",
+    "url": "https://mjmbr.my/2015/6/"
+  },
+  {
+    "sku": "article-389",
+    "brand": "mjmbr",
+    "title": "The Perception of Dental Practitioners on Laboratory Management for Effective Dental Health Care Delivery: A Case Study of Some Selected Dental Laboratories in Lagos State, Nigeria",
+    "currency": "MYR",
+    "amount": "15.00",
+    "url": "https://mjmbr.my/2015/7/"
+  },
+  {
+    "sku": "article-390",
+    "brand": "mjmbr",
+    "title": "A Case Report of the Dental Quackery in a 42 year old Male Patient",
+    "currency": "MYR",
+    "amount": "15.00",
+    "url": "https://mjmbr.my/2015/8/"
+  },
+  {
+    "sku": "article-391",
+    "brand": "mjmbr",
+    "title": "Assessment of Patient Adherence to Tuberculosis Treatment in Dessie Referral Hospital, South Wollo, Ethiopia",
+    "currency": "MYR",
+    "amount": "15.00",
+    "url": "https://mjmbr.my/2015/9/"
+  },
+  {
+    "sku": "article-392",
+    "brand": "mjmbr",
+    "title": "Tuberculosis Endemic in Bangladesh",
+    "currency": "MYR",
+    "amount": "15.00",
+    "url": "https://mjmbr.my/2015/10/"
+  },
+  {
+    "sku": "article-393",
+    "brand": "mjmbr",
+    "title": "Analysis of the Misconceptions about Aid and Hepatitis among the Student of Nishtar Medical College Multan: A Study of Knowledge, Aptitude, and Perspective",
+    "currency": "MYR",
+    "amount": "15.00",
+    "url": "https://mjmbr.my/2015/11/"
+  },
+  {
+    "sku": "article-394",
+    "brand": "mjmbr",
+    "title": "Effectiveness of Community Clinic in Urban Area: A Cross Sectional Study",
+    "currency": "MYR",
+    "amount": "15.00",
+    "url": "https://mjmbr.my/2015/12/"
+  },
+  {
+    "sku": "article-395",
+    "brand": "mjmbr",
+    "title": "Study on Coppice Management of Acacia Nilotica Tree for better Woody Biomass Production",
+    "currency": "MYR",
+    "amount": "15.00",
+    "url": "https://mjmbr.my/2015/13/"
+  },
+  {
+    "sku": "article-396",
+    "brand": "mjmbr",
+    "title": "TEF [Eragrostis TEF (ZUCC.) Trotter] Seed Quality Variation in East Gojjam Zone, Ethiopia",
+    "currency": "MYR",
+    "amount": "15.00",
+    "url": "https://mjmbr.my/2015/14/"
+  },
+  {
+    "sku": "article-397",
+    "brand": "mjmbr",
+    "title": "Assessment of Weed Flora Composition in Parthenium (Parthenium hysterophorus L.) Infested Area of East Shewa Zone, Ethiopia",
+    "currency": "MYR",
+    "amount": "15.00",
+    "url": "https://mjmbr.my/2015/15/"
+  },
+  {
+    "sku": "article-399",
+    "brand": "mjmbr",
+    "title": "Antimicrobial Study of Oil and Stem Bark Extracts of Pentaclethra Macrophylla Benth on Six Selected Pathogens",
+    "currency": "MYR",
+    "amount": "15.00",
+    "url": "https://mjmbr.my/2016/1/"
+  },
+  {
+    "sku": "article-400",
+    "brand": "mjmbr",
+    "title": "Level of Unintended Pregnancy and its Associated Factors among Currently Pregnant Women in Duguna Fango District, Wolaita Zone, Southern Ethiopia",
+    "currency": "MYR",
+    "amount": "15.00",
+    "url": "https://mjmbr.my/2016/2/"
+  },
+  {
+    "sku": "article-401",
+    "brand": "mjmbr",
+    "title": "Antibacterial effect of Aqueous Neem (Azadirachta indica) leaf extract, crude neem leaf paste, and Ceftriaxone against Staphylococcus aureus, Escherichia coli and Pseudomonas aeruginosa",
+    "currency": "MYR",
+    "amount": "15.00",
+    "url": "https://mjmbr.my/2016/3/"
+  },
+  {
+    "sku": "article-402",
+    "brand": "mjmbr",
+    "title": "Menstruation and its Social Implications on Un-Married Adolescent Girls: A Case Study of Village Tarayyia, District Rawalpindi",
+    "currency": "MYR",
+    "amount": "15.00",
+    "url": "https://mjmbr.my/2016/4/"
+  },
+  {
+    "sku": "article-403",
+    "brand": "mjmbr",
+    "title": "Atraumatic Restorative Treatment: A Short Review",
+    "currency": "MYR",
+    "amount": "15.00",
+    "url": "https://mjmbr.my/2016/5/"
+  },
+  {
+    "sku": "article-404",
+    "brand": "mjmbr",
+    "title": "Evaluation of the BSc Nursing Science Programme: Employer’s Perspective",
+    "currency": "MYR",
+    "amount": "15.00",
+    "url": "https://mjmbr.my/2016/6/"
+  },
+  {
+    "sku": "article-405",
+    "brand": "mjmbr",
+    "title": "Patients’ Satisfaction with Public Health Care Services in Bangladesh: Some Critical Issues",
+    "currency": "MYR",
+    "amount": "15.00",
+    "url": "https://mjmbr.my/2016/7/"
+  },
+  {
+    "sku": "article-407",
+    "brand": "mjmbr",
+    "title": "Occupational Exposure to Ionizing Radiation in Interventional Cardiology Practices in Bangladesh during 2010-2014",
+    "currency": "MYR",
+    "amount": "15.00",
+    "url": "https://mjmbr.my/2016/8/"
+  },
+  {
+    "sku": "article-408",
+    "brand": "mjmbr",
+    "title": "Clinical Significance of HbA1c in the Management of Complicated Type 2 Diabetic Patients in Bangladesh",
+    "currency": "MYR",
+    "amount": "15.00",
+    "url": "https://mjmbr.my/2016/9/"
+  },
+  {
+    "sku": "article-410",
+    "brand": "mjmbr",
+    "title": "Detecting Aphanomyces Invadans in Pure Cultures and EUS-infected Fish Lesions by Applying PCR",
+    "currency": "MYR",
+    "amount": "15.00",
+    "url": "https://mjmbr.my/2016/10/"
+  },
+  {
+    "sku": "article-411",
+    "brand": "mjmbr",
+    "title": "Integrated Management of Common Bacterial Blight (Xanthomonas axonopodis pv. Phaseoli) of Common Bean (Phaseolus vulgaries) in Kaffa, Southwest Ethiopia",
+    "currency": "MYR",
+    "amount": "15.00",
+    "url": "https://mjmbr.my/2016/11/"
+  },
+  {
+    "sku": "article-412",
+    "brand": "mjmbr",
+    "title": "Intercropping System of Maize with Different Winter Vegetables",
+    "currency": "MYR",
+    "amount": "15.00",
+    "url": "https://mjmbr.my/2016/12/"
+  },
+  {
+    "sku": "article-413",
+    "brand": "mjmbr",
+    "title": "Chromatographic Fingerprint Analysis and Bioactivity of Origanum Vulgare Extracts",
+    "currency": "MYR",
+    "amount": "15.00",
+    "url": "https://mjmbr.my/2016/13/"
+  },
+  {
+    "sku": "article-414",
+    "brand": "mjmbr",
+    "title": "Effect of Plant Growth Retardants on Growth, Flowering and Yield of Chrysanthemum (Chrysanthemum Morifolium Ramat.) cv. IIHR-6",
+    "currency": "MYR",
+    "amount": "15.00",
+    "url": "https://mjmbr.my/2016/14/"
+  },
+  {
+    "sku": "article-415",
+    "brand": "mjmbr",
+    "title": "Efficacy of Physiologically Active Anti-Transpirants on Excised Leaves of Potted Plants",
+    "currency": "MYR",
+    "amount": "15.00",
+    "url": "https://mjmbr.my/2016/15/"
+  },
+  {
+    "sku": "article-417",
+    "brand": "mjmbr",
+    "title": "The Effectiveness of Static and Dynamic Stretching on Hamstring Flexibility after 4-Weeks Training to Prevent the Risk of Injuries",
+    "currency": "MYR",
+    "amount": "15.00",
+    "url": "https://mjmbr.my/2017/1/"
+  },
+  {
+    "sku": "article-419",
+    "brand": "mjmbr",
+    "title": "The Impacts of Cost Sharing in Health Services in Geita Distrct, Tanzania",
+    "currency": "MYR",
+    "amount": "15.00",
+    "url": "https://mjmbr.my/2017/2/"
+  },
+  {
+    "sku": "article-420",
+    "brand": "mjmbr",
+    "title": "Bias in Homeopathy: Technical Note",
+    "currency": "MYR",
+    "amount": "15.00",
+    "url": "https://mjmbr.my/2017/3/"
+  },
+  {
+    "sku": "article-421",
+    "brand": "mjmbr",
+    "title": "Preparation of CdTe Nuclear Detector Material in Thin Film Form using Thermal Evaporation Method",
+    "currency": "MYR",
+    "amount": "15.00",
+    "url": "https://mjmbr.my/2017/4/"
+  },
+  {
+    "sku": "article-422",
+    "brand": "mjmbr",
+    "title": "Seroprevalence of HBsAg//HIV among Pregnant Women Attending State Hosiptal Antenatal Clinic, Ijebu-Ode",
+    "currency": "MYR",
+    "amount": "15.00",
+    "url": "https://mjmbr.my/2017/5/"
+  },
+  {
+    "sku": "article-423",
+    "brand": "mjmbr",
+    "title": "Evaluation of Antibacterial Property of Cell-free Hemolymph and Hemocytes of Marine Gastropod, Rapana Rapiformis from Inshore Waters of Pondicherry, Southeast Coast of India",
+    "currency": "MYR",
+    "amount": "15.00",
+    "url": "https://mjmbr.my/2017/6/"
+  },
+  {
+    "sku": "article-424",
+    "brand": "mjmbr",
+    "title": "An Impact of Socio-Cultural Practices on Maternal Mortality in Masasi District, Tanzania",
+    "currency": "MYR",
+    "amount": "15.00",
+    "url": "https://mjmbr.my/2017/7/"
+  },
+  {
+    "sku": "article-425",
+    "brand": "mjmbr",
+    "title": "Traumatic Enucleation and Bilateral Colles’ Fracture in a 70 Year Old Farmer",
+    "currency": "MYR",
+    "amount": "15.00",
+    "url": "https://mjmbr.my/2017/8/"
+  },
+  {
+    "sku": "article-426",
+    "brand": "mjmbr",
+    "title": "Behavioural Influence of Atorvastatin alone and in Combination with Antiepileptics against Electroconvulsions in Mice",
+    "currency": "MYR",
+    "amount": "15.00",
+    "url": "https://mjmbr.my/2017/9/"
+  },
+  {
+    "sku": "article-427",
+    "brand": "mjmbr",
+    "title": "Protective Effects of Ferulic Acid in Alcohol Withdrawal Induced Anxiety and Depression in Mice",
+    "currency": "MYR",
+    "amount": "15.00",
+    "url": "https://mjmbr.my/2017/10/"
+  },
+  {
+    "sku": "article-429",
+    "brand": "mjmbr",
+    "title": "Statistical Analysis of Tuberculosis in Jigawa State, North-Western Nigeria",
+    "currency": "MYR",
+    "amount": "15.00",
+    "url": "https://mjmbr.my/2017/11/"
+  },
+  {
+    "sku": "article-430",
+    "brand": "mjmbr",
+    "title": "Bioinformatical Analysis of HGPRT Transferase from Different Malaria Parasite Plasmodium spp. Using Computational Tools",
+    "currency": "MYR",
+    "amount": "15.00",
+    "url": "https://mjmbr.my/2017/12/"
+  },
+  {
+    "sku": "article-431",
+    "brand": "mjmbr",
+    "title": "The Use of Atherogenic Index of Plasma in Assessing the Potential Cardiovascular Risk among ABO Blood Groups in Sickle Cell Disease Patients",
+    "currency": "MYR",
+    "amount": "15.00",
+    "url": "https://mjmbr.my/2017/13/"
+  },
+  {
+    "sku": "article-432",
+    "brand": "mjmbr",
+    "title": "The Role of Punicalagin in Slowing Down the Decaying of Neurons",
+    "currency": "MYR",
+    "amount": "15.00",
+    "url": "https://mjmbr.my/2017/14/"
+  },
+  {
+    "sku": "article-433",
+    "brand": "mjmbr",
+    "title": "Ethylene, 1-MCP and the Antitranspirant Effect of Active Compound-Film Forming Blend",
+    "currency": "MYR",
+    "amount": "15.00",
+    "url": "https://mjmbr.my/2017/15/"
+  },
+  {
+    "sku": "article-435",
+    "brand": "mjmbr",
+    "title": "Bioactive Compounds from Aspergillus Terreus MP15, an Endophytic Fungus Isolated from Swietenia Macrophylla Leaf",
+    "currency": "MYR",
+    "amount": "15.00",
+    "url": "https://mjmbr.my/2017/16/"
+  },
+  {
+    "sku": "article-436",
+    "brand": "mjmbr",
+    "title": "Seed Rate and Sowing Method Effects on Seed Quality of Bread Wheat (triticum aestivum L.) Varieties in Horo District, Western Ethiopia",
+    "currency": "MYR",
+    "amount": "15.00",
+    "url": "https://mjmbr.my/2017/17/"
+  },
+  {
+    "sku": "article-437",
+    "brand": "mjmbr",
+    "title": "Genetic Improvement of Lentil [Lens culinaris Medikus] Between 1980 and 2010 in Ethiopia",
+    "currency": "MYR",
+    "amount": "15.00",
+    "url": "https://mjmbr.my/2017/18/"
+  },
+  {
+    "sku": "article-438",
+    "brand": "mjmbr",
+    "title": "Study of Availability, Pattern of consumption and Proximate Principles of Ready to Eat Packaged Diet and Regular Snacks, in the city of Mumbai",
+    "currency": "MYR",
+    "amount": "15.00",
+    "url": "https://mjmbr.my/2017/19/"
+  },
+  {
+    "sku": "article-439",
+    "brand": "mjmbr",
+    "title": "Genetic Mutations Associated with Breast Cancer in Pakistan",
+    "currency": "MYR",
+    "amount": "15.00",
+    "url": "https://mjmbr.my/2017/20/"
+  },
+  {
+    "sku": "article-442",
+    "brand": "mjmbr",
+    "title": "Cancer Incidence in Nigeria and Border Countries",
+    "currency": "MYR",
+    "amount": "15.00",
+    "url": "https://mjmbr.my/2018/1/"
+  },
+  {
+    "sku": "article-443",
+    "brand": "mjmbr",
+    "title": "Antimicrobial Resistance and Sensitivity among Isolates of Esherichia coli from Urine Samples in Denizli, Turkey",
+    "currency": "MYR",
+    "amount": "15.00",
+    "url": "https://mjmbr.my/2018/2/"
+  },
+  {
+    "sku": "article-444",
+    "brand": "mjmbr",
+    "title": "Comparative Study of Absorbed Doses in Different Phantom Materials and Fabrication of a Suitable Phantom",
+    "currency": "MYR",
+    "amount": "15.00",
+    "url": "https://mjmbr.my/2018/3/"
+  },
+  {
+    "sku": "article-445",
+    "brand": "mjmbr",
+    "title": "Tree Species Preferred for Wood Fuel in Brick Making in Morogoro Municipality, Tanzania",
+    "currency": "MYR",
+    "amount": "15.00",
+    "url": "https://mjmbr.my/2018/4/"
+  },
+  {
+    "sku": "article-446",
+    "brand": "mjmbr",
+    "title": "HPTLC Profiles and Antioxidant Activities from Leaves to Green and Roasted Beans of Coffea Arabica",
+    "currency": "MYR",
+    "amount": "15.00",
+    "url": "https://mjmbr.my/2018/5/"
+  },
+  {
+    "sku": "article-447",
+    "brand": "mjmbr",
+    "title": "Screening of Three Different Alleles of mtDNA (G709A, G3496T, A3537G) in Subpopulation of UKM Students",
+    "currency": "MYR",
+    "amount": "15.00",
+    "url": "https://mjmbr.my/2018/6/"
+  },
+  {
+    "sku": "article-448",
+    "brand": "mjmbr",
+    "title": "HPTLC Chromatographic Polyphenolic Fingerprints of Plant Species from Eastern Europe",
+    "currency": "MYR",
+    "amount": "15.00",
+    "url": "https://mjmbr.my/2018/7/"
+  },
+  {
+    "sku": "article-449",
+    "brand": "mjmbr",
+    "title": "Regenerative Effects of Wharton’s Jelly Stem Cells-Conditioned Medium in UVA-Irradiated Human Dermal Fibroblasts",
+    "currency": "MYR",
+    "amount": "15.00",
+    "url": "https://mjmbr.my/2018/8/"
+  },
+  {
+    "sku": "article-450",
+    "brand": "mjmbr",
+    "title": "Characteristics Analysis of High Energy External Radiotherapy Beams in Water",
+    "currency": "MYR",
+    "amount": "15.00",
+    "url": "https://mjmbr.my/2018/9/"
+  },
+  {
+    "sku": "article-452",
+    "brand": "mjmbr",
+    "title": "Analysis of Tissue Phantom Ratio of the Megavoltage Photon Beams",
+    "currency": "MYR",
+    "amount": "15.00",
+    "url": "https://mjmbr.my/2018/10/"
+  },
+  {
+    "sku": "article-454",
+    "brand": "mjmbr",
+    "title": "Effect of Fungicides in Controlling Wilt Disease of Cumin",
+    "currency": "MYR",
+    "amount": "15.00",
+    "url": "https://mjmbr.my/2018/11/"
+  },
+  {
+    "sku": "article-455",
+    "brand": "mjmbr",
+    "title": "Morphometric and Topographic Study of Foramen Ovale in Indian Skulls",
+    "currency": "MYR",
+    "amount": "15.00",
+    "url": "https://mjmbr.my/2018/12/"
+  },
+  {
+    "sku": "article-456",
+    "brand": "mjmbr",
+    "title": "The Addition of Hyaluronic Acid into Platelet-Rich Fibrin Lysate in Restoration of Senescent Human Dermal Fibroblasts Activities",
+    "currency": "MYR",
+    "amount": "15.00",
+    "url": "https://mjmbr.my/2018/13/"
+  },
+  {
+    "sku": "article-457",
+    "brand": "mjmbr",
+    "title": "Applications of Biological Diversity Information Systems towards Conservation at Lawachara National Park in Bangladesh",
+    "currency": "MYR",
+    "amount": "15.00",
+    "url": "https://mjmbr.my/2018/14/"
+  },
+  {
+    "sku": "article-458",
+    "brand": "mjmbr",
+    "title": "Study of Relationship of Anemia among Edentulous Patients",
+    "currency": "MYR",
+    "amount": "15.00",
+    "url": "https://mjmbr.my/2018/15/"
+  },
+  {
+    "sku": "article-459",
+    "brand": "mjmbr",
+    "title": "Birds of Rawanwadi Region Bhandara, Central India",
+    "currency": "MYR",
+    "amount": "15.00",
+    "url": "https://mjmbr.my/2018/16/"
+  },
+  {
+    "sku": "article-460",
+    "brand": "mjmbr",
+    "title": "Effect of Different Sowing Dates and Varieties on Growth and Yield of Lentil (Lens Culinaris Medikus) in the Highland Vertisols of North Shewa, Ethiopia",
+    "currency": "MYR",
+    "amount": "15.00",
+    "url": "https://mjmbr.my/2018/17/"
+  },
+  {
+    "sku": "article-461",
+    "brand": "mjmbr",
+    "title": "Factors Influencing Food Shortage in Mtwara Mikindani Municipality, Tanzania",
+    "currency": "MYR",
+    "amount": "15.00",
+    "url": "https://mjmbr.my/2018/18/"
+  },
+  {
+    "sku": "article-463",
+    "brand": "mjmbr",
+    "title": "Morphological Identification, Species Composition and Distribution of Mosquitoes in Kosti region, White Nile State, Central Sudan",
+    "currency": "MYR",
+    "amount": "15.00",
+    "url": "https://mjmbr.my/2019/1/"
+  },
+  {
+    "sku": "article-464",
+    "brand": "mjmbr",
+    "title": "Analysis of the Impact of Graphical Warning Label on Smokers",
+    "currency": "MYR",
+    "amount": "15.00",
+    "url": "https://mjmbr.my/2019/2/"
+  },
+  {
+    "sku": "article-465",
+    "brand": "mjmbr",
+    "title": "Accidental Swallowing of a Single Tooth Metal Crown of a Tooth in 38 Year Old Male Patient: A Case Report",
+    "currency": "MYR",
+    "amount": "15.00",
+    "url": "https://mjmbr.my/2019/3/"
+  },
+  {
+    "sku": "article-466",
+    "brand": "mjmbr",
+    "title": "Bioassay Guided Isolation of Polysaccharide Rich Fraction from Myrmecodia Platytyrae and its Bile Acid Binder Property",
+    "currency": "MYR",
+    "amount": "15.00",
+    "url": "https://mjmbr.my/2019/4/"
+  },
+  {
+    "sku": "article-468",
+    "brand": "mjmbr",
+    "title": "Evaluation of the Anti-mitotic and Bacteriostatic Activities of the Fruiting Bodies of Pleurotus Ostreatus (Jacq. Ex. Fr) P. Kumm. (Pleurotaceae)",
+    "currency": "MYR",
+    "amount": "15.00",
+    "url": "https://mjmbr.my/2019/5/"
+  },
+  {
+    "sku": "article-469",
+    "brand": "mjmbr",
+    "title": "The Association between Age at Marriage and Child Mortality in Bangladesh",
+    "currency": "MYR",
+    "amount": "15.00",
+    "url": "https://mjmbr.my/2019/6/"
+  },
+  {
+    "sku": "article-470",
+    "brand": "mjmbr",
+    "title": "An Investigation of Survival following Ovarian Cancer",
+    "currency": "MYR",
+    "amount": "15.00",
+    "url": "https://mjmbr.my/2019/7/"
+  },
+  {
+    "sku": "article-471",
+    "brand": "mjmbr",
+    "title": "The Linkage between Institutional Changes and Food Security in Mtwara Region, Tanzania",
+    "currency": "MYR",
+    "amount": "15.00",
+    "url": "https://mjmbr.my/2019/8/"
+  },
+  {
+    "sku": "article-472",
+    "brand": "mjmbr",
+    "title": "The Pattern of Distribution of ABO Blood Groups in Kaduna Metropolis, Nigeria",
+    "currency": "MYR",
+    "amount": "15.00",
+    "url": "https://mjmbr.my/2019/9/"
+  },
+  {
+    "sku": "article-474",
+    "brand": "mjmbr",
+    "title": "Effect of Different Sowing Dates for the Management of Chilli Pests",
+    "currency": "MYR",
+    "amount": "15.00",
+    "url": "https://mjmbr.my/2019/10/"
+  },
+  {
+    "sku": "article-475",
+    "brand": "mjmbr",
+    "title": "Challenges Associated with Anti-epilepsy Medication and Use of Complementary or Alternative Medicines among People with Epilepsy in Rural Communities of Zimbabwe",
+    "currency": "MYR",
+    "amount": "15.00",
+    "url": "https://mjmbr.my/2019/11/"
+  },
+  {
+    "sku": "article-477",
+    "brand": "mjmbr",
+    "title": "Effects of Ziziphus Spina-Christi (L.) on Selected Soil Properties and Sorghum Yield in Habru District, North Wollo, Ethiopia",
+    "currency": "MYR",
+    "amount": "15.00",
+    "url": "https://mjmbr.my/2019/12/"
+  },
+  {
+    "sku": "article-478",
+    "brand": "mjmbr",
+    "title": "Status and Decline Causes of Fish Diversity of Bhawal Beel, Bangladesh",
+    "currency": "MYR",
+    "amount": "15.00",
+    "url": "https://mjmbr.my/2019/13/"
+  },
+  {
+    "sku": "article-480",
+    "brand": "mjmbr",
+    "title": "Isoprenoids and Fatty Acids Derivatives from the Chloroform Fraction of the Antimycobacterial Methanol Extract Ximeniaamericana Lam. (Olacaceae) Stem Bark",
+    "currency": "MYR",
+    "amount": "15.00",
+    "url": "https://mjmbr.my/2019/14/"
+  },
+  {
+    "sku": "article-481",
+    "brand": "mjmbr",
+    "title": "Biosynthesis of Gold Nanoparticle using Cell-free Extract of Clinical Isolates Staphylococcus Aureus and Escherichia Coli",
+    "currency": "MYR",
+    "amount": "15.00",
+    "url": "https://mjmbr.my/2019/15/"
+  },
+  {
+    "sku": "article-482",
+    "brand": "mjmbr",
+    "title": "Softy – An Affordable Healthcare Product for Low Paid Female Workers at Readymade Garment Industry",
+    "currency": "MYR",
+    "amount": "15.00",
+    "url": "https://mjmbr.my/2019/16/"
+  },
+  {
+    "sku": "article-483",
+    "brand": "mjmbr",
+    "title": "Anogenital Warts Prevalence and Associated Risk Factors among MSM Population in Surakarta, Indonesia",
+    "currency": "MYR",
+    "amount": "15.00",
+    "url": "https://mjmbr.my/2020/1/"
+  },
+  {
+    "sku": "article-484",
+    "brand": "mjmbr",
+    "title": "Studies on the Biology and Eco Physiology of Sesame Seed Bug, Elasmolomus Sordidus Fabricius, at Kafta - Humera Sesame Fields",
+    "currency": "MYR",
+    "amount": "15.00",
+    "url": "https://mjmbr.my/2020/2/"
+  },
+  {
+    "sku": "article-485",
+    "brand": "mjmbr",
+    "title": "Homology Modelling and in Silico Substrate Binding Analysis of a Rhizobium sp. RC1 Haloalkanoic Acid Permease",
+    "currency": "MYR",
+    "amount": "15.00",
+    "url": "https://mjmbr.my/2020/3/"
+  },
+  {
+    "sku": "article-487",
+    "brand": "mjmbr",
+    "title": "Antioxidant and Subchronic Toxicity Study of Myrmecodia Platytyrae (MyP) Water Extract",
+    "currency": "MYR",
+    "amount": "15.00",
+    "url": "https://mjmbr.my/2020/4/"
+  },
+  {
+    "sku": "article-489",
+    "brand": "mjmbr",
+    "title": "Effect of Integrated Farmyard Manure and NP Fertilizers Use on Hybrid Maize Yield and Soil Properties in Western Ethiopia",
+    "currency": "MYR",
+    "amount": "15.00",
+    "url": "https://mjmbr.my/2020/5/"
+  },
+  {
+    "sku": "article-490",
+    "brand": "mjmbr",
+    "title": "The Impact of Hospital Supplier Integration on Hospital Performance in Pakistan",
+    "currency": "MYR",
+    "amount": "15.00",
+    "url": "https://mjmbr.my/2020/6/"
+  },
+  {
+    "sku": "article-491",
+    "brand": "mjmbr",
+    "title": "Efficacy of Myrmecodia Platytyrae (MyP) Water Extract in Reducing Cholesterol Level in Hypercholesterolemia Induced Sprague Dawley Rat",
+    "currency": "MYR",
+    "amount": "15.00",
+    "url": "https://mjmbr.my/2020/7/"
+  },
+  {
+    "sku": "article-493",
+    "brand": "mjmbr",
+    "title": "Homeopathic Approach to COVID-19: A Review",
+    "currency": "MYR",
+    "amount": "15.00",
+    "url": "https://mjmbr.my/2020/8/"
+  },
+  {
+    "sku": "article-495",
+    "brand": "mjmbr",
+    "title": "Structural Analysis of NaYF4 Solution Processed Nanoparticles for Hela Cell Studies",
+    "currency": "MYR",
+    "amount": "15.00",
+    "url": "https://mjmbr.my/2020/9/"
+  },
+  {
+    "sku": "article-497",
+    "brand": "mjmbr",
+    "title": "Assessment of Eucalyptus Globulus Coppice Yield in the Highland Areas of North Shewa, Ethiopia",
+    "currency": "MYR",
+    "amount": "15.00",
+    "url": "https://mjmbr.my/2020/10/"
+  },
+  {
+    "sku": "article-505",
+    "brand": "mjmbr",
+    "title": "COVID-19 in Italy: Remedies to Reduce the Infections and Deaths",
+    "currency": "MYR",
+    "amount": "15.00",
+    "url": "https://mjmbr.my/2020/11/"
+  },
+  {
+    "sku": "article-509",
+    "brand": "mjmbr",
+    "title": "Homoeopathic Treatment of Pituitary Adenoma: A Case Report",
+    "currency": "MYR",
+    "amount": "15.00",
+    "url": "https://mjmbr.my/2020/12/"
+  },
+  {
+    "sku": "article-516",
+    "brand": "mjmbr",
+    "title": "Artificial Intelligence and IoT in Dairy Farm",
+    "currency": "MYR",
+    "amount": "15.00",
+    "url": "https://mjmbr.my/2018/19/"
+  },
+  {
+    "sku": "article-520",
+    "brand": "mjmbr",
+    "title": "Impact of Machine Learning in Neurosurgery: A Systematic Review of Related Literature",
+    "currency": "MYR",
+    "amount": "15.00",
+    "url": "https://mjmbr.my/2021/1/"
+  },
+  {
+    "sku": "article-533",
+    "brand": "mjmbr",
+    "title": "Parapharyngeal Space Pleomorphic Adenoma: Common Tumour Type at an Uncommon Site",
+    "currency": "MYR",
+    "amount": "15.00",
+    "url": "https://mjmbr.my/2021/2/"
+  },
+  {
+    "sku": "article-534",
+    "brand": "mjmbr",
+    "title": "HPTLC Profile of Phenolic Compounds Presents in Extracts Obtained from Different Varieties of White and Red Grape Pomace",
+    "currency": "MYR",
+    "amount": "15.00",
+    "url": "https://mjmbr.my/2021/3/"
+  },
+  {
+    "sku": "article-544",
+    "brand": "mjmbr",
+    "title": "Using Secondary Health Data in Research",
+    "currency": "MYR",
+    "amount": "15.00",
+    "url": "https://mjmbr.my/2021/4/"
+  },
+  {
+    "sku": "article-553",
+    "brand": "mjmbr",
+    "title": "AI Fitness Checks, Maintenance and Monitoring on Systems Managing Content & Data: A Study on CMS World",
+    "currency": "MYR",
+    "amount": "15.00",
+    "url": "https://mjmbr.my/2015/16/"
+  },
+  {
+    "sku": "article-554",
+    "brand": "mjmbr",
+    "title": "AI Health Check Monitoring and Managing Content Up and Data in CMS World",
+    "currency": "MYR",
+    "amount": "15.00",
+    "url": "https://mjmbr.my/2018/20/"
+  },
+  {
+    "sku": "article-555",
+    "brand": "mjmbr",
+    "title": "Automatic Diagnosis of Diabetes Using Machine Learning: A Review",
+    "currency": "MYR",
+    "amount": "15.00",
+    "url": "https://mjmbr.my/2020/13/"
+  },
+  {
+    "sku": "article-564",
+    "brand": "mjmbr",
+    "title": "The Biological Effectiveness and Medical Significance of Far Infrared Radiation (FIR)",
+    "currency": "MYR",
+    "amount": "15.00",
+    "url": "https://mjmbr.my/2021/5/"
+  },
+  {
+    "sku": "article-565",
+    "brand": "mjmbr",
+    "title": "Internet of Things in Agriculture for Smart Farming",
+    "currency": "MYR",
+    "amount": "15.00",
+    "url": "https://mjmbr.my/2018/21/"
+  },
+  {
+    "sku": "article-566",
+    "brand": "mjmbr",
+    "title": "Implementation of Artificial Intelligence in Agriculture: A Review for CMS Optimization",
+    "currency": "MYR",
+    "amount": "15.00",
+    "url": "https://mjmbr.my/2019/17/"
+  },
+  {
+    "sku": "article-579",
+    "brand": "mjmbr",
+    "title": "Risk of Neurodegeneration in Patients with Morgellons Disease: A Focus on the Potential Risk of Developing Alzheimer’s",
+    "currency": "MYR",
+    "amount": "15.00",
+    "url": "https://mjmbr.my/2021/6/"
+  },
+  {
+    "sku": "article-583",
+    "brand": "mjmbr",
+    "title": "Molecular Generators and Optimizers Failure Modes",
+    "currency": "MYR",
+    "amount": "15.00",
+    "url": "https://mjmbr.my/2021/7/"
+  },
+  {
+    "sku": "article-585",
+    "brand": "mjmbr",
+    "title": "Biomarkers and Bioactivity in Drug Discovery using a Joint Modelling Approach",
+    "currency": "MYR",
+    "amount": "15.00",
+    "url": "https://mjmbr.my/2021/8/"
+  },
+  {
+    "sku": "article-600",
+    "brand": "mjmbr",
+    "title": "Outcomes of Intervention in Children with Language Difficulties in Bangladesh",
+    "currency": "MYR",
+    "amount": "15.00",
+    "url": "https://mjmbr.my/2021/9/"
+  },
+  {
+    "sku": "article-609",
+    "brand": "mjmbr",
+    "title": "Efficacy of Augmented Reality in Medical Education",
+    "currency": "MYR",
+    "amount": "15.00",
+    "url": "https://mjmbr.my/2019/18/"
+  },
+  {
+    "sku": "article-611",
+    "brand": "mjmbr",
+    "title": "Biomarkers of Lung Cancer: Meta-analysis of Biomarkers Used to Identify Types of Lung Cancers Based on the Morphology and Histology",
+    "currency": "MYR",
+    "amount": "15.00",
+    "url": "https://mjmbr.my/2021/10/"
+  },
+  {
+    "sku": "article-612",
+    "brand": "mjmbr",
+    "title": "Clinical Study To Assess The Efficacy of A Novel Hair Loss Treatment",
+    "currency": "MYR",
+    "amount": "15.00",
+    "url": "https://mjmbr.my/2022/1/"
+  },
+  {
+    "sku": "article-615",
+    "brand": "mjmbr",
+    "title": "The Use of Big Data Analytics in Medical Applications",
+    "currency": "MYR",
+    "amount": "15.00",
+    "url": "https://mjmbr.my/2016/16/"
+  },
+  {
+    "sku": "article-633",
+    "brand": "mjmbr",
+    "title": "Developmental Therapy – A Generic Professional Expertise within Child Development Centers in Bangladesh",
+    "currency": "MYR",
+    "amount": "15.00",
+    "url": "https://mjmbr.my/2022/2/"
+  },
+  {
+    "sku": "article-637",
+    "brand": "mjmbr",
+    "title": "Homeopathy in Epididymal Cyst Management: A Case Report",
+    "currency": "MYR",
+    "amount": "15.00",
+    "url": "https://mjmbr.my/2022/3/"
+  },
+  {
+    "sku": "article-638",
+    "brand": "mjmbr",
+    "title": "Impact of Health Financing on Healthcare Quality and Affordability in Malaysia: A Conceptual Review",
+    "currency": "MYR",
+    "amount": "15.00",
+    "url": "https://mjmbr.my/2022/4/"
+  },
+  {
+    "sku": "article-648",
+    "brand": "mjmbr",
+    "title": "Asthma Patients' Cloud-Based Health Tracking and Monitoring System in Designed Flashpoint",
+    "currency": "MYR",
+    "amount": "15.00",
+    "url": "https://mjmbr.my/2017/21/"
+  },
+  {
+    "sku": "article-661",
+    "brand": "mjmbr",
+    "title": "Evaluation of Hospital Information Systems (HIS) in terms of their Suitability for Tasks",
+    "currency": "MYR",
+    "amount": "15.00",
+    "url": "https://mjmbr.my/2019/19/"
+  },
+  {
+    "sku": "article-677",
+    "brand": "mjmbr",
+    "title": "Utilization of Machine Learning in a Responsible Manner in the Healthcare Sector",
+    "currency": "MYR",
+    "amount": "15.00",
+    "url": "https://mjmbr.my/2016/17/"
+  },
+  {
+    "sku": "article-678",
+    "brand": "mjmbr",
+    "title": "Android & iOS Health Apps for Track Physical Activity and Healthcare",
+    "currency": "MYR",
+    "amount": "15.00",
+    "url": "https://mjmbr.my/2019/20/"
+  },
+  {
+    "sku": "article-680",
+    "brand": "mjmbr",
+    "title": "Revolutionizing Healthcare: The Impact of Robotics on Health Services",
+    "currency": "MYR",
+    "amount": "15.00",
+    "url": "https://mjmbr.my/2022/5/"
+  },
+  {
+    "sku": "article-682",
+    "brand": "mjmbr",
+    "title": "Navigating Global Pandemic Impact: Insights from Bangladesh's Health Sector Challenges and Mitigation Strategies",
+    "currency": "MYR",
+    "amount": "15.00",
+    "url": "https://mjmbr.my/2022/6/"
+  },
+  {
+    "sku": "article-683",
+    "brand": "mjmbr",
+    "title": "Decoding the Future: Artificial Intelligence in Healthcare",
+    "currency": "MYR",
+    "amount": "15.00",
+    "url": "https://mjmbr.my/2017/22/"
+  },
+  {
+    "sku": "article-684",
+    "brand": "mjmbr",
+    "title": "Utilization of Agricultural Drones in Farming by Harnessing the Power of Aerial Intelligence",
+    "currency": "MYR",
+    "amount": "15.00",
+    "url": "https://mjmbr.my/2020/14/"
+  },
+  {
+    "sku": "article-685",
+    "brand": "mjmbr",
+    "title": "Robust Signal Processing Techniques for Biomedical Applications: Enhancing Diagnosis and Treatment",
+    "currency": "MYR",
+    "amount": "15.00",
+    "url": "https://mjmbr.my/2022/7/"
+  },
+  {
+    "sku": "article-686",
+    "brand": "mjmbr",
+    "title": "Application of High-Pressure Processing in Food Preservation: Impact on Microbial Safety and Nutritional Quality",
+    "currency": "MYR",
+    "amount": "15.00",
+    "url": "https://mjmbr.my/2022/8/"
+  },
+  {
+    "sku": "article-687",
+    "brand": "mjmbr",
+    "title": "Deep Learning-Enhanced Image Segmentation for Medical Diagnostics",
+    "currency": "MYR",
+    "amount": "15.00",
+    "url": "https://mjmbr.my/2020/15/"
+  },
+  {
+    "sku": "article-688",
+    "brand": "mjmbr",
+    "title": "Species-Level Differentiation of Microbes within Multispecies Microscopic Polyculture via Complex Deep Learning Strategies",
+    "currency": "MYR",
+    "amount": "15.00",
+    "url": "https://mjmbr.my/2024/1/"
+  },
+  {
+    "sku": "article-689",
+    "brand": "mjmbr",
+    "title": "Harnessing Biomedical Signals: A Modern Fusion of Hadoop Infrastructure, AI, and Fuzzy Logic in Healthcare",
+    "currency": "MYR",
+    "amount": "15.00",
+    "url": "https://mjmbr.my/2021/11/"
+  },
+  {
+    "sku": "article-690",
+    "brand": "mjmbr",
+    "title": "Enhancing Agricultural Efficiency with Robotics and AI-Powered Autonomous Farming Systems",
+    "currency": "MYR",
+    "amount": "15.00",
+    "url": "https://mjmbr.my/2025/1/"
+  },
+  {
+    "sku": "article-691",
+    "brand": "mjmbr",
+    "title": "The Role of Community Clinics in Shaping Health Outcomes in Rural Bangladesh: A Qualitative Study",
+    "currency": "MYR",
+    "amount": "15.00",
+    "url": "https://mjmbr.my/2024/2/"
+  },
+  {
+    "sku": "article-692",
+    "brand": "mjmbr",
+    "title": "Service Quality of Selected Private Hospitals in Bangladesh",
+    "currency": "MYR",
+    "amount": "15.00",
+    "url": "https://mjmbr.my/2024/3/"
+  },
+  {
+    "sku": "article-693",
+    "brand": "mjmbr",
+    "title": "Leadership and Management Practices in Healthcare Organizations: Insights from Bangladesh",
+    "currency": "MYR",
+    "amount": "15.00",
+    "url": "https://mjmbr.my/2024/4/"
+  }
+]
