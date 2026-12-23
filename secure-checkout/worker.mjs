@@ -46,6 +46,7 @@ async function capture(e,req,u){
   try {await paypal(e,path+'/capture','POST',{},p.id.replaceAll('-','')+'-cap');} catch { /* reconcile via GET */ }
   o=await paypal(e,path);
  }
+ if(o.status==='APPROVED')return page('Payment approval received','<p>PayPal has approved your order, but capture is not yet confirmed. Please wait a minute, then retry verification. Do not make another purchase.</p><a class="button" href="/return?token='+p.paypal_id+'">Retry verification</a>',409,{'Retry-After':'60'});
  const cap=verifyCapture(o,p,e.PAYPAL_MERCHANT_ID);
  if(!cap)return page('Payment not verified','<p>No PDF has been released. If payment was made, contact support.</p>',409);
  await query(e,'UPDATE orders SET capture_id=?,state=?,expires=? WHERE id=?',cap,'paid',now()+TTL,p.id).run();
