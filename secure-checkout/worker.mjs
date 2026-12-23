@@ -2,7 +2,7 @@ import {validSku,validPayPalId,validObject,verifyCapture,verifyDownload,approval
 import {storageReady,storageRequest} from './storage.mjs';
 const API='https://api-m.sandbox.paypal.com', TTL=86400;
 const now=()=>Math.floor(Date.now()/1000);
-const headers={'Cache-Control':'no-store','Referrer-Policy':'no-referrer','X-Content-Type-Options':'nosniff','Content-Security-Policy':"default-src 'none'; style-src 'unsafe-inline'; form-action 'self'; base-uri 'none'; frame-ancestors 'none'; script-src 'self'"};
+const headers={'Cache-Control':'no-store','Referrer-Policy':'no-referrer','X-Content-Type-Options':'nosniff','Content-Security-Policy':"default-src 'none'; style-src 'unsafe-inline'; form-action 'self' https://www.sandbox.paypal.com; base-uri 'none'; frame-ancestors 'none'; script-src 'self'"};
 const escape=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const page=(title,body,status=200,extra={})=>new Response('<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width"><meta name="robots" content="noindex"><title>'+escape(title)+'</title><style>body{font:17px system-ui;max-width:640px;margin:4rem auto;padding:1rem;color:#16343a;background:#faf8f3}main{background:white;border:1px solid #ddd;padding:2rem;border-radius:12px}button,a.button{background:#174b50;color:white;padding:12px 18px;border:0;border-radius:6px;text-decoration:none;font:inherit;cursor:pointer;display:inline-block}small{color:#555}</style><main><small>PayPal sandbox · No real payment</small><h1>'+escape(title)+'</h1>'+body+'</main></html>',{status,headers:{...headers,'Content-Type':'text/html; charset=utf-8',...extra}});
 const blocked=()=>page('Checkout unavailable','<p>PDF delivery is not enabled for this item.</p>',503);
@@ -25,8 +25,9 @@ async function order(e,req,id){
  return validObject(p)?p:null;
 }
 async function create(e,req,u){
- if(req.headers.get('Origin')!==u.origin)return page('Invalid request','',403);
- const sku=(await req.formData()).get('sku'),p=await product(e,sku);
+ const origin=req.headers.get('Origin'),s0=cookie(req),form=await req.formData();
+ if((origin&&origin!=='null'&&origin!==u.origin)||!s0||form.get('csrf')!==await hash(s0))return page('Invalid request','',403);
+ const sku=form.get('sku'),p=await product(e,sku);
  if(!p?.enabled||!validObject(p)||!await storageRequest(e,p))return blocked();
  const s=cookie(req)||randomToken(),id=crypto.randomUUID();
  await query(e,'INSERT INTO orders(id,session_hash,sku,brand,title,currency,amount,object_key,expires) VALUES(?,?,?,?,?,?,?,?,?)',id,await hash(s),p.sku,p.brand,p.title,p.currency,p.amount,p.object_key,now()+TTL).run();
@@ -66,7 +67,8 @@ export default {async fetch(req,e){
  if(!ready(e))return blocked();
  if(req.method==='GET'&&u.pathname==='/checkout'){
   const p=await product(e,u.searchParams.get('sku')); if(!p?.enabled||!validObject(p)||!await storageRequest(e,p))return blocked();
-  return page('Secure PDF checkout','<p>'+escape(p.title)+'</p><h2>'+p.currency+' '+p.amount+'</h2><form method="post" action="/create"><input type="hidden" name="sku" value="'+p.sku+'"><button>Pay with PayPal (sandbox)</button></form>');
+  const session=cookie(req)||randomToken(),csrf=await hash(session);
+  return page('Secure PDF checkout','<p>'+escape(p.title)+'</p><h2>'+p.currency+' '+p.amount+'</h2><form method="post" action="/create"><input type="hidden" name="sku" value="'+p.sku+'"><input type="hidden" name="csrf" value="'+csrf+'"><button>Pay with PayPal (sandbox)</button></form>',200,{'Set-Cookie':setCookie(session)});
  }
  if(req.method==='POST'&&u.pathname==='/create')return await create(e,req,u);
  if(req.method==='GET'&&u.pathname==='/return')return await capture(e,req,u);
