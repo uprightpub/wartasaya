@@ -1932,10 +1932,10 @@
     "license": "All rights reserved in supplied edition; earlier licences, where applicable, remain in force.",
     "cataloguePublisher": "Warta Saya",
     "imprint": "BR International",
-    "priceSource": "Printed Indian MRP (not Amazon offer)",
+    "priceSource": "Publisher-confirmed USD price",
     "mrpInr": 449,
     "exchangeRateInrPerUsd": 92.393791,
-    "priceDate": "2026-12-21",
+    "priceDate": "2026-12-23",
     "catalogNumber": "13",
     "contents": [
       {
@@ -2013,7 +2013,8 @@
         "page": "205–216",
         "kind": "entry"
       }
-    ]
+    ],
+    "previousPriceSource": "Printed Indian MRP (not Amazon offer)"
   },
   {
     "id": "9362947196",
@@ -2185,10 +2186,10 @@
     "plannedAccess": "paid",
     "currency": "USD",
     "priceUsd": "4.33",
-    "priceSource": "Printed Indian MRP (not Amazon offer)",
+    "priceSource": "Publisher-confirmed USD price",
     "mrpInr": 400,
     "exchangeRateInrPerUsd": 92.393791,
-    "priceDate": "2026-12-21",
+    "priceDate": "2026-12-23",
     "pages": 241,
     "language": "en",
     "externalSearch": "https://www.amazon.in/s?k=Information+System+of+Human+Resource+Management+based+on+Cloud+Computing%2C+IOT+and+5g+Networks",
@@ -2270,7 +2271,8 @@
         "kind": "entry"
       }
     ],
-    "contentsNote": "Chapter titles and start pages follow the actual chapter openings; the printed index contains a duplicate entry and omits Chapter 12."
+    "contentsNote": "Chapter titles and start pages follow the actual chapter openings; the printed index contains a duplicate entry and omits Chapter 12.",
+    "previousPriceSource": "Printed Indian MRP (not Amazon offer)"
   },
   {
     "id": "9788196544485",
