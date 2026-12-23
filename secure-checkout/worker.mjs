@@ -16,7 +16,7 @@ async function access(e) {
 }
 async function paypal(e,path,method='GET',body,id) {
  const r=await fetch(API+path,{method,headers:{Authorization:'Bearer '+await access(e),'Content-Type':'application/json',...(id?{'PayPal-Request-Id':id}:{})},...(body!==undefined?{body:JSON.stringify(body)}:{})});
- if(!r.ok)throw Error('PayPal request failed'); return r.json();
+ if(!r.ok){const error=new Error('PayPal request failed');const details=await r.json().catch(()=>null);error.issue=details?.details?.[0]?.issue;throw error;} return r.json();
 }
 async function product(e,sku){return validSku(sku)?query(e,'SELECT * FROM products WHERE sku=?',sku).first():null;}
 async function order(e,req,id){
@@ -40,12 +40,13 @@ async function create(e,req,u){
 async function capture(e,req,u){
  const p=await order(e,req,u.searchParams.get('token')); if(!p)return page('Order not found','<p>Use the original checkout browser.</p>',403);
  const path='/v2/checkout/orders/'+p.paypal_id;
- let o=await paypal(e,path);
- if(o.status==='APPROVED') {
+ let o=await paypal(e,path),declined=p.state==='declined';
+ if(o.status==='APPROVED'&&!declined) {
   if(!await storageRequest(e,p))return blocked();
-  try {await paypal(e,path+'/capture','POST',{},p.id.replaceAll('-','')+'-cap');} catch { /* reconcile via GET */ }
+  try {await paypal(e,path+'/capture','POST',{},p.id.replaceAll('-','')+'-cap');} catch (error) { declined=error.issue==='INSTRUMENT_DECLINED'; /* reconcile via GET */ }
   o=await paypal(e,path);
  }
+ if(o.status==='APPROVED'&&declined){await query(e,"UPDATE orders SET state='declined' WHERE id=? AND state<>'paid'",p.id).run();return page('Payment method declined','<p>PayPal did not complete the payment. No PDF has been released. Start a new sandbox checkout with a different test funding method.</p><a class="button" href="/checkout?sku='+p.sku+'">Try another payment method</a>',402);}
  if(o.status==='APPROVED')return page('Payment approval received','<p>PayPal has approved your order, but capture is not yet confirmed. Please wait a minute, then retry verification. Do not make another purchase.</p><a class="button" href="/return?token='+p.paypal_id+'">Retry verification</a>',409,{'Retry-After':'60'});
  const cap=verifyCapture(o,p,e.PAYPAL_MERCHANT_ID);
  if(!cap)return page('Payment not verified','<p>No PDF has been released. If payment was made, contact support.</p>',409);
