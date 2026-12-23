@@ -1,0 +1,11 @@
+name = "warta-checkout-live"
+main = "worker.mjs"
+compatibility_date = "2025-12-01"
+workers_dev = true
+[vars]
+PAYMENTS_ENABLED = "off"
+SUPABASE_URL = "https://REPLACE_WITH_PROJECT_REF.supabase.co"
+[[d1_databases]]
+binding = "DB"
+database_name = "warta-checkout-live"
+database_id = "REPLACE_WITH_LIVE_D1_ID"
