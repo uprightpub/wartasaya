@@ -19,7 +19,7 @@ document.addEventListener('DOMContentLoaded',async()=>{
    msg.textContent='This edition is not yet available for online purchase. Contact the publisher for assistance.';return;
   }
   pay.href='https://warta-checkout-live.abcreorg.workers.dev/checkout?sku=book-'+encodeURIComponent(n);
-  pay.hidden=false;
+  pay.hidden=false;pay.style.removeProperty('display');
   msg.textContent='Continue to secure checkout to verify the current price and availability before paying.';
  }catch{msg.textContent='Unable to load the catalogue. Please retry or contact the publisher.';}
 });
