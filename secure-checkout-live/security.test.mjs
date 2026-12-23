@@ -3,7 +3,7 @@ import assert from 'node:assert/strict';
 import {readFileSync} from 'node:fs';
 import {DatabaseSync} from 'node:sqlite';
 import {validObject,verifyCapture,verifyDownload,approvalLink} from './security.mjs';
-import worker from './worker.mjs';
+import worker from './worker.bundle.mjs';
 const article={id:'local-id',sku:'article-123',brand:'mjmbr',currency:'MYR',amount:'15.00',paypal_id:'ORDER123456789012',capture_id:'CAPTURE1234567890',object_key:'mjmbr/article-123-'+'a'.repeat(64)+'.pdf'};
 const book={...article,sku:'book-1',brand:'wartasaya',currency:'USD',amount:'14.00',object_key:'wartasaya/book-1-'+'b'.repeat(64)+'.pdf'};
 const merchant='MERCHANT12345';
