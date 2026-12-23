@@ -17,4 +17,12 @@ Dry run validates the PDF bytes, SHA and price. --apply uploads to private stora
 
 Tests: node --test *.test.mjs. These are offline checks, not live payment tests. No public deployment is implied.
 
-For the GitHub copy, set LIVE_D1_ID, CLOUDFLARE_ACCOUNT_ID and SUPABASE_URL explicitly using production values. Copy wrangler.example.toml to a private wrangler.toml.
+## Production update (2026-12-23)
+Production activated: PAYMENTS_ENABLED=live; 21 books and 145 articles enabled. Both public website checkout links and live checkout pages verified. Live order creation was tested for USD and MYR without capture. Real-money capture/download/refund have not been tested. Deployed Worker bundle contains scheduled intake registration, cron every 15 minutes.
+The bundle is the deployment source; previous module and seed are historical staging files. Do not rerun seed or use the default off configuration to overwrite live settings. 
+### Future publishing
+1. Publish normal public metadata with a unique stable catalogue number/article ID, title, legitimate sale approval and price. For Warta Saya, assets/books.json must contain catalogNumber, currency=USD, plannedAccess=paid, priceUsd (two decimal places), priceSource=Publisher-confirmed USD price. MJMBR assets/article-catalog.json must contain title and path, and the ID must appear in assets/paid-pdf-articles.json following rights clearance.
+2. Upload the PDF to the private production bucket, to intake/book-N.pdf or intake/article-ID.pdf. Never upload paid PDFs to public GitHub. Do not overwrite intake files or reuse IDs.
+3. Every 15 minutes the Worker checks the latest 100 intake entries per brand, validates metadata, PDF signature and size up to 50,000,000 bytes, writes a SHA-256 named immutable copy, HEAD-checks it and inserts a new enabled D1 product. At most one new item per brand per tick. Existing records are not updated or reactivated. If a job fails, no new purchase is enabled. After verifying registration, archive/remove intake copies through the dashboard to keep the queue under 100 and avoid duplicated storage.
+4. For large files or a CPU/time-limit error, use the existing trusted publishing helper instead. Worker free-tier scheduled CPU is limited; production registration with a real new publication not yet tested.
+5. A full single-click publishing system still requires a trusted CMS/publisher that uploads the PDF and writes the editorial metadata together. The existing static sites do not have that authoring interface.
