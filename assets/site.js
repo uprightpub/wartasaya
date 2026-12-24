@@ -21,3 +21,54 @@ document.addEventListener('DOMContentLoaded',()=>{const menu=document.querySelec
   if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', addAdminLink, {once:true});
   else addAdminLink();
 })();
+
+// Shared payment information for the footer, book details and checkout.
+(() => {
+
+  // A payment acceptance mark, not a security certification or endorsement.
+  function paymentMark(footer = false) {
+    const mark = document.createElement('div');
+    mark.className = 'paypal-payment-mark';
+    mark.style.cssText = 'display:flex;align-items:center;flex-wrap:wrap;gap:8px;margin-top:10px;font-size:.82rem;line-height:1.4;';
+    const image = document.createElement('img');
+    image.src = 'https://www.paypalobjects.com/webstatic/i/logo/rebrand/ppcom.svg';
+    image.alt = '';
+    image.width = 82;
+    image.height = 22;
+    image.referrerPolicy = 'no-referrer';
+    image.style.cssText = 'display:block;width:82px;height:auto;max-width:100%;object-fit:contain;background:#fff;padding:3px 5px;border-radius:3px;box-sizing:content-box;';
+    const label = document.createElement('span');
+    label.textContent = footer ? 'Secure payments via PayPal' : 'Secure checkout via PayPal';
+    mark.append(image, label);
+    return mark;
+  }
+
+  function addPaymentMarks() {
+    const footer = document.querySelector('footer .footer-grid > div:first-child');
+    if (footer && !footer.querySelector('.paypal-payment-mark')) footer.append(paymentMark(true));
+    document.querySelectorAll('.purchase-panel a.btn.primary[href*="checkout/"][href*="book="]').forEach(link => {
+      const panel = link.closest('.purchase-panel');
+      if (!panel.querySelector('.paypal-payment-mark')) {
+        const mark = paymentMark();
+        mark.style.flexBasis = '100%';
+        mark.style.marginTop = '0';
+        link.after(mark);
+      }
+    });
+    const pay = document.getElementById('secure-pay');
+    if (pay) {
+      const show = () => {
+        if (!pay.hidden && pay.getAttribute('href') && !pay.parentElement.querySelector('.paypal-payment-mark')) {
+          pay.after(paymentMark());
+        }
+      };
+      show();
+      if (pay.hidden) {
+        const observer = new MutationObserver(() => { show(); if (!pay.hidden) observer.disconnect(); });
+        observer.observe(pay, {attributes:true,attributeFilter:['hidden','href']});
+      }
+    }
+  }
+  if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', addPaymentMarks, {once:true});
+  else addPaymentMarks();
+})();
