@@ -2970,5 +2970,130 @@
         "kind": "entry"
       }
     ]
+  },
+  {
+    "id": "B0HF34N92Z",
+    "catalogNumber": "22",
+    "title": "AGI-Enhanced Blood-Based Early Cancer Detection: Integrating Machine Learning, Natural Language Processing, and Precision Oncology",
+    "authors": [
+      "Kawsher Rahman"
+    ],
+    "date": "2026",
+    "category": "Medical science",
+    "synopsis": "Explores the potential integration of artificial general intelligence, machine learning and natural language processing in blood-based early cancer detection. Covers liquid biopsy biomarkers, computational workflows, clinical case studies, precision oncology, public health implications, ethical and regulatory considerations, and future research directions.",
+    "keywords": [
+      "Artificial general intelligence",
+      "Cancer detection",
+      "Liquid biopsy",
+      "Machine learning",
+      "Natural language processing",
+      "Precision oncology",
+      "Public health"
+    ],
+    "cover": "assets/covers/B0HF34N92Z.webp",
+    "publisher": "Warta Saya",
+    "language": "en",
+    "pages": 221,
+    "edition": "1",
+    "plannedAccess": "paid",
+    "currency": "USD",
+    "priceUsd": "9.99",
+    "external": "https://www.amazon.com/dp/B0HF34N92Z",
+    "externalStatus": "Publisher-supplied Amazon link; live price not verified",
+    "license": "All rights reserved in the supplied edition.",
+    "priceSource": "Publisher-confirmed USD price",
+    "priceDate": "2026-12-26",
+    "contents": [
+      {
+        "title": "Chapter 1: Global Cancer Burden and the Need for Early Detection",
+        "page": "21",
+        "kind": "entry"
+      },
+      {
+        "title": "Chapter 2: Biological Basics of Blood-Based Cancer Detection",
+        "page": "31",
+        "kind": "entry"
+      },
+      {
+        "title": "Chapter 3: From Data to Diagnosis: The Computational Pipeline",
+        "page": "48",
+        "kind": "entry"
+      },
+      {
+        "title": "Chapter 4: Liquid Biopsy Technologies and Clinical Applications",
+        "page": "58",
+        "kind": "entry"
+      },
+      {
+        "title": "Chapter 5: Machine Learning in Blood-Based Cancer Diagnostics",
+        "page": "71",
+        "kind": "entry"
+      },
+      {
+        "title": "Chapter 6: Natural Language Processing (NLP) in Oncology and Biomedical Contexts",
+        "page": "86",
+        "kind": "entry"
+      },
+      {
+        "title": "Chapter 7: Integrating AGI, Machine Learning, and Natural Language Processing for Early Cancer Detection",
+        "page": "103",
+        "kind": "entry"
+      },
+      {
+        "title": "Chapter 8: Computational Pipeline for AGI-Enhanced Blood-Based Diagnostics",
+        "page": "123",
+        "kind": "entry"
+      },
+      {
+        "title": "Chapter 9: Clinical Applications and Case Studies",
+        "page": "132",
+        "kind": "entry"
+      },
+      {
+        "title": "Chapter 10: Precision Medicine and Personalized Oncology",
+        "page": "142",
+        "kind": "entry"
+      },
+      {
+        "title": "Chapter 11: Potential Impact of AGI-Enhanced Blood-Based Early Cancer Detection on Health Systems in Developed Countries",
+        "page": "160",
+        "kind": "entry"
+      },
+      {
+        "title": "Chapter 12: Public Health Implications of AGI-Enhanced Blood-Based Early Cancer Detection",
+        "page": "169",
+        "kind": "entry"
+      },
+      {
+        "title": "Chapter 13: Ethical, Legal, Regulatory, and Societal Considerations",
+        "page": "182",
+        "kind": "entry"
+      },
+      {
+        "title": "Chapter 14: Technical Challenges, Research Gaps, and Future Directions",
+        "page": "190",
+        "kind": "entry"
+      },
+      {
+        "title": "Chapter 15: Global Strategic Framework and Roadmap for Implementing AGI-Enhanced Blood-Based Early Cancer Detection",
+        "page": "196",
+        "kind": "entry"
+      },
+      {
+        "title": "Chapter 16: Future Scenarios and Transformative Innovations in Cancer Detection",
+        "page": "202",
+        "kind": "entry"
+      },
+      {
+        "title": "Chapter 17: Limitations and Policy Implications",
+        "page": "207",
+        "kind": "entry"
+      },
+      {
+        "title": "Chapter 18: Final Synthesis and Conclusions",
+        "page": "211",
+        "kind": "entry"
+      }
+    ]
   }
 ]
