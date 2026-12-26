@@ -5,8 +5,19 @@
     "certificateId": "WS-PC-0001",
     "certificateUrl": "https://wartasaya.com/certificates/1.pdf",
     "requestedDoiSuffix": "wsbook1",
-    "doiStatus": "not registered; prefix and authority pending",
-    "resource": "https://wartasaya.com/catalog/1/"
+    "doiStatus": "prepared; not submitted or registered; existing DOI and registrant authority for edition require verification",
+    "resource": "https://wartasaya.com/catalog/1/",
+    "proposedDoi": "10.18034/wsbook1",
+    "publicationDate": "2024",
+    "publisher": "Warta Saya",
+    "authors": [
+      "Kanaka Rakesh Varma Kothapalli",
+      "Manzoor Anwar Mohammed",
+      "Rahimoddin Mohammed",
+      "Prasanna Pasam"
+    ],
+    "editors": [],
+    "bookType": "monograph"
   },
   {
     "catalogNumber": 2,
@@ -14,8 +25,19 @@
     "certificateId": "WS-PC-0002",
     "certificateUrl": "https://wartasaya.com/certificates/2.pdf",
     "requestedDoiSuffix": "wsbook2",
-    "doiStatus": "not registered; prefix and authority pending",
-    "resource": "https://wartasaya.com/catalog/2/"
+    "doiStatus": "prepared; not submitted or registered; existing DOI and registrant authority for edition require verification",
+    "resource": "https://wartasaya.com/catalog/2/",
+    "proposedDoi": "10.18034/wsbook2",
+    "publicationDate": "2024",
+    "publisher": "Warta Saya",
+    "authors": [
+      "Sai Sirisha Maddula",
+      "Kishore Mullangi",
+      "Vamsi Krishna Yarlagadda",
+      "Srinivas Addimulam"
+    ],
+    "editors": [],
+    "bookType": "monograph"
   },
   {
     "catalogNumber": 3,
@@ -23,8 +45,16 @@
     "certificateId": "WS-PC-0003",
     "certificateUrl": "https://wartasaya.com/certificates/3.pdf",
     "requestedDoiSuffix": "wsbook3",
-    "doiStatus": "not registered; prefix and authority pending",
-    "resource": "https://wartasaya.com/catalog/3/"
+    "doiStatus": "prepared; not submitted or registered; existing DOI and registrant authority for edition require verification",
+    "resource": "https://wartasaya.com/catalog/3/",
+    "proposedDoi": "10.18034/wsbook3",
+    "publicationDate": "2025",
+    "publisher": "Warta Saya",
+    "authors": [
+      "Kawsher Rahman"
+    ],
+    "editors": [],
+    "bookType": "monograph"
   },
   {
     "catalogNumber": 4,
@@ -32,8 +62,16 @@
     "certificateId": "WS-PC-0004",
     "certificateUrl": "https://wartasaya.com/certificates/4.pdf",
     "requestedDoiSuffix": "wsbook4",
-    "doiStatus": "not registered; prefix and authority pending",
-    "resource": "https://wartasaya.com/catalog/4/"
+    "doiStatus": "prepared; not submitted or registered; existing DOI and registrant authority for edition require verification",
+    "resource": "https://wartasaya.com/catalog/4/",
+    "proposedDoi": "10.18034/wsbook4",
+    "publicationDate": "2025",
+    "publisher": "Warta Saya",
+    "authors": [
+      "Alim Al Ayub Ahmed"
+    ],
+    "editors": [],
+    "bookType": "monograph"
   },
   {
     "catalogNumber": 5,
@@ -41,8 +79,16 @@
     "certificateId": "WS-PC-0005",
     "certificateUrl": "https://wartasaya.com/certificates/5.pdf",
     "requestedDoiSuffix": "wsbook5",
-    "doiStatus": "not registered; prefix and authority pending",
-    "resource": "https://wartasaya.com/catalog/5/"
+    "doiStatus": "prepared; not submitted or registered; existing DOI and registrant authority for edition require verification",
+    "resource": "https://wartasaya.com/catalog/5/",
+    "proposedDoi": "10.18034/wsbook5",
+    "publicationDate": "2025",
+    "publisher": "Warta Saya",
+    "authors": [
+      "Alim Al Ayub Ahmed"
+    ],
+    "editors": [],
+    "bookType": "monograph"
   },
   {
     "catalogNumber": 6,
@@ -50,8 +96,17 @@
     "certificateId": "WS-PC-0006",
     "certificateUrl": "https://wartasaya.com/certificates/6.pdf",
     "requestedDoiSuffix": "wsbook6",
-    "doiStatus": "not registered; prefix and authority pending",
-    "resource": "https://wartasaya.com/catalog/6/"
+    "doiStatus": "prepared; not submitted or registered; existing DOI and registrant authority for edition require verification",
+    "resource": "https://wartasaya.com/catalog/6/",
+    "proposedDoi": "10.18034/wsbook6",
+    "publicationDate": "2025",
+    "publisher": "Warta Saya",
+    "authors": [
+      "Rajasekhar Reddy Talla",
+      "Krishna Devarapu"
+    ],
+    "editors": [],
+    "bookType": "monograph"
   },
   {
     "catalogNumber": 7,
@@ -59,8 +114,19 @@
     "certificateId": "WS-PC-0007",
     "certificateUrl": "https://wartasaya.com/certificates/7.pdf",
     "requestedDoiSuffix": "wsbook7",
-    "doiStatus": "not registered; prefix and authority pending",
-    "resource": "https://wartasaya.com/catalog/7/"
+    "doiStatus": "prepared; not submitted or registered; existing DOI and registrant authority for edition require verification",
+    "resource": "https://wartasaya.com/catalog/7/",
+    "proposedDoi": "10.18034/wsbook7",
+    "publicationDate": "2025",
+    "publisher": "Warta Saya",
+    "authors": [
+      "Jaya Chandra Srikanth Gummadi",
+      "Arjun Kamisetty",
+      "Deekshith Narsina",
+      "Sai Sirisha Maddula"
+    ],
+    "editors": [],
+    "bookType": "monograph"
   },
   {
     "catalogNumber": 8,
@@ -68,8 +134,17 @@
     "certificateId": "WS-PC-0008",
     "certificateUrl": "https://wartasaya.com/certificates/8.pdf",
     "requestedDoiSuffix": "wsbook8",
-    "doiStatus": "not registered; prefix and authority pending",
-    "resource": "https://wartasaya.com/catalog/8/"
+    "doiStatus": "prepared; not submitted or registered; existing DOI and registrant authority for edition require verification",
+    "resource": "https://wartasaya.com/catalog/8/",
+    "proposedDoi": "10.18034/wsbook8",
+    "publicationDate": "2025",
+    "publisher": "Warta Saya",
+    "authors": [
+      "Alim Al Ayub Ahmed"
+    ],
+    "editors": [],
+    "bookType": "monograph",
+    "imprint": "I-Proclaim Press"
   },
   {
     "catalogNumber": 9,
@@ -77,8 +152,19 @@
     "certificateId": "WS-PC-0009",
     "certificateUrl": "https://wartasaya.com/certificates/9.pdf",
     "requestedDoiSuffix": "wsbook9",
-    "doiStatus": "not registered; prefix and authority pending",
-    "resource": "https://wartasaya.com/catalog/9/"
+    "doiStatus": "prepared; not submitted or registered; existing DOI and registrant authority for edition require verification",
+    "resource": "https://wartasaya.com/catalog/9/",
+    "proposedDoi": "10.18034/wsbook9",
+    "publicationDate": "2024",
+    "publisher": "Warta Saya",
+    "authors": [
+      "Satya Surya MKLG Gudimetla Naga Venkata",
+      "Abhishake Reddy Onteddu",
+      "RamMohan Reddy Kundavaram",
+      "Arun Kumar Sandu"
+    ],
+    "editors": [],
+    "bookType": "monograph"
   },
   {
     "catalogNumber": 10,
@@ -86,8 +172,19 @@
     "certificateId": "WS-PC-0010",
     "certificateUrl": "https://wartasaya.com/certificates/10.pdf",
     "requestedDoiSuffix": "wsbook10",
-    "doiStatus": "not registered; prefix and authority pending",
-    "resource": "https://wartasaya.com/catalog/10/"
+    "doiStatus": "prepared; not submitted or registered; existing DOI and registrant authority for edition require verification",
+    "resource": "https://wartasaya.com/catalog/10/",
+    "proposedDoi": "10.18034/wsbook10",
+    "publicationDate": "2024",
+    "publisher": "Warta Saya",
+    "authors": [
+      "Srinikhita Kothapalli",
+      "Pavan Kumar Gade",
+      "Hari Priya Kommineni",
+      "Aditya Manikyala"
+    ],
+    "editors": [],
+    "bookType": "monograph"
   },
   {
     "catalogNumber": 11,
@@ -95,8 +192,19 @@
     "certificateId": "WS-PC-0011",
     "certificateUrl": "https://wartasaya.com/certificates/11.pdf",
     "requestedDoiSuffix": "wsbook11",
-    "doiStatus": "not registered; prefix and authority pending",
-    "resource": "https://wartasaya.com/catalog/11/"
+    "doiStatus": "prepared; not submitted or registered; existing DOI and registrant authority for edition require verification",
+    "resource": "https://wartasaya.com/catalog/11/",
+    "proposedDoi": "10.18034/wsbook11",
+    "publicationDate": "2024",
+    "publisher": "Warta Saya",
+    "authors": [
+      "Abhishekar Reddy Allam",
+      "Narasimha Rao Boinapalli",
+      "Dipakkumar Kanubhai Sachani",
+      "Narayana Reddy Bommu Sridharlakshmi"
+    ],
+    "editors": [],
+    "bookType": "monograph"
   },
   {
     "catalogNumber": 12,
@@ -104,8 +212,19 @@
     "certificateId": "WS-PC-0012",
     "certificateUrl": "https://wartasaya.com/certificates/12.pdf",
     "requestedDoiSuffix": "wsbook12",
-    "doiStatus": "not registered; prefix and authority pending",
-    "resource": "https://wartasaya.com/catalog/12/"
+    "doiStatus": "prepared; not submitted or registered; existing DOI and registrant authority for edition require verification",
+    "resource": "https://wartasaya.com/catalog/12/",
+    "proposedDoi": "10.18034/wsbook12",
+    "publicationDate": "2024",
+    "publisher": "Warta Saya",
+    "authors": [
+      "Jayadip GhanshyamBhai Tejani",
+      "Rajani Pydipalli",
+      "Bhavik Patel",
+      "Deng Ying"
+    ],
+    "editors": [],
+    "bookType": "monograph"
   },
   {
     "catalogNumber": 13,
@@ -113,8 +232,20 @@
     "certificateId": "WS-PC-0013",
     "certificateUrl": "https://wartasaya.com/certificates/13.pdf",
     "requestedDoiSuffix": "wsbook13",
-    "doiStatus": "not registered; prefix and authority pending",
-    "resource": "https://wartasaya.com/catalog/13/"
+    "doiStatus": "prepared; not submitted or registered; existing DOI and registrant authority for edition require verification",
+    "resource": "https://wartasaya.com/catalog/13/",
+    "proposedDoi": "10.18034/wsbook13",
+    "publicationDate": "2024",
+    "publisher": "BR International",
+    "authors": [
+      "Dileep Reddy Goda",
+      "Suman Reddy Mallipeddi",
+      "Aleena Varghese",
+      "Sridhar Reddy Yerram"
+    ],
+    "editors": [],
+    "bookType": "monograph",
+    "imprint": "BR International"
   },
   {
     "catalogNumber": 14,
@@ -122,8 +253,19 @@
     "certificateId": "WS-PC-0014",
     "certificateUrl": "https://wartasaya.com/certificates/14.pdf",
     "requestedDoiSuffix": "wsbook14",
-    "doiStatus": "not registered; prefix and authority pending",
-    "resource": "https://wartasaya.com/catalog/14/"
+    "doiStatus": "prepared; not submitted or registered; existing DOI and registrant authority for edition require verification",
+    "resource": "https://wartasaya.com/catalog/14/",
+    "proposedDoi": "10.18034/wsbook14",
+    "publicationDate": "2024",
+    "publisher": "BR International",
+    "authors": [
+      "Md Abul Khair",
+      "Alim Al Ayub Ahmed",
+      "Janaki Rama Phanendra Kumar Ande"
+    ],
+    "editors": [],
+    "bookType": "monograph",
+    "imprint": "BR International"
   },
   {
     "catalogNumber": 15,
@@ -131,8 +273,20 @@
     "certificateId": "WS-PC-0015",
     "certificateUrl": "https://wartasaya.com/certificates/15.pdf",
     "requestedDoiSuffix": "wsbook15",
-    "doiStatus": "not registered; prefix and authority pending",
-    "resource": "https://wartasaya.com/catalog/15/"
+    "doiStatus": "prepared; not submitted or registered; existing DOI and registrant authority for edition require verification",
+    "resource": "https://wartasaya.com/catalog/15/",
+    "proposedDoi": "10.18034/wsbook15",
+    "publicationDate": "2023-11-20",
+    "publisher": "Booksclinic Publishing",
+    "authors": [
+      "Katyayani Jasti",
+      "Harshith Desamsetti",
+      "Sheeba T",
+      "G. Abirami"
+    ],
+    "editors": [],
+    "bookType": "monograph",
+    "imprint": "Booksclinic Publishing"
   },
   {
     "catalogNumber": 16,
@@ -140,8 +294,20 @@
     "certificateId": "WS-PC-0016",
     "certificateUrl": "https://wartasaya.com/certificates/16.pdf",
     "requestedDoiSuffix": "wsbook16",
-    "doiStatus": "not registered; prefix and authority pending",
-    "resource": "https://wartasaya.com/catalog/16/"
+    "doiStatus": "prepared; not submitted or registered; existing DOI and registrant authority for edition require verification",
+    "resource": "https://wartasaya.com/catalog/16/",
+    "proposedDoi": "10.18034/wsbook16",
+    "publicationDate": "2026",
+    "publisher": "BR International",
+    "authors": [],
+    "editors": [
+      "Alim Al Ayub Ahmed",
+      "Alpana Sharma",
+      "Mohit Kumar Sao",
+      "Aaditya Jain"
+    ],
+    "bookType": "edited_book",
+    "imprint": "BR International"
   },
   {
     "catalogNumber": 17,
@@ -149,8 +315,20 @@
     "certificateId": "WS-PC-0017",
     "certificateUrl": "https://wartasaya.com/certificates/17.pdf",
     "requestedDoiSuffix": "wsbook17",
-    "doiStatus": "not registered; prefix and authority pending",
-    "resource": "https://wartasaya.com/catalog/17/"
+    "doiStatus": "prepared; not submitted or registered; existing DOI and registrant authority for edition require verification",
+    "resource": "https://wartasaya.com/catalog/17/",
+    "proposedDoi": "10.18034/wsbook17",
+    "publicationDate": "2024",
+    "publisher": "BR International",
+    "authors": [
+      "D. Khalandar Basha",
+      "Parikshith Reddy Baddam",
+      "Milad Mohseni",
+      "K.A. Sathish Kumar"
+    ],
+    "editors": [],
+    "bookType": "monograph",
+    "imprint": "BR International"
   },
   {
     "catalogNumber": 18,
@@ -158,8 +336,20 @@
     "certificateId": "WS-PC-0018",
     "certificateUrl": "https://wartasaya.com/certificates/18.pdf",
     "requestedDoiSuffix": "wsbook18",
-    "doiStatus": "not registered; prefix and authority pending",
-    "resource": "https://wartasaya.com/catalog/18/"
+    "doiStatus": "prepared; not submitted or registered; existing DOI and registrant authority for edition require verification",
+    "resource": "https://wartasaya.com/catalog/18/",
+    "proposedDoi": "10.18034/wsbook18",
+    "publicationDate": "2024",
+    "publisher": "BR International",
+    "authors": [
+      "Priyanka R. Patil",
+      "Pavani Surarapu",
+      "Doddavarapu Sreenu Babu",
+      "Vishal Reddy Vadiyala"
+    ],
+    "editors": [],
+    "bookType": "monograph",
+    "imprint": "BR International"
   },
   {
     "catalogNumber": 19,
@@ -167,8 +357,19 @@
     "certificateId": "WS-PC-0019",
     "certificateUrl": "https://wartasaya.com/certificates/19.pdf",
     "requestedDoiSuffix": "wsbook19",
-    "doiStatus": "not registered; prefix and authority pending",
-    "resource": "https://wartasaya.com/catalog/19/"
+    "doiStatus": "prepared; not submitted or registered; existing DOI and registrant authority for edition require verification",
+    "resource": "https://wartasaya.com/catalog/19/",
+    "proposedDoi": "10.18034/wsbook19",
+    "publicationDate": "2024",
+    "publisher": "IGI Global",
+    "authors": [
+      "Vineel Mouli Natakam",
+      "Raghunath Kashyap Karanam",
+      "Niravkumar Dhameliya",
+      "Sai Charan Reddy Vennapusa"
+    ],
+    "editors": [],
+    "bookType": "monograph"
   },
   {
     "catalogNumber": 20,
@@ -176,8 +377,20 @@
     "certificateId": "WS-PC-0020",
     "certificateUrl": "https://wartasaya.com/certificates/20.pdf",
     "requestedDoiSuffix": "wsbook20",
-    "doiStatus": "not registered; prefix and authority pending",
-    "resource": "https://wartasaya.com/catalog/20/"
+    "doiStatus": "prepared; not submitted or registered; existing DOI and registrant authority for edition require verification",
+    "resource": "https://wartasaya.com/catalog/20/",
+    "proposedDoi": "10.18034/wsbook20",
+    "publicationDate": "2024",
+    "publisher": "BR International",
+    "authors": [
+      "Milad Mohseni",
+      "Jagadish R M",
+      "Ravikiran Mahadasa",
+      "K Purushotam Naidu"
+    ],
+    "editors": [],
+    "bookType": "monograph",
+    "imprint": "BR International"
   },
   {
     "catalogNumber": 21,
@@ -185,8 +398,19 @@
     "certificateId": "WS-PC-0021",
     "certificateUrl": "https://wartasaya.com/certificates/21.pdf",
     "requestedDoiSuffix": "wsbook21",
-    "doiStatus": "not registered; prefix and authority pending",
-    "resource": "https://wartasaya.com/catalog/21/"
+    "doiStatus": "prepared; not submitted or registered; existing DOI and registrant authority for edition require verification",
+    "resource": "https://wartasaya.com/catalog/21/",
+    "proposedDoi": "10.18034/wsbook21",
+    "publicationDate": "2024",
+    "publisher": "BR International",
+    "authors": [
+      "Joshuva Arockia Dhanraj",
+      "Arun Kumar Sandu",
+      "Kunal D. Gaikwad"
+    ],
+    "editors": [],
+    "bookType": "monograph",
+    "imprint": "BR International"
   },
   {
     "catalogNumber": 22,
@@ -194,7 +418,15 @@
     "certificateId": "WS-PC-0022",
     "certificateUrl": "https://wartasaya.com/certificates/22.pdf",
     "requestedDoiSuffix": "wsbook22",
-    "doiStatus": "not registered; prefix and authority pending",
-    "resource": "https://wartasaya.com/catalog/22/"
+    "doiStatus": "prepared; not submitted or registered; existing DOI and registrant authority for edition require verification",
+    "resource": "https://wartasaya.com/catalog/22/",
+    "proposedDoi": "10.18034/wsbook22",
+    "publicationDate": "2026",
+    "publisher": "Warta Saya",
+    "authors": [
+      "Kawsher Rahman"
+    ],
+    "editors": [],
+    "bookType": "monograph"
   }
 ]
