@@ -5,7 +5,7 @@
     "certificateId": "WS-PC-0001",
     "certificateUrl": "https://wartasaya.com/certificates/1.pdf",
     "requestedDoiSuffix": "wsbook1",
-    "doiStatus": "prepared; not submitted or registered; existing DOI and registrant authority for edition require verification",
+    "doiStatus": "submitted; registration and resolver verification pending",
     "resource": "https://wartasaya.com/catalog/1/",
     "proposedDoi": "10.18034/wsbook1",
     "publicationDate": "2024",
@@ -17,7 +17,9 @@
       "Prasanna Pasam"
     ],
     "editors": [],
-    "bookType": "monograph"
+    "bookType": "monograph",
+    "crossrefSubmissionId": "1783785242",
+    "crossrefBatchId": "WartaSaya-22-books-20261226163628"
   },
   {
     "catalogNumber": 2,
@@ -25,7 +27,7 @@
     "certificateId": "WS-PC-0002",
     "certificateUrl": "https://wartasaya.com/certificates/2.pdf",
     "requestedDoiSuffix": "wsbook2",
-    "doiStatus": "prepared; not submitted or registered; existing DOI and registrant authority for edition require verification",
+    "doiStatus": "submitted; registration and resolver verification pending",
     "resource": "https://wartasaya.com/catalog/2/",
     "proposedDoi": "10.18034/wsbook2",
     "publicationDate": "2024",
@@ -37,7 +39,9 @@
       "Srinivas Addimulam"
     ],
     "editors": [],
-    "bookType": "monograph"
+    "bookType": "monograph",
+    "crossrefSubmissionId": "1783785242",
+    "crossrefBatchId": "WartaSaya-22-books-20261226163628"
   },
   {
     "catalogNumber": 3,
@@ -45,7 +49,7 @@
     "certificateId": "WS-PC-0003",
     "certificateUrl": "https://wartasaya.com/certificates/3.pdf",
     "requestedDoiSuffix": "wsbook3",
-    "doiStatus": "prepared; not submitted or registered; existing DOI and registrant authority for edition require verification",
+    "doiStatus": "submitted; registration and resolver verification pending",
     "resource": "https://wartasaya.com/catalog/3/",
     "proposedDoi": "10.18034/wsbook3",
     "publicationDate": "2025",
@@ -54,7 +58,9 @@
       "Kawsher Rahman"
     ],
     "editors": [],
-    "bookType": "monograph"
+    "bookType": "monograph",
+    "crossrefSubmissionId": "1783785242",
+    "crossrefBatchId": "WartaSaya-22-books-20261226163628"
   },
   {
     "catalogNumber": 4,
@@ -62,7 +68,7 @@
     "certificateId": "WS-PC-0004",
     "certificateUrl": "https://wartasaya.com/certificates/4.pdf",
     "requestedDoiSuffix": "wsbook4",
-    "doiStatus": "prepared; not submitted or registered; existing DOI and registrant authority for edition require verification",
+    "doiStatus": "submitted; registration and resolver verification pending",
     "resource": "https://wartasaya.com/catalog/4/",
     "proposedDoi": "10.18034/wsbook4",
     "publicationDate": "2025",
@@ -71,7 +77,9 @@
       "Alim Al Ayub Ahmed"
     ],
     "editors": [],
-    "bookType": "monograph"
+    "bookType": "monograph",
+    "crossrefSubmissionId": "1783785242",
+    "crossrefBatchId": "WartaSaya-22-books-20261226163628"
   },
   {
     "catalogNumber": 5,
@@ -79,7 +87,7 @@
     "certificateId": "WS-PC-0005",
     "certificateUrl": "https://wartasaya.com/certificates/5.pdf",
     "requestedDoiSuffix": "wsbook5",
-    "doiStatus": "prepared; not submitted or registered; existing DOI and registrant authority for edition require verification",
+    "doiStatus": "submitted; registration and resolver verification pending",
     "resource": "https://wartasaya.com/catalog/5/",
     "proposedDoi": "10.18034/wsbook5",
     "publicationDate": "2025",
@@ -88,7 +96,9 @@
       "Alim Al Ayub Ahmed"
     ],
     "editors": [],
-    "bookType": "monograph"
+    "bookType": "monograph",
+    "crossrefSubmissionId": "1783785242",
+    "crossrefBatchId": "WartaSaya-22-books-20261226163628"
   },
   {
     "catalogNumber": 6,
@@ -96,7 +106,7 @@
     "certificateId": "WS-PC-0006",
     "certificateUrl": "https://wartasaya.com/certificates/6.pdf",
     "requestedDoiSuffix": "wsbook6",
-    "doiStatus": "prepared; not submitted or registered; existing DOI and registrant authority for edition require verification",
+    "doiStatus": "submitted; registration and resolver verification pending",
     "resource": "https://wartasaya.com/catalog/6/",
     "proposedDoi": "10.18034/wsbook6",
     "publicationDate": "2025",
@@ -106,7 +116,9 @@
       "Krishna Devarapu"
     ],
     "editors": [],
-    "bookType": "monograph"
+    "bookType": "monograph",
+    "crossrefSubmissionId": "1783785242",
+    "crossrefBatchId": "WartaSaya-22-books-20261226163628"
   },
   {
     "catalogNumber": 7,
@@ -114,7 +126,7 @@
     "certificateId": "WS-PC-0007",
     "certificateUrl": "https://wartasaya.com/certificates/7.pdf",
     "requestedDoiSuffix": "wsbook7",
-    "doiStatus": "prepared; not submitted or registered; existing DOI and registrant authority for edition require verification",
+    "doiStatus": "submitted; registration and resolver verification pending",
     "resource": "https://wartasaya.com/catalog/7/",
     "proposedDoi": "10.18034/wsbook7",
     "publicationDate": "2025",
@@ -126,7 +138,9 @@
       "Sai Sirisha Maddula"
     ],
     "editors": [],
-    "bookType": "monograph"
+    "bookType": "monograph",
+    "crossrefSubmissionId": "1783785242",
+    "crossrefBatchId": "WartaSaya-22-books-20261226163628"
   },
   {
     "catalogNumber": 8,
@@ -134,7 +148,7 @@
     "certificateId": "WS-PC-0008",
     "certificateUrl": "https://wartasaya.com/certificates/8.pdf",
     "requestedDoiSuffix": "wsbook8",
-    "doiStatus": "prepared; not submitted or registered; existing DOI and registrant authority for edition require verification",
+    "doiStatus": "submitted; registration and resolver verification pending",
     "resource": "https://wartasaya.com/catalog/8/",
     "proposedDoi": "10.18034/wsbook8",
     "publicationDate": "2025",
@@ -144,7 +158,9 @@
     ],
     "editors": [],
     "bookType": "monograph",
-    "imprint": "I-Proclaim Press"
+    "imprint": "I-Proclaim Press",
+    "crossrefSubmissionId": "1783785242",
+    "crossrefBatchId": "WartaSaya-22-books-20261226163628"
   },
   {
     "catalogNumber": 9,
@@ -152,7 +168,7 @@
     "certificateId": "WS-PC-0009",
     "certificateUrl": "https://wartasaya.com/certificates/9.pdf",
     "requestedDoiSuffix": "wsbook9",
-    "doiStatus": "prepared; not submitted or registered; existing DOI and registrant authority for edition require verification",
+    "doiStatus": "submitted; registration and resolver verification pending",
     "resource": "https://wartasaya.com/catalog/9/",
     "proposedDoi": "10.18034/wsbook9",
     "publicationDate": "2024",
@@ -164,7 +180,9 @@
       "Arun Kumar Sandu"
     ],
     "editors": [],
-    "bookType": "monograph"
+    "bookType": "monograph",
+    "crossrefSubmissionId": "1783785242",
+    "crossrefBatchId": "WartaSaya-22-books-20261226163628"
   },
   {
     "catalogNumber": 10,
@@ -172,7 +190,7 @@
     "certificateId": "WS-PC-0010",
     "certificateUrl": "https://wartasaya.com/certificates/10.pdf",
     "requestedDoiSuffix": "wsbook10",
-    "doiStatus": "prepared; not submitted or registered; existing DOI and registrant authority for edition require verification",
+    "doiStatus": "submitted; registration and resolver verification pending",
     "resource": "https://wartasaya.com/catalog/10/",
     "proposedDoi": "10.18034/wsbook10",
     "publicationDate": "2024",
@@ -184,7 +202,9 @@
       "Aditya Manikyala"
     ],
     "editors": [],
-    "bookType": "monograph"
+    "bookType": "monograph",
+    "crossrefSubmissionId": "1783785242",
+    "crossrefBatchId": "WartaSaya-22-books-20261226163628"
   },
   {
     "catalogNumber": 11,
@@ -192,7 +212,7 @@
     "certificateId": "WS-PC-0011",
     "certificateUrl": "https://wartasaya.com/certificates/11.pdf",
     "requestedDoiSuffix": "wsbook11",
-    "doiStatus": "prepared; not submitted or registered; existing DOI and registrant authority for edition require verification",
+    "doiStatus": "submitted; registration and resolver verification pending",
     "resource": "https://wartasaya.com/catalog/11/",
     "proposedDoi": "10.18034/wsbook11",
     "publicationDate": "2024",
@@ -204,7 +224,9 @@
       "Narayana Reddy Bommu Sridharlakshmi"
     ],
     "editors": [],
-    "bookType": "monograph"
+    "bookType": "monograph",
+    "crossrefSubmissionId": "1783785242",
+    "crossrefBatchId": "WartaSaya-22-books-20261226163628"
   },
   {
     "catalogNumber": 12,
@@ -212,7 +234,7 @@
     "certificateId": "WS-PC-0012",
     "certificateUrl": "https://wartasaya.com/certificates/12.pdf",
     "requestedDoiSuffix": "wsbook12",
-    "doiStatus": "prepared; not submitted or registered; existing DOI and registrant authority for edition require verification",
+    "doiStatus": "submitted; registration and resolver verification pending",
     "resource": "https://wartasaya.com/catalog/12/",
     "proposedDoi": "10.18034/wsbook12",
     "publicationDate": "2024",
@@ -224,7 +246,9 @@
       "Deng Ying"
     ],
     "editors": [],
-    "bookType": "monograph"
+    "bookType": "monograph",
+    "crossrefSubmissionId": "1783785242",
+    "crossrefBatchId": "WartaSaya-22-books-20261226163628"
   },
   {
     "catalogNumber": 13,
@@ -232,7 +256,7 @@
     "certificateId": "WS-PC-0013",
     "certificateUrl": "https://wartasaya.com/certificates/13.pdf",
     "requestedDoiSuffix": "wsbook13",
-    "doiStatus": "prepared; not submitted or registered; existing DOI and registrant authority for edition require verification",
+    "doiStatus": "submitted; registration and resolver verification pending",
     "resource": "https://wartasaya.com/catalog/13/",
     "proposedDoi": "10.18034/wsbook13",
     "publicationDate": "2024",
@@ -245,7 +269,9 @@
     ],
     "editors": [],
     "bookType": "monograph",
-    "imprint": "BR International"
+    "imprint": "BR International",
+    "crossrefSubmissionId": "1783785242",
+    "crossrefBatchId": "WartaSaya-22-books-20261226163628"
   },
   {
     "catalogNumber": 14,
@@ -253,7 +279,7 @@
     "certificateId": "WS-PC-0014",
     "certificateUrl": "https://wartasaya.com/certificates/14.pdf",
     "requestedDoiSuffix": "wsbook14",
-    "doiStatus": "prepared; not submitted or registered; existing DOI and registrant authority for edition require verification",
+    "doiStatus": "submitted; registration and resolver verification pending",
     "resource": "https://wartasaya.com/catalog/14/",
     "proposedDoi": "10.18034/wsbook14",
     "publicationDate": "2024",
@@ -265,7 +291,9 @@
     ],
     "editors": [],
     "bookType": "monograph",
-    "imprint": "BR International"
+    "imprint": "BR International",
+    "crossrefSubmissionId": "1783785242",
+    "crossrefBatchId": "WartaSaya-22-books-20261226163628"
   },
   {
     "catalogNumber": 15,
@@ -273,7 +301,7 @@
     "certificateId": "WS-PC-0015",
     "certificateUrl": "https://wartasaya.com/certificates/15.pdf",
     "requestedDoiSuffix": "wsbook15",
-    "doiStatus": "prepared; not submitted or registered; existing DOI and registrant authority for edition require verification",
+    "doiStatus": "submitted; registration and resolver verification pending",
     "resource": "https://wartasaya.com/catalog/15/",
     "proposedDoi": "10.18034/wsbook15",
     "publicationDate": "2023-11-20",
@@ -286,7 +314,9 @@
     ],
     "editors": [],
     "bookType": "monograph",
-    "imprint": "Booksclinic Publishing"
+    "imprint": "Booksclinic Publishing",
+    "crossrefSubmissionId": "1783785242",
+    "crossrefBatchId": "WartaSaya-22-books-20261226163628"
   },
   {
     "catalogNumber": 16,
@@ -294,7 +324,7 @@
     "certificateId": "WS-PC-0016",
     "certificateUrl": "https://wartasaya.com/certificates/16.pdf",
     "requestedDoiSuffix": "wsbook16",
-    "doiStatus": "prepared; not submitted or registered; existing DOI and registrant authority for edition require verification",
+    "doiStatus": "submitted; registration and resolver verification pending",
     "resource": "https://wartasaya.com/catalog/16/",
     "proposedDoi": "10.18034/wsbook16",
     "publicationDate": "2026",
@@ -307,7 +337,9 @@
       "Aaditya Jain"
     ],
     "bookType": "edited_book",
-    "imprint": "BR International"
+    "imprint": "BR International",
+    "crossrefSubmissionId": "1783785242",
+    "crossrefBatchId": "WartaSaya-22-books-20261226163628"
   },
   {
     "catalogNumber": 17,
@@ -315,7 +347,7 @@
     "certificateId": "WS-PC-0017",
     "certificateUrl": "https://wartasaya.com/certificates/17.pdf",
     "requestedDoiSuffix": "wsbook17",
-    "doiStatus": "prepared; not submitted or registered; existing DOI and registrant authority for edition require verification",
+    "doiStatus": "submitted; registration and resolver verification pending",
     "resource": "https://wartasaya.com/catalog/17/",
     "proposedDoi": "10.18034/wsbook17",
     "publicationDate": "2024",
@@ -328,7 +360,9 @@
     ],
     "editors": [],
     "bookType": "monograph",
-    "imprint": "BR International"
+    "imprint": "BR International",
+    "crossrefSubmissionId": "1783785242",
+    "crossrefBatchId": "WartaSaya-22-books-20261226163628"
   },
   {
     "catalogNumber": 18,
@@ -336,7 +370,7 @@
     "certificateId": "WS-PC-0018",
     "certificateUrl": "https://wartasaya.com/certificates/18.pdf",
     "requestedDoiSuffix": "wsbook18",
-    "doiStatus": "prepared; not submitted or registered; existing DOI and registrant authority for edition require verification",
+    "doiStatus": "submitted; registration and resolver verification pending",
     "resource": "https://wartasaya.com/catalog/18/",
     "proposedDoi": "10.18034/wsbook18",
     "publicationDate": "2024",
@@ -349,7 +383,9 @@
     ],
     "editors": [],
     "bookType": "monograph",
-    "imprint": "BR International"
+    "imprint": "BR International",
+    "crossrefSubmissionId": "1783785242",
+    "crossrefBatchId": "WartaSaya-22-books-20261226163628"
   },
   {
     "catalogNumber": 19,
@@ -357,7 +393,7 @@
     "certificateId": "WS-PC-0019",
     "certificateUrl": "https://wartasaya.com/certificates/19.pdf",
     "requestedDoiSuffix": "wsbook19",
-    "doiStatus": "prepared; not submitted or registered; existing DOI and registrant authority for edition require verification",
+    "doiStatus": "submitted; registration and resolver verification pending",
     "resource": "https://wartasaya.com/catalog/19/",
     "proposedDoi": "10.18034/wsbook19",
     "publicationDate": "2024",
@@ -369,7 +405,9 @@
       "Sai Charan Reddy Vennapusa"
     ],
     "editors": [],
-    "bookType": "monograph"
+    "bookType": "monograph",
+    "crossrefSubmissionId": "1783785242",
+    "crossrefBatchId": "WartaSaya-22-books-20261226163628"
   },
   {
     "catalogNumber": 20,
@@ -377,7 +415,7 @@
     "certificateId": "WS-PC-0020",
     "certificateUrl": "https://wartasaya.com/certificates/20.pdf",
     "requestedDoiSuffix": "wsbook20",
-    "doiStatus": "prepared; not submitted or registered; existing DOI and registrant authority for edition require verification",
+    "doiStatus": "submitted; registration and resolver verification pending",
     "resource": "https://wartasaya.com/catalog/20/",
     "proposedDoi": "10.18034/wsbook20",
     "publicationDate": "2024",
@@ -390,7 +428,9 @@
     ],
     "editors": [],
     "bookType": "monograph",
-    "imprint": "BR International"
+    "imprint": "BR International",
+    "crossrefSubmissionId": "1783785242",
+    "crossrefBatchId": "WartaSaya-22-books-20261226163628"
   },
   {
     "catalogNumber": 21,
@@ -398,7 +438,7 @@
     "certificateId": "WS-PC-0021",
     "certificateUrl": "https://wartasaya.com/certificates/21.pdf",
     "requestedDoiSuffix": "wsbook21",
-    "doiStatus": "prepared; not submitted or registered; existing DOI and registrant authority for edition require verification",
+    "doiStatus": "submitted; registration and resolver verification pending",
     "resource": "https://wartasaya.com/catalog/21/",
     "proposedDoi": "10.18034/wsbook21",
     "publicationDate": "2024",
@@ -410,7 +450,9 @@
     ],
     "editors": [],
     "bookType": "monograph",
-    "imprint": "BR International"
+    "imprint": "BR International",
+    "crossrefSubmissionId": "1783785242",
+    "crossrefBatchId": "WartaSaya-22-books-20261226163628"
   },
   {
     "catalogNumber": 22,
@@ -418,7 +460,7 @@
     "certificateId": "WS-PC-0022",
     "certificateUrl": "https://wartasaya.com/certificates/22.pdf",
     "requestedDoiSuffix": "wsbook22",
-    "doiStatus": "prepared; not submitted or registered; existing DOI and registrant authority for edition require verification",
+    "doiStatus": "submitted; registration and resolver verification pending",
     "resource": "https://wartasaya.com/catalog/22/",
     "proposedDoi": "10.18034/wsbook22",
     "publicationDate": "2026",
@@ -427,6 +469,8 @@
       "Kawsher Rahman"
     ],
     "editors": [],
-    "bookType": "monograph"
+    "bookType": "monograph",
+    "crossrefSubmissionId": "1783785242",
+    "crossrefBatchId": "WartaSaya-22-books-20261226163628"
   }
 ]
