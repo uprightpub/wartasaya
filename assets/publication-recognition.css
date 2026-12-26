@@ -1,0 +1,6 @@
+/* Scoped publication recognition and registered DOI display. */
+.actions .publication-certificate{color:#85001b}
+.actions .publication-certificate:hover{color:#650015;background:#f8e9e8}
+.registered-doi{display:flex;align-items:center;flex-wrap:wrap;gap:10px;margin:16px 0 20px;padding:10px 14px;border:1px solid #d5c09b;border-radius:6px;background:#fcf7ea;color:var(--teal);font-weight:700;overflow-wrap:anywhere}
+.registered-doi a{min-width:0;text-decoration:underline;text-underline-offset:3px}
+.registered-doi .doi-mark{display:inline-flex;align-items:center;justify-content:center;background:#e8b448;color:#172b2b;font-weight:800;font-size:.85rem;border-radius:50%;height:32px;width:32px;flex:none;letter-spacing:-.04em}

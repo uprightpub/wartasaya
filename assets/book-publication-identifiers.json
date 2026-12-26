@@ -1,0 +1,200 @@
+[
+  {
+    "catalogNumber": 1,
+    "title": "Python for Beginners: A Comprehensive Guide to Learning Python Programming",
+    "certificateId": "WS-PC-0001",
+    "certificateUrl": "https://wartasaya.com/certificates/1.pdf",
+    "requestedDoiSuffix": "wsbook1",
+    "doiStatus": "not registered; prefix and authority pending",
+    "resource": "https://wartasaya.com/catalog/1/"
+  },
+  {
+    "catalogNumber": 2,
+    "title": "Advanced Kali Linux: Strategies for Cybersecurity Experts",
+    "certificateId": "WS-PC-0002",
+    "certificateUrl": "https://wartasaya.com/certificates/2.pdf",
+    "requestedDoiSuffix": "wsbook2",
+    "doiStatus": "not registered; prefix and authority pending",
+    "resource": "https://wartasaya.com/catalog/2/"
+  },
+  {
+    "catalogNumber": 3,
+    "title": "Transforming Cancer Diagnosis with Next-Generation AI: Tumor Genomics and Precision-Targeted Therapies",
+    "certificateId": "WS-PC-0003",
+    "certificateUrl": "https://wartasaya.com/certificates/3.pdf",
+    "requestedDoiSuffix": "wsbook3",
+    "doiStatus": "not registered; prefix and authority pending",
+    "resource": "https://wartasaya.com/catalog/3/"
+  },
+  {
+    "catalogNumber": 4,
+    "title": "Accounting 5.0: Artificial Intelligence for the Digital CFO",
+    "certificateId": "WS-PC-0004",
+    "certificateUrl": "https://wartasaya.com/certificates/4.pdf",
+    "requestedDoiSuffix": "wsbook4",
+    "doiStatus": "not registered; prefix and authority pending",
+    "resource": "https://wartasaya.com/catalog/4/"
+  },
+  {
+    "catalogNumber": 5,
+    "title": "Accounting for Derivatives under US GAAP and ASC 815: A Theoretical Approach to Financial Reporting",
+    "certificateId": "WS-PC-0005",
+    "certificateUrl": "https://wartasaya.com/certificates/5.pdf",
+    "requestedDoiSuffix": "wsbook5",
+    "doiStatus": "not registered; prefix and authority pending",
+    "resource": "https://wartasaya.com/catalog/5/"
+  },
+  {
+    "catalogNumber": 6,
+    "title": "Advanced Robotics: Autonomy, Control, and Intelligence",
+    "certificateId": "WS-PC-0006",
+    "certificateUrl": "https://wartasaya.com/certificates/6.pdf",
+    "requestedDoiSuffix": "wsbook6",
+    "doiStatus": "not registered; prefix and authority pending",
+    "resource": "https://wartasaya.com/catalog/6/"
+  },
+  {
+    "catalogNumber": 7,
+    "title": "Foundations of Software Architecture",
+    "certificateId": "WS-PC-0007",
+    "certificateUrl": "https://wartasaya.com/certificates/7.pdf",
+    "requestedDoiSuffix": "wsbook7",
+    "doiStatus": "not registered; prefix and authority pending",
+    "resource": "https://wartasaya.com/catalog/7/"
+  },
+  {
+    "catalogNumber": 8,
+    "title": "Accounting Terminology",
+    "certificateId": "WS-PC-0008",
+    "certificateUrl": "https://wartasaya.com/certificates/8.pdf",
+    "requestedDoiSuffix": "wsbook8",
+    "doiStatus": "not registered; prefix and authority pending",
+    "resource": "https://wartasaya.com/catalog/8/"
+  },
+  {
+    "catalogNumber": 9,
+    "title": "Cyber Security in Business Management",
+    "certificateId": "WS-PC-0009",
+    "certificateUrl": "https://wartasaya.com/certificates/9.pdf",
+    "requestedDoiSuffix": "wsbook9",
+    "doiStatus": "not registered; prefix and authority pending",
+    "resource": "https://wartasaya.com/catalog/9/"
+  },
+  {
+    "catalogNumber": 10,
+    "title": "DevOps for Software Engineers",
+    "certificateId": "WS-PC-0010",
+    "certificateUrl": "https://wartasaya.com/certificates/10.pdf",
+    "requestedDoiSuffix": "wsbook10",
+    "doiStatus": "not registered; prefix and authority pending",
+    "resource": "https://wartasaya.com/catalog/10/"
+  },
+  {
+    "catalogNumber": 11,
+    "title": "Brain-Computer Interfaces",
+    "certificateId": "WS-PC-0011",
+    "certificateUrl": "https://wartasaya.com/certificates/11.pdf",
+    "requestedDoiSuffix": "wsbook11",
+    "doiStatus": "not registered; prefix and authority pending",
+    "resource": "https://wartasaya.com/catalog/11/"
+  },
+  {
+    "catalogNumber": 12,
+    "title": "Nanotech and Industrial Systems: Innovations and Applications",
+    "certificateId": "WS-PC-0012",
+    "certificateUrl": "https://wartasaya.com/certificates/12.pdf",
+    "requestedDoiSuffix": "wsbook12",
+    "doiStatus": "not registered; prefix and authority pending",
+    "resource": "https://wartasaya.com/catalog/12/"
+  },
+  {
+    "catalogNumber": 13,
+    "title": "Wireless Sensor Networks and Applications",
+    "certificateId": "WS-PC-0013",
+    "certificateUrl": "https://wartasaya.com/certificates/13.pdf",
+    "requestedDoiSuffix": "wsbook13",
+    "doiStatus": "not registered; prefix and authority pending",
+    "resource": "https://wartasaya.com/catalog/13/"
+  },
+  {
+    "catalogNumber": 14,
+    "title": "Data Science and Analytics",
+    "certificateId": "WS-PC-0014",
+    "certificateUrl": "https://wartasaya.com/certificates/14.pdf",
+    "requestedDoiSuffix": "wsbook14",
+    "doiStatus": "not registered; prefix and authority pending",
+    "resource": "https://wartasaya.com/catalog/14/"
+  },
+  {
+    "catalogNumber": 15,
+    "title": "Information System of Human Resource Management based on Cloud Computing, IOT and 5g Networks",
+    "certificateId": "WS-PC-0015",
+    "certificateUrl": "https://wartasaya.com/certificates/15.pdf",
+    "requestedDoiSuffix": "wsbook15",
+    "doiStatus": "not registered; prefix and authority pending",
+    "resource": "https://wartasaya.com/catalog/15/"
+  },
+  {
+    "catalogNumber": 16,
+    "title": "The Impact of AI on Human Resource Practice and Educational Systems: A Cross Disciplinary Analysis",
+    "certificateId": "WS-PC-0016",
+    "certificateUrl": "https://wartasaya.com/certificates/16.pdf",
+    "requestedDoiSuffix": "wsbook16",
+    "doiStatus": "not registered; prefix and authority pending",
+    "resource": "https://wartasaya.com/catalog/16/"
+  },
+  {
+    "catalogNumber": 17,
+    "title": "Fundamentals of Artificial Intelligence",
+    "certificateId": "WS-PC-0017",
+    "certificateUrl": "https://wartasaya.com/certificates/17.pdf",
+    "requestedDoiSuffix": "wsbook17",
+    "doiStatus": "not registered; prefix and authority pending",
+    "resource": "https://wartasaya.com/catalog/17/"
+  },
+  {
+    "catalogNumber": 18,
+    "title": "Digital Electronics and Logic Design",
+    "certificateId": "WS-PC-0018",
+    "certificateUrl": "https://wartasaya.com/certificates/18.pdf",
+    "requestedDoiSuffix": "wsbook18",
+    "doiStatus": "not registered; prefix and authority pending",
+    "resource": "https://wartasaya.com/catalog/18/"
+  },
+  {
+    "catalogNumber": 19,
+    "title": "Supply Chain Management: Strategy, Planning and Operation",
+    "certificateId": "WS-PC-0019",
+    "certificateUrl": "https://wartasaya.com/certificates/19.pdf",
+    "requestedDoiSuffix": "wsbook19",
+    "doiStatus": "not registered; prefix and authority pending",
+    "resource": "https://wartasaya.com/catalog/19/"
+  },
+  {
+    "catalogNumber": 20,
+    "title": "Machine Learning",
+    "certificateId": "WS-PC-0020",
+    "certificateUrl": "https://wartasaya.com/certificates/20.pdf",
+    "requestedDoiSuffix": "wsbook20",
+    "doiStatus": "not registered; prefix and authority pending",
+    "resource": "https://wartasaya.com/catalog/20/"
+  },
+  {
+    "catalogNumber": 21,
+    "title": "AI for Everyone: Demystifying Artificial Intelligence for the Masses",
+    "certificateId": "WS-PC-0021",
+    "certificateUrl": "https://wartasaya.com/certificates/21.pdf",
+    "requestedDoiSuffix": "wsbook21",
+    "doiStatus": "not registered; prefix and authority pending",
+    "resource": "https://wartasaya.com/catalog/21/"
+  },
+  {
+    "catalogNumber": 22,
+    "title": "AGI-Enhanced Blood-Based Early Cancer Detection: Integrating Machine Learning, Natural Language Processing, and Precision Oncology",
+    "certificateId": "WS-PC-0022",
+    "certificateUrl": "https://wartasaya.com/certificates/22.pdf",
+    "requestedDoiSuffix": "wsbook22",
+    "doiStatus": "not registered; prefix and authority pending",
+    "resource": "https://wartasaya.com/catalog/22/"
+  }
+]
